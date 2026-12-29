@@ -1,0 +1,1334 @@
+[
+  {
+    "position": 1,
+    "before": [
+      [
+        "Generate",
+        "ScEnsemble"
+      ],
+      [
+        "EarlyStop",
+        "Generate",
+        "MultiGenerateCoT"
+      ]
+    ],
+    "after": [
+      [
+        "Generate",
+        "ScEnsemble"
+      ],
+      [
+        "EarlyStop",
+        "Generate"
+      ]
+    ]
+  },
+  {
+    "position": 2,
+    "before": [
+      [
+        "Generate"
+      ]
+    ],
+    "after": [
+      [
+        "Generate"
+      ]
+    ]
+  },
+  {
+    "position": 3,
+    "before": [
+      [
+        "GenerateCoT",
+        "Programmer",
+        "Generate"
+      ],
+      [
+        "MultiGenerateCoT",
+        "SelfRefine",
+        "EarlyStop"
+      ]
+    ],
+    "after": [
+      [
+        "GenerateCoT",
+        "Programmer",
+        "Generate"
+      ],
+      [
+        "EarlyStop",
+        "SelfRefine"
+      ]
+    ]
+  },
+  {
+    "position": 4,
+    "before": [
+      [
+        "Generate"
+      ]
+    ],
+    "after": [
+      [
+        "Generate"
+      ]
+    ]
+  },
+  {
+    "position": 5,
+    "before": [
+      [
+        "Generate"
+      ],
+      [
+        "GenerateCoT",
+        "EarlyStop"
+      ]
+    ],
+    "after": [
+      [
+        "Generate",
+        "Programmer"
+      ],
+      [
+        "GenerateCoT",
+        "EarlyStop"
+      ]
+    ]
+  },
+  {
+    "position": 6,
+    "before": [
+      [
+        "GenerateCoT",
+        "Programmer"
+      ],
+      [
+        "Programmer",
+        "SelfRefine",
+        "ScEnsemble"
+      ],
+      [
+        "Generate",
+        "SelfRefine",
+        "GenerateCoT"
+      ],
+      [
+        "Programmer",
+        "EarlyStop"
+      ]
+    ],
+    "after": [
+      [
+        "Generate",
+        "MultiGenerateCoT"
+      ],
+      [
+        "Programmer",
+        "SelfRefine",
+        "ScEnsemble"
+      ],
+      [
+        "Generate",
+        "SelfRefine"
+      ],
+      [
+        "SelfRefine",
+        "MultiGenerateCoT",
+        "EarlyStop"
+      ]
+    ]
+  },
+  {
+    "position": 7,
+    "before": [
+      [
+        "Generate"
+      ]
+    ],
+    "after": [
+      [
+        "Generate",
+        "ScEnsemble"
+      ],
+      [
+        "MultiGenerateCoT",
+        "EarlyStop"
+      ]
+    ]
+  },
+  {
+    "position": 8,
+    "before": [
+      [
+        "MultiGenerateCoT",
+        "Programmer"
+      ],
+      [
+        "GenerateCoT",
+        "Programmer",
+        "EarlyStop"
+      ]
+    ],
+    "after": [
+      [
+        "MultiGenerateCoT",
+        "ScEnsemble"
+      ],
+      [
+        "GenerateCoT",
+        "Programmer",
+        "EarlyStop"
+      ]
+    ]
+  },
+  {
+    "position": 9,
+    "before": [
+      [
+        "Generate"
+      ]
+    ],
+    "after": [
+      [
+        "Generate",
+        "SelfRefine"
+      ],
+      [
+        "Programmer",
+        "GenerateCoT",
+        "EarlyStop"
+      ]
+    ]
+  },
+  {
+    "position": 10,
+    "before": [
+      [
+        "Generate"
+      ]
+    ],
+    "after": [
+      [
+        "Generate"
+      ]
+    ]
+  },
+  {
+    "position": 11,
+    "before": [
+      [
+        "Generate"
+      ]
+    ],
+    "after": [
+      [
+        "Generate",
+        "Programmer"
+      ],
+      [
+        "Programmer",
+        "ScEnsemble",
+        "SelfRefine"
+      ],
+      [
+        "Generate",
+        "SelfRefine"
+      ],
+      [
+        "Generate",
+        "EarlyStop",
+        "SelfRefine"
+      ]
+    ]
+  },
+  {
+    "position": 12,
+    "before": [
+      [
+        "Generate",
+        "Programmer"
+      ],
+      [
+        "GenerateCoT",
+        "MultiGenerateCoT"
+      ],
+      [
+        "GenerateCoT",
+        "Generate",
+        "MultiGenerateCoT"
+      ],
+      [
+        "Generate",
+        "MultiGenerateCoT",
+        "ScEnsemble"
+      ]
+    ],
+    "after": [
+      [
+        "Generate",
+        "Programmer"
+      ],
+      [
+        "GenerateCoT",
+        "MultiGenerateCoT",
+        "ScEnsemble"
+      ],
+      [
+        "MultiGenerateCoT",
+        "GenerateCoT",
+        "Generate"
+      ],
+      [
+        "ScEnsemble",
+        "MultiGenerateCoT",
+        "GenerateCoT"
+      ]
+    ]
+  },
+  {
+    "position": 13,
+    "before": [
+      [
+        "Generate",
+        "Programmer"
+      ],
+      [
+        "Generate",
+        "MultiGenerateCoT",
+        "SelfRefine"
+      ],
+      [
+        "MultiGenerateCoT",
+        "GenerateCoT"
+      ],
+      [
+        "Generate",
+        "MultiGenerateCoT",
+        "EarlyStop"
+      ]
+    ],
+    "after": [
+      [
+        "Generate",
+        "SelfRefine"
+      ],
+      [
+        "Generate",
+        "MultiGenerateCoT",
+        "SelfRefine"
+      ],
+      [
+        "MultiGenerateCoT",
+        "Generate",
+        "GenerateCoT"
+      ],
+      [
+        "ScEnsemble",
+        "EarlyStop",
+        "GenerateCoT"
+      ]
+    ]
+  },
+  {
+    "position": 14,
+    "before": [
+      [
+        "Generate"
+      ]
+    ],
+    "after": [
+      [
+        "Generate",
+        "Programmer"
+      ],
+      [
+        "Programmer",
+        "GenerateCoT",
+        "SelfRefine"
+      ],
+      [
+        "GenerateCoT",
+        "Generate",
+        "ScEnsemble"
+      ],
+      [
+        "MultiGenerateCoT",
+        "SelfRefine",
+        "Programmer"
+      ]
+    ]
+  },
+  {
+    "position": 15,
+    "before": [
+      [
+        "Generate"
+      ]
+    ],
+    "after": [
+      [
+        "Generate"
+      ]
+    ]
+  },
+  {
+    "position": 16,
+    "before": [
+      [
+        "Generate",
+        "ScEnsemble",
+        "GenerateCoT"
+      ],
+      [
+        "GenerateCoT",
+        "Programmer"
+      ],
+      [
+        "SelfRefine",
+        "GenerateCoT",
+        "Programmer"
+      ],
+      [
+        "Programmer",
+        "GenerateCoT",
+        "MultiGenerateCoT"
+      ]
+    ],
+    "after": [
+      [
+        "Generate",
+        "ScEnsemble"
+      ],
+      [
+        "Generate",
+        "GenerateCoT",
+        "Programmer"
+      ],
+      [
+        "SelfRefine",
+        "GenerateCoT",
+        "Programmer"
+      ],
+      [
+        "Programmer",
+        "GenerateCoT",
+        "MultiGenerateCoT"
+      ]
+    ]
+  },
+  {
+    "position": 17,
+    "before": [
+      [
+        "Generate"
+      ]
+    ],
+    "after": [
+      [
+        "Generate"
+      ]
+    ]
+  },
+  {
+    "position": 18,
+    "before": [
+      [
+        "Generate"
+      ],
+      [
+        "EarlyStop",
+        "Programmer",
+        "ScEnsemble"
+      ]
+    ],
+    "after": [
+      [
+        "Generate"
+      ],
+      [
+        "EarlyStop",
+        "Programmer"
+      ]
+    ]
+  },
+  {
+    "position": 19,
+    "before": [
+      [
+        "GenerateCoT",
+        "SelfRefine",
+        "MultiGenerateCoT"
+      ],
+      [
+        "SelfRefine",
+        "GenerateCoT",
+        "Programmer"
+      ],
+      [
+        "GenerateCoT",
+        "EarlyStop"
+      ]
+    ],
+    "after": [
+      [
+        "GenerateCoT",
+        "SelfRefine",
+        "MultiGenerateCoT"
+      ],
+      [
+        "SelfRefine",
+        "GenerateCoT"
+      ],
+      [
+        "EarlyStop",
+        "Programmer",
+        "SelfRefine"
+      ]
+    ]
+  },
+  {
+    "position": 20,
+    "before": [
+      [
+        "MultiGenerateCoT",
+        "Programmer",
+        "Generate"
+      ],
+      [
+        "MultiGenerateCoT",
+        "EarlyStop"
+      ]
+    ],
+    "after": [
+      [
+        "MultiGenerateCoT",
+        "Programmer",
+        "Generate"
+      ],
+      [
+        "MultiGenerateCoT",
+        "EarlyStop"
+      ]
+    ]
+  },
+  {
+    "position": 21,
+    "before": [
+      [
+        "GenerateCoT",
+        "SelfRefine",
+        "ScEnsemble"
+      ],
+      [
+        "ScEnsemble",
+        "Programmer",
+        "EarlyStop"
+      ]
+    ],
+    "after": [
+      [
+        "GenerateCoT",
+        "SelfRefine",
+        "ScEnsemble"
+      ],
+      [
+        "ScEnsemble",
+        "Programmer",
+        "EarlyStop"
+      ]
+    ]
+  },
+  {
+    "position": 22,
+    "before": [
+      [
+        "Generate"
+      ]
+    ],
+    "after": [
+      [
+        "Generate"
+      ]
+    ]
+  },
+  {
+    "position": 23,
+    "before": [
+      [
+        "Generate"
+      ]
+    ],
+    "after": [
+      [
+        "MultiGenerateCoT",
+        "ScEnsemble"
+      ],
+      [
+        "EarlyStop",
+        "Programmer"
+      ]
+    ]
+  },
+  {
+    "position": 24,
+    "before": [
+      [
+        "Generate"
+      ]
+    ],
+    "after": [
+      [
+        "MultiGenerateCoT",
+        "Generate"
+      ],
+      [
+        "ScEnsemble",
+        "Generate",
+        "GenerateCoT"
+      ],
+      [
+        "Generate",
+        "ScEnsemble"
+      ],
+      [
+        "GenerateCoT",
+        "SelfRefine",
+        "Programmer"
+      ]
+    ]
+  },
+  {
+    "position": 25,
+    "before": [
+      [
+        "GenerateCoT",
+        "Programmer",
+        "MultiGenerateCoT"
+      ],
+      [
+        "EarlyStop",
+        "GenerateCoT"
+      ]
+    ],
+    "after": [
+      [
+        "Generate"
+      ],
+      [
+        "EarlyStop",
+        "Programmer"
+      ]
+    ]
+  },
+  {
+    "position": 26,
+    "before": [
+      [
+        "Generate"
+      ]
+    ],
+    "after": [
+      [
+        "MultiGenerateCoT",
+        "SelfRefine",
+        "ScEnsemble"
+      ],
+      [
+        "ScEnsemble",
+        "MultiGenerateCoT",
+        "Programmer"
+      ],
+      [
+        "MultiGenerateCoT",
+        "GenerateCoT",
+        "Programmer"
+      ],
+      [
+        "MultiGenerateCoT",
+        "EarlyStop",
+        "SelfRefine"
+      ]
+    ]
+  },
+  {
+    "position": 27,
+    "before": [
+      [
+        "MultiGenerateCoT",
+        "ScEnsemble",
+        "GenerateCoT"
+      ],
+      [
+        "Generate",
+        "MultiGenerateCoT",
+        "GenerateCoT"
+      ],
+      [
+        "Programmer",
+        "EarlyStop",
+        "Generate"
+      ]
+    ],
+    "after": [
+      [
+        "MultiGenerateCoT",
+        "ScEnsemble"
+      ],
+      [
+        "SelfRefine",
+        "GenerateCoT"
+      ],
+      [
+        "Generate",
+        "Programmer"
+      ],
+      [
+        "GenerateCoT",
+        "ScEnsemble",
+        "EarlyStop"
+      ]
+    ]
+  },
+  {
+    "position": 28,
+    "before": [
+      [
+        "Generate"
+      ]
+    ],
+    "after": [
+      [
+        "GenerateCoT",
+        "SelfRefine",
+        "Generate"
+      ],
+      [
+        "EarlyStop",
+        "ScEnsemble"
+      ]
+    ]
+  },
+  {
+    "position": 29,
+    "before": [
+      [
+        "GenerateCoT",
+        "ScEnsemble",
+        "Programmer"
+      ],
+      [
+        "SelfRefine",
+        "GenerateCoT",
+        "Generate"
+      ],
+      [
+        "Generate",
+        "GenerateCoT"
+      ],
+      [
+        "EarlyStop",
+        "Programmer",
+        "SelfRefine"
+      ]
+    ],
+    "after": [
+      [
+        "GenerateCoT",
+        "ScEnsemble",
+        "Generate"
+      ],
+      [
+        "SelfRefine",
+        "EarlyStop"
+      ]
+    ]
+  },
+  {
+    "position": 30,
+    "before": [
+      [
+        "GenerateCoT",
+        "Programmer"
+      ],
+      [
+        "GenerateCoT",
+        "ScEnsemble",
+        "Programmer"
+      ],
+      [
+        "EarlyStop",
+        "SelfRefine",
+        "ScEnsemble"
+      ]
+    ],
+    "after": [
+      [
+        "Generate",
+        "ScEnsemble"
+      ],
+      [
+        "EarlyStop",
+        "MultiGenerateCoT"
+      ]
+    ]
+  },
+  {
+    "position": 31,
+    "before": [
+      [
+        "Generate"
+      ]
+    ],
+    "after": [
+      [
+        "Generate"
+      ],
+      [
+        "Programmer",
+        "ScEnsemble",
+        "Generate"
+      ],
+      [
+        "SelfRefine",
+        "MultiGenerateCoT",
+        "Programmer"
+      ],
+      [
+        "EarlyStop",
+        "SelfRefine",
+        "MultiGenerateCoT"
+      ]
+    ]
+  },
+  {
+    "position": 32,
+    "before": [
+      [
+        "GenerateCoT",
+        "Programmer"
+      ],
+      [
+        "SelfRefine",
+        "Programmer",
+        "Generate"
+      ],
+      [
+        "GenerateCoT",
+        "MultiGenerateCoT"
+      ],
+      [
+        "ScEnsemble",
+        "MultiGenerateCoT",
+        "EarlyStop"
+      ]
+    ],
+    "after": [
+      [
+        "Generate",
+        "Programmer",
+        "ScEnsemble"
+      ],
+      [
+        "Generate",
+        "MultiGenerateCoT",
+        "ScEnsemble"
+      ],
+      [
+        "Generate",
+        "SelfRefine"
+      ],
+      [
+        "Programmer",
+        "EarlyStop",
+        "ScEnsemble"
+      ]
+    ]
+  },
+  {
+    "position": 33,
+    "before": [
+      [
+        "GenerateCoT",
+        "ScEnsemble"
+      ],
+      [
+        "MultiGenerateCoT",
+        "ScEnsemble",
+        "Programmer"
+      ],
+      [
+        "Programmer",
+        "ScEnsemble",
+        "Generate"
+      ],
+      [
+        "Programmer",
+        "SelfRefine",
+        "GenerateCoT"
+      ]
+    ],
+    "after": [
+      [
+        "Generate",
+        "ScEnsemble"
+      ],
+      [
+        "MultiGenerateCoT",
+        "ScEnsemble",
+        "Programmer"
+      ],
+      [
+        "Programmer",
+        "Generate"
+      ],
+      [
+        "Generate",
+        "ScEnsemble",
+        "SelfRefine"
+      ]
+    ]
+  },
+  {
+    "position": 34,
+    "before": [
+      [
+        "Generate"
+      ]
+    ],
+    "after": [
+      [
+        "Generate"
+      ]
+    ]
+  },
+  {
+    "position": 35,
+    "before": [
+      [
+        "GenerateCoT",
+        "Programmer"
+      ],
+      [
+        "Programmer",
+        "ScEnsemble",
+        "MultiGenerateCoT"
+      ],
+      [
+        "GenerateCoT",
+        "EarlyStop"
+      ]
+    ],
+    "after": [
+      [
+        "Generate"
+      ]
+    ]
+  },
+  {
+    "position": 36,
+    "before": [
+      [
+        "Generate"
+      ]
+    ],
+    "after": [
+      [
+        "Generate"
+      ]
+    ]
+  },
+  {
+    "position": 37,
+    "before": [
+      [
+        "Generate"
+      ]
+    ],
+    "after": [
+      [
+        "Generate"
+      ]
+    ]
+  },
+  {
+    "position": 38,
+    "before": [
+      [
+        "Generate"
+      ]
+    ],
+    "after": [
+      [
+        "Generate"
+      ]
+    ]
+  },
+  {
+    "position": 39,
+    "before": [
+      [
+        "GenerateCoT",
+        "Programmer"
+      ],
+      [
+        "Programmer",
+        "ScEnsemble",
+        "MultiGenerateCoT"
+      ],
+      [
+        "EarlyStop",
+        "ScEnsemble",
+        "SelfRefine"
+      ]
+    ],
+    "after": [
+      [
+        "MultiGenerateCoT",
+        "Generate"
+      ],
+      [
+        "Programmer",
+        "ScEnsemble",
+        "EarlyStop"
+      ]
+    ]
+  },
+  {
+    "position": 40,
+    "before": [
+      [
+        "Generate"
+      ]
+    ],
+    "after": [
+      [
+        "Generate"
+      ]
+    ]
+  },
+  {
+    "position": 41,
+    "before": [
+      [
+        "GenerateCoT",
+        "SelfRefine",
+        "ScEnsemble"
+      ],
+      [
+        "Generate",
+        "SelfRefine",
+        "Programmer"
+      ],
+      [
+        "Generate",
+        "GenerateCoT",
+        "ScEnsemble"
+      ],
+      [
+        "Generate",
+        "EarlyStop",
+        "Programmer"
+      ]
+    ],
+    "after": [
+      [
+        "Generate",
+        "SelfRefine"
+      ],
+      [
+        "SelfRefine",
+        "Generate",
+        "Programmer"
+      ],
+      [
+        "ScEnsemble",
+        "EarlyStop"
+      ]
+    ]
+  },
+  {
+    "position": 42,
+    "before": [
+      [
+        "GenerateCoT",
+        "SelfRefine",
+        "MultiGenerateCoT"
+      ],
+      [
+        "Programmer",
+        "MultiGenerateCoT",
+        "EarlyStop"
+      ]
+    ],
+    "after": [
+      [
+        "GenerateCoT",
+        "SelfRefine",
+        "MultiGenerateCoT"
+      ],
+      [
+        "Programmer",
+        "MultiGenerateCoT",
+        "EarlyStop"
+      ]
+    ]
+  },
+  {
+    "position": 43,
+    "before": [
+      [
+        "MultiGenerateCoT",
+        "Programmer",
+        "GenerateCoT"
+      ],
+      [
+        "ScEnsemble",
+        "MultiGenerateCoT",
+        "Programmer"
+      ],
+      [
+        "ScEnsemble",
+        "GenerateCoT"
+      ],
+      [
+        "Generate",
+        "MultiGenerateCoT",
+        "EarlyStop"
+      ]
+    ],
+    "after": [
+      [
+        "MultiGenerateCoT",
+        "Programmer",
+        "GenerateCoT",
+        "ScEnsemble"
+      ],
+      [
+        "SelfRefine",
+        "Programmer"
+      ],
+      [
+        "Programmer",
+        "Generate"
+      ],
+      [
+        "GenerateCoT",
+        "ScEnsemble"
+      ]
+    ]
+  },
+  {
+    "position": 44,
+    "before": [
+      [
+        "Generate"
+      ]
+    ],
+    "after": [
+      [
+        "Generate",
+        "SelfRefine"
+      ],
+      [
+        "ScEnsemble",
+        "Generate",
+        "Programmer"
+      ],
+      [
+        "SelfRefine",
+        "ScEnsemble",
+        "Programmer"
+      ],
+      [
+        "GenerateCoT",
+        "EarlyStop",
+        "Programmer"
+      ]
+    ]
+  },
+  {
+    "position": 45,
+    "before": [
+      [
+        "MultiGenerateCoT",
+        "Programmer",
+        "GenerateCoT"
+      ],
+      [
+        "Generate",
+        "GenerateCoT",
+        "MultiGenerateCoT"
+      ],
+      [
+        "ScEnsemble",
+        "GenerateCoT"
+      ],
+      [
+        "Programmer",
+        "Generate",
+        "ScEnsemble"
+      ]
+    ],
+    "after": [
+      [
+        "Generate",
+        "ScEnsemble"
+      ],
+      [
+        "SelfRefine",
+        "EarlyStop"
+      ]
+    ]
+  },
+  {
+    "position": 46,
+    "before": [
+      [
+        "Generate"
+      ]
+    ],
+    "after": [
+      [
+        "Generate"
+      ]
+    ]
+  },
+  {
+    "position": 47,
+    "before": [
+      [
+        "GenerateCoT",
+        "SelfRefine",
+        "ScEnsemble"
+      ],
+      [
+        "Generate",
+        "SelfRefine",
+        "ScEnsemble"
+      ],
+      [
+        "EarlyStop",
+        "ScEnsemble",
+        "GenerateCoT"
+      ]
+    ],
+    "after": [
+      [
+        "GenerateCoT",
+        "SelfRefine",
+        "ScEnsemble"
+      ],
+      [
+        "Generate",
+        "SelfRefine"
+      ],
+      [
+        "MultiGenerateCoT",
+        "SelfRefine",
+        "ScEnsemble"
+      ],
+      [
+        "GenerateCoT",
+        "Programmer",
+        "SelfRefine"
+      ]
+    ]
+  },
+  {
+    "position": 48,
+    "before": [
+      [
+        "MultiGenerateCoT",
+        "GenerateCoT",
+        "Generate"
+      ],
+      [
+        "GenerateCoT",
+        "SelfRefine"
+      ],
+      [
+        "MultiGenerateCoT",
+        "Programmer",
+        "Generate"
+      ],
+      [
+        "EarlyStop",
+        "GenerateCoT",
+        "MultiGenerateCoT"
+      ]
+    ],
+    "after": [
+      [
+        "MultiGenerateCoT",
+        "GenerateCoT",
+        "Generate"
+      ],
+      [
+        "GenerateCoT",
+        "SelfRefine",
+        "EarlyStop"
+      ]
+    ]
+  },
+  {
+    "position": 49,
+    "before": [
+      [
+        "Generate",
+        "SelfRefine",
+        "GenerateCoT"
+      ],
+      [
+        "Programmer",
+        "Generate",
+        "GenerateCoT"
+      ],
+      [
+        "Programmer",
+        "EarlyStop",
+        "ScEnsemble"
+      ]
+    ],
+    "after": [
+      [
+        "Generate",
+        "SelfRefine"
+      ],
+      [
+        "Generate",
+        "ScEnsemble",
+        "SelfRefine"
+      ],
+      [
+        "Generate",
+        "ScEnsemble"
+      ],
+      [
+        "SelfRefine",
+        "GenerateCoT",
+        "MultiGenerateCoT"
+      ]
+    ]
+  },
+  {
+    "position": 50,
+    "before": [
+      [
+        "Generate"
+      ]
+    ],
+    "after": [
+      [
+        "Generate",
+        "SelfRefine"
+      ],
+      [
+        "Programmer",
+        "GenerateCoT",
+        "EarlyStop"
+      ]
+    ]
+  }
+]

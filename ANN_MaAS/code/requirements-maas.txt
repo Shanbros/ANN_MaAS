@@ -1,0 +1,4 @@
+-r requirements.txt
+torch==2.15.0+cpu
+sentence-transformers==6.3.0
+numpy==2.5.5

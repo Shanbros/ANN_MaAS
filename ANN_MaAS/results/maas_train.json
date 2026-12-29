@@ -1,0 +1,235 @@
+{
+  "rows": [
+    {
+      "id": "2fb7d5b6ffacc5e323fef229901482e6b66e65764e7fa982388c0b4f4e5ce43d",
+      "correct": true,
+      "routes": [
+        [
+          "MultiGenerateCoT",
+          "Programmer",
+          "ScEnsemble"
+        ],
+        [
+          "Generate",
+          "MultiGenerateCoT",
+          "Programmer"
+        ],
+        [
+          "GenerateCoT",
+          "Programmer"
+        ],
+        [
+          "EarlyStop",
+          "ScEnsemble"
+        ]
+      ],
+      "answer": "1334349120"
+    },
+    {
+      "id": "ab15ac421db11587db72ec3ae62f112acb788473073e394b5f2829ca75c61a67",
+      "correct": true,
+      "routes": [
+        [
+          "Generate",
+          "SelfRefine",
+          "ScEnsemble"
+        ],
+        [
+          "Generate",
+          "EarlyStop",
+          "ScEnsemble"
+        ]
+      ],
+      "answer": "25"
+    },
+    {
+      "id": "f15a34c2bf7ec7d8273e555d0fdbf5868677ef7239141e4eed26e306fb2f7ee7",
+      "error": "OperatorContractError"
+    },
+    {
+      "id": "0b4a19766a6000103648ec72a2663b5a5019173b0fcfdb7e851e7b03b6915198",
+      "correct": true,
+      "routes": [
+        [
+          "Generate",
+          "Programmer"
+        ],
+        [
+          "EarlyStop",
+          "ScEnsemble",
+          "Generate"
+        ]
+      ],
+      "answer": "8778902"
+    },
+    {
+      "id": "e5dbfc5b4e41fb868cc102dcdef941ae865bb02687210fd701b7c23ba410ba28",
+      "correct": true,
+      "routes": [
+        [
+          "GenerateCoT",
+          "Generate"
+        ],
+        [
+          "MultiGenerateCoT",
+          "SelfRefine",
+          "EarlyStop"
+        ]
+      ],
+      "answer": "34"
+    },
+    {
+      "id": "cfd73b5b79ab85ce48ffa2ec07eeb885bc77bd7ad1a794c777272caa3eb050a7",
+      "correct": true,
+      "routes": [
+        [
+          "MultiGenerateCoT",
+          "Generate"
+        ],
+        [
+          "EarlyStop",
+          "Generate"
+        ]
+      ],
+      "answer": "60"
+    },
+    {
+      "id": "6224f4ef6dc752bc7dead76564201bbd14aa7ab5a99b836de27f85cbd052e7e7",
+      "correct": true,
+      "routes": [
+        [
+          "Generate"
+        ],
+        [
+          "EarlyStop",
+          "Programmer"
+        ]
+      ],
+      "answer": "9770585"
+    },
+    {
+      "id": "fe7b9c1b3645d1e4475a7cc4533a8f1f4b52c006bc11a3dfb34006f4e53b4e27",
+      "correct": true,
+      "routes": [
+        [
+          "Generate",
+          "ScEnsemble"
+        ],
+        [
+          "GenerateCoT",
+          "SelfRefine",
+          "Programmer"
+        ],
+        [
+          "Programmer",
+          "Generate",
+          "SelfRefine"
+        ],
+        [
+          "ScEnsemble",
+          "MultiGenerateCoT",
+          "Programmer"
+        ]
+      ],
+      "answer": "6"
+    },
+    {
+      "id": "196084e2318c8bf01c46300281201f3db599c8d35e58b8ba436fc51ea5b64d8f",
+      "correct": true,
+      "routes": [
+        [
+          "MultiGenerateCoT",
+          "SelfRefine",
+          "Generate"
+        ],
+        [
+          "Programmer",
+          "SelfRefine"
+        ],
+        [
+          "Programmer",
+          "MultiGenerateCoT"
+        ],
+        [
+          "SelfRefine",
+          "EarlyStop"
+        ]
+      ],
+      "answer": "4633315"
+    },
+    {
+      "id": "dd17573106cc52f4a440dba50f6e2a5f021cf542b2ab9030a8ba1e6be8a36531",
+      "correct": true,
+      "routes": [
+        [
+          "Generate",
+          "SelfRefine"
+        ],
+        [
+          "ScEnsemble",
+          "EarlyStop"
+        ]
+      ],
+      "answer": "4174244"
+    },
+    {
+      "id": "26742dad044ae53f4fa990a4a13a356dc0da1e592d23f952452e431ba48c7c06",
+      "correct": true,
+      "routes": [
+        [
+          "Generate",
+          "ScEnsemble"
+        ],
+        [
+          "EarlyStop",
+          "Programmer"
+        ]
+      ],
+      "answer": "26"
+    },
+    {
+      "id": "fae599012fc002d560d1661285bcb92b9647f6a02af3d7a7f50ca37f4a39bb32",
+      "correct": true,
+      "routes": [
+        [
+          "GenerateCoT",
+          "Generate"
+        ],
+        [
+          "Generate",
+          "SelfRefine"
+        ],
+        [
+          "Generate",
+          "EarlyStop",
+          "Programmer"
+        ]
+      ],
+      "answer": "3779684"
+    }
+  ],
+  "updates": [
+    {
+      "batch": 0,
+      "loss": 8.193608283996582,
+      "valid": 3
+    },
+    {
+      "batch": 1,
+      "loss": 8.39655876159668,
+      "valid": 4
+    },
+    {
+      "batch": 2,
+      "loss": 7.724999904632568,
+      "valid": 4
+    }
+  ],
+  "delta_l1": 1701.2833300828934,
+  "usage": {
+    "requests": 55,
+    "prompt_tokens": 57717,
+    "completion_tokens": 14196,
+    "estimated_cost_cny": 0.039935399999999996
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "revision": "ann-maas-reproduction-1",
+  "owner_authorized_reproduction": true,
+  "decision_owner": "primary_agent",
+  "tracks": ["ann", "maas"],
+  "project_budget_cap_cny": 10000,
+  "token_limits": "provider_managed",
+  "reset_historical_spend": false,
+  "paid_dispatch_owner": "primary_agent",
+  "require_provider_and_limits_before_dispatch": true,
+  "allow_reuse_of_development_samples": true,
+  "formal_large_run_requires_clear_improvement": true,
+  "formal_large_run_default": "blocked",
+  "claim_fresh_evaluation_on_reused_data": false,
+  "primary_metric": "fixed_denominator_accuracy",
+  "paired_controls": ["question_id", "model", "scorer", "seed", "forward_limits"],
+  "report": ["correct", "incorrect", "invalid", "missing", "wins", "losses", "ties", "requests", "usage", "cost"]
+}

@@ -1,0 +1,332 @@
+{
+  "DeepSeek 1 / all_at_once": {
+    "agent": {
+      "correct": 93,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 64,
+      "valid": 181
+    }
+  },
+  "DeepSeek 1 / binary_search": {
+    "agent": {
+      "correct": 93,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 47,
+      "valid": 181
+    }
+  },
+  "DeepSeek 1 / step_by_step": {
+    "agent": {
+      "correct": 105,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 40,
+      "valid": 181
+    }
+  },
+  "DeepSeek 2 / all_at_once": {
+    "agent": {
+      "correct": 111,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 39,
+      "valid": 181
+    }
+  },
+  "DeepSeek 2 / binary_search": {
+    "agent": {
+      "correct": 61,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 19,
+      "valid": 181
+    }
+  },
+  "DeepSeek 2 / step_by_step": {
+    "agent": {
+      "correct": 83,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 44,
+      "valid": 181
+    }
+  },
+  "DeepSeek 3 / all_at_once": {
+    "agent": {
+      "correct": 112,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 32,
+      "valid": 181
+    }
+  },
+  "DeepSeek 3 / binary_search": {
+    "agent": {
+      "correct": 84,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 22,
+      "valid": 181
+    }
+  },
+  "DeepSeek 3 / step_by_step": {
+    "agent": {
+      "correct": 84,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 45,
+      "valid": 181
+    }
+  },
+  "Qwen 1 / all_at_once": {
+    "agent": {
+      "correct": 105,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 22,
+      "valid": 181
+    }
+  },
+  "Qwen 1 / binary_search": {
+    "agent": {
+      "correct": 73,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 30,
+      "valid": 181
+    }
+  },
+  "Qwen 1 / step_by_step": {
+    "agent": {
+      "correct": 56,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 20,
+      "valid": 181
+    }
+  },
+  "Qwen 2 / all_at_once": {
+    "agent": {
+      "correct": 105,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 22,
+      "valid": 181
+    }
+  },
+  "Qwen 2 / binary_search": {
+    "agent": {
+      "correct": 89,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 33,
+      "valid": 181
+    }
+  },
+  "Qwen 2 / step_by_step": {
+    "agent": {
+      "correct": 76,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 30,
+      "valid": 181
+    }
+  },
+  "Qwen 3 / all_at_once": {
+    "agent": {
+      "correct": 105,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 22,
+      "valid": 181
+    }
+  },
+  "Qwen 3 / binary_search": {
+    "agent": {
+      "correct": 88,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 33,
+      "valid": 181
+    }
+  },
+  "Qwen 3 / step_by_step": {
+    "agent": {
+      "correct": 76,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 30,
+      "valid": 181
+    }
+  },
+  "Gemma 1 / all_at_once": {
+    "agent": {
+      "correct": 77,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 14,
+      "valid": 181
+    }
+  },
+  "Gemma 1 / binary_search": {
+    "agent": {
+      "correct": 78,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 23,
+      "valid": 181
+    }
+  },
+  "Gemma 1 / step_by_step": {
+    "agent": {
+      "correct": 64,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 31,
+      "valid": 181
+    }
+  },
+  "Gemma 2 / all_at_once": {
+    "agent": {
+      "correct": 77,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 14,
+      "valid": 181
+    }
+  },
+  "Gemma 2 / binary_search": {
+    "agent": {
+      "correct": 78,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 23,
+      "valid": 181
+    }
+  },
+  "Gemma 2 / step_by_step": {
+    "agent": {
+      "correct": 64,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 31,
+      "valid": 181
+    }
+  },
+  "Gemma 3 / all_at_once": {
+    "agent": {
+      "correct": 77,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 14,
+      "valid": 181
+    }
+  },
+  "Gemma 3 / binary_search": {
+    "agent": {
+      "correct": 78,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 23,
+      "valid": 181
+    }
+  },
+  "Gemma 3 / step_by_step": {
+    "agent": {
+      "correct": 64,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 31,
+      "valid": 181
+    }
+  },
+  "Qwen+ 1 / all_at_once": {
+    "agent": {
+      "correct": 116,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 24,
+      "valid": 181
+    }
+  },
+  "Qwen+ 1 / binary_search": {
+    "agent": {
+      "correct": 68,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 23,
+      "valid": 181
+    }
+  },
+  "Qwen+ 1 / step_by_step": {
+    "agent": {
+      "correct": 20,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 8,
+      "valid": 181
+    }
+  },
+  "Qwen+ 2 / all_at_once": {
+    "agent": {
+      "correct": 117,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 23,
+      "valid": 181
+    }
+  },
+  "Qwen+ 2 / binary_search": {
+    "agent": {
+      "correct": 67,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 20,
+      "valid": 181
+    }
+  },
+  "Qwen+ 2 / step_by_step": {
+    "agent": {
+      "correct": 24,
+      "valid": 184
+    },
+    "step_exact": {
+      "correct": 11,
+      "valid": 181
+    }
+  }
+}

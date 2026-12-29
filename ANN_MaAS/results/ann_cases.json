@@ -1,0 +1,96 @@
+[
+  {
+    "position": 43,
+    "steps": [
+      {
+        "layer": "plan",
+        "node": "main",
+        "answer": 16,
+        "equation": "(8 / 4) * (4 * 4)"
+      },
+      {
+        "layer": "plan",
+        "node": "aggregator",
+        "answer": 32
+      },
+      {
+        "layer": "solve",
+        "node": "main",
+        "answer": 16,
+        "equation": "(8 / 4) * (4 * 4)"
+      },
+      {
+        "layer": "solve",
+        "node": "review",
+        "answer": 16,
+        "equation": "(8 / 4) * (4 * 4)"
+      },
+      {
+        "layer": "solve",
+        "node": "aggregator",
+        "answer": 32
+      },
+      {
+        "layer": "verify",
+        "node": "main",
+        "answer": 16,
+        "equation": "(8 / 4) * (4 * 4)"
+      },
+      {
+        "layer": "verify",
+        "node": "aggregator",
+        "answer": 32
+      }
+    ]
+  },
+  {
+    "position": 46,
+    "steps": [
+      {
+        "layer": "plan",
+        "node": "main",
+        "answer": 35,
+        "equation": "(24 / 3 - 1) * 5"
+      },
+      {
+        "layer": "plan",
+        "node": "review",
+        "answer": 35,
+        "equation": "(24 / 3 - 1) * 5"
+      },
+      {
+        "layer": "plan",
+        "node": "aggregator",
+        "answer": 35
+      },
+      {
+        "layer": "solve",
+        "node": "main",
+        "answer": 35,
+        "equation": "(24 / 3 - 1) * 5"
+      },
+      {
+        "layer": "solve",
+        "node": "review",
+        "answer": 35,
+        "equation": "(24 / 3 - 1) * 5"
+      },
+      {
+        "layer": "solve",
+        "node": "aggregator",
+        "answer": 35
+      },
+      {
+        "layer": "verify",
+        "node": "main",
+        "answer": 35,
+        "equation": "(24 / 3 - 1) * 5"
+      },
+      {
+        "layer": "verify",
+        "node": "aggregator",
+        "answer": 35
+      }
+    ]
+  }
+]
