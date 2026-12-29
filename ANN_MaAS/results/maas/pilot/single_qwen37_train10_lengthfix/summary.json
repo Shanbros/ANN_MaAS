@@ -1,0 +1,16 @@
+{
+  "status": "ended",
+  "condition": "single_model_baseline",
+  "total": 10,
+  "completed": 10,
+  "correct": 7,
+  "accuracy": 0.7,
+  "usage": {
+    "requests": 10,
+    "prompt_tokens": 1195,
+    "completion_tokens": 28,
+    "estimated_cost_cny": 0.002614
+  },
+  "pilot_only": true,
+  "heldout_accessed": false
+}

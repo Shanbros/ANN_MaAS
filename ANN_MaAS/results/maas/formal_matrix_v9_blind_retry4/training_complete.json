@@ -1,0 +1,36 @@
+{
+  "status": "conditions_in_progress",
+  "usage": {
+    "requests": 1492,
+    "prompt_tokens": 416803,
+    "completion_tokens": 24109,
+    "estimated_cost_cny": 1.113165599999999
+  },
+  "heldout_manifest_sha256": "8615551083351551cf0ae54cba0c9c9750b1873965296fe68d64f921106522ff",
+  "models": [
+    "qwen3.7-plus",
+    "qwen3.8-flash"
+  ],
+  "conditions": [
+    "single_model",
+    "vanilla",
+    "random_architecture",
+    "heuristic_router",
+    "maas_frozen_pi",
+    "maas_style",
+    "maas_learned_pi_no_tuner"
+  ],
+  "completed_conditions": [
+    "maas_style"
+  ],
+  "completed_by_model": {
+    "qwen3.7-plus": [
+      "maas_style"
+    ],
+    "qwen3.8-flash": [
+      "maas_style"
+    ]
+  },
+  "protected_test_reserve_cny": 63.556416000000006,
+  "heldout_targets_loaded": false
+}

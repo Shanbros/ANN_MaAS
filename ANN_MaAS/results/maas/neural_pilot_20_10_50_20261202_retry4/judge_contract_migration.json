@@ -1,0 +1,34 @@
+{
+  "previous_identity": {
+    "manifest_sha256": "d157b8b170b8ad3660d7a2df396558ed61ebafb47b6b75c1630c4e28f227cf23",
+    "code_hashes": {
+      "scripts/run_maas_neural_pilot.py": "a8bf706f26ff7526286bd84bbacf9167372a561f224fc95b351679e9c4c49b46",
+      "src/maas_paper_workflow.py": "7406f369217c97bbed5b92d276e908fbddcbbfb3b064a05955fb078af24501da",
+      "src/maas_neural.py": "0fb043b9082e7f602b8aae888f94faed203770aa9aa799f8ce5c70d56a086911",
+      "src/maas_neural_checkpoint.py": "4860eee1fa6bb281892d1fb9eecf382a584b3609bcfb353b99f6ca01f9a1613f",
+      "src/maas_reference_prompts.py": "a41b06ed705dda00e4833a1a28728794fcdc6198cbbe3ca9d6331d526439d22f",
+      "src/maas_arithmetic.py": "c3a007efe8a32e340d54b98d10f6427357a563e27a77522c58f31b7156c8b13b",
+      "src/api_adapter.py": "606d35ecd2b518c3db3e2a0f6f0330347b2235d5914c6e666849bc214ce7d532"
+    },
+    "transport_retries": 6,
+    "max_cost_cny": 100,
+    "max_requests": 20000
+  },
+  "new_identity": {
+    "manifest_sha256": "d157b8b170b8ad3660d7a2df396558ed61ebafb47b6b75c1630c4e28f227cf23",
+    "code_hashes": {
+      "scripts/run_maas_neural_pilot.py": "bc36faad0ebfae5b827380c25dcbe4b2ce5c63b9a5aa1689099909df208f5ae8",
+      "src/maas_paper_workflow.py": "b0cf7240d3e58056e110cf319a2780b6311eff00e8f40b78137f2d100e0cbd4c",
+      "src/maas_neural.py": "0fb043b9082e7f602b8aae888f94faed203770aa9aa799f8ce5c70d56a086911",
+      "src/maas_neural_checkpoint.py": "4860eee1fa6bb281892d1fb9eecf382a584b3609bcfb353b99f6ca01f9a1613f",
+      "src/maas_reference_prompts.py": "a41b06ed705dda00e4833a1a28728794fcdc6198cbbe3ca9d6331d526439d22f",
+      "src/maas_arithmetic.py": "c3a007efe8a32e340d54b98d10f6427357a563e27a77522c58f31b7156c8b13b",
+      "src/api_adapter.py": "606d35ecd2b518c3db3e2a0f6f0330347b2235d5914c6e666849bc214ce7d532"
+    },
+    "transport_retries": 6,
+    "max_cost_cny": 100,
+    "max_requests": 20000
+  },
+  "reason": "explicit JSON response contract added to Judge; training checkpoints retained",
+  "heldout_started": false
+}

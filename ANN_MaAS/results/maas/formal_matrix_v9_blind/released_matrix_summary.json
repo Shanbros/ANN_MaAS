@@ -1,0 +1,96 @@
+{
+  "status": "released",
+  "manifest_sha256": "8615551083351551cf0ae54cba0c9c9750b1873965296fe68d64f921106522ff",
+  "aggregates": {
+    "qwen3.7-plus/single_model": {
+      "total": 200,
+      "completed": 200,
+      "correct": 145,
+      "accuracy": 0.725
+    },
+    "qwen3.7-plus/vanilla": {
+      "total": 200,
+      "completed": 199,
+      "correct": 132,
+      "accuracy": 0.66
+    },
+    "qwen3.7-plus/random_architecture": {
+      "total": 200,
+      "completed": 200,
+      "correct": 129,
+      "accuracy": 0.645
+    },
+    "qwen3.7-plus/heuristic_router": {
+      "total": 200,
+      "completed": 199,
+      "correct": 136,
+      "accuracy": 0.68
+    },
+    "qwen3.7-plus/maas_frozen_pi": {
+      "total": 200,
+      "completed": 199,
+      "correct": 128,
+      "accuracy": 0.64
+    },
+    "qwen3.7-plus/maas_style": {
+      "total": 200,
+      "completed": 200,
+      "correct": 122,
+      "accuracy": 0.61
+    },
+    "qwen3.7-plus/maas_learned_pi_no_tuner": {
+      "total": 200,
+      "completed": 200,
+      "correct": 129,
+      "accuracy": 0.645
+    },
+    "qwen3.8-flash/single_model": {
+      "total": 200,
+      "completed": 200,
+      "correct": 101,
+      "accuracy": 0.505
+    },
+    "qwen3.8-flash/vanilla": {
+      "total": 200,
+      "completed": 200,
+      "correct": 101,
+      "accuracy": 0.505
+    },
+    "qwen3.8-flash/random_architecture": {
+      "total": 200,
+      "completed": 200,
+      "correct": 100,
+      "accuracy": 0.5
+    },
+    "qwen3.8-flash/heuristic_router": {
+      "total": 200,
+      "completed": 200,
+      "correct": 97,
+      "accuracy": 0.485
+    },
+    "qwen3.8-flash/maas_frozen_pi": {
+      "total": 200,
+      "completed": 200,
+      "correct": 100,
+      "accuracy": 0.5
+    },
+    "qwen3.8-flash/maas_style": {
+      "total": 200,
+      "completed": 200,
+      "correct": 99,
+      "accuracy": 0.495
+    },
+    "qwen3.8-flash/maas_learned_pi_no_tuner": {
+      "total": 200,
+      "completed": 199,
+      "correct": 100,
+      "accuracy": 0.5
+    }
+  },
+  "usage": {
+    "requests": 7344,
+    "prompt_tokens": 29097,
+    "completion_tokens": 989,
+    "estimated_cost_cny": 4.373179800000004
+  }
+}

@@ -1,0 +1,537 @@
+{
+  "model": "qwen3.7-plus",
+  "checkpoint": "results\\maas\\api_repro_30cae10cf9d1\\batch_4",
+  "seed": 42,
+  "status": "complete",
+  "items": [
+    {
+      "id": "781f6d3c63d318969054f717736013a82a1910714994a5ee82f882137da2079f",
+      "subject": "algebra",
+      "source": "data/raw/MATH/train/algebra/2550.json"
+    },
+    {
+      "id": "3eccc4838f57ab78c4b5515c8ba2213d987ddb76c4b53ebfb02f5fc91fa2d7ca",
+      "subject": "algebra",
+      "source": "data/raw/MATH/train/algebra/1407.json"
+    },
+    {
+      "id": "50085daca8ebf259a18e5c06d696df9cab6373b1329a0e0a5bd0b89d13b90382",
+      "subject": "counting_and_probability",
+      "source": "data/raw/MATH/train/counting_and_probability/111.json"
+    },
+    {
+      "id": "13af83f2234d8564f5e5d2943dc56fe6b2ab379cae5046e4ae5a52d02ce1da1f",
+      "subject": "counting_and_probability",
+      "source": "data/raw/MATH/train/counting_and_probability/5049.json"
+    },
+    {
+      "id": "d4311619bf7b6b264b3d3ed59b20a3cc68c56861ffabcb6abf5501ab08f22be8",
+      "subject": "geometry",
+      "source": "data/raw/MATH/train/geometry/6047.json"
+    },
+    {
+      "id": "49b22a2caf5843320829b1e4322f46175893a65195c5c7cde38eeb0db81257c0",
+      "subject": "geometry",
+      "source": "data/raw/MATH/train/geometry/6040.json"
+    },
+    {
+      "id": "0a5ebcbbe1b2f2d83d56f461862e88b2c58dc15e858b7332e6ff758d4b2030c1",
+      "subject": "intermediate_algebra",
+      "source": "data/raw/MATH/train/intermediate_algebra/1412.json"
+    },
+    {
+      "id": "9d2142a26113c9c01c775d744097f21f2e486478cbd6ea403bedf021146197dc",
+      "subject": "intermediate_algebra",
+      "source": "data/raw/MATH/train/intermediate_algebra/9018.json"
+    },
+    {
+      "id": "9ad6115b7ea9b2ff99de58b19a23029dad3845aa9bfdb42032be3356626de7e5",
+      "subject": "number_theory",
+      "source": "data/raw/MATH/train/number_theory/1255.json"
+    },
+    {
+      "id": "569bd78c6b8742c41e30778e8998493954b0f6776179ad112dbffa8d5f2904fa",
+      "subject": "number_theory",
+      "source": "data/raw/MATH/train/number_theory/912.json"
+    },
+    {
+      "id": "851ac1924d226e8e3da3ec55af649fdcec6fac4ba2288fc4b3db556a81eac72f",
+      "subject": "prealgebra",
+      "source": "data/raw/MATH/train/prealgebra/1161.json"
+    },
+    {
+      "id": "ca1d17a044b3fbd6ee349dc351cd3d0f61ea0670f8fc6c0c885130956a06ad8c",
+      "subject": "prealgebra",
+      "source": "data/raw/MATH/train/prealgebra/435.json"
+    },
+    {
+      "id": "49f9ac9adeae1ff0a286a3adb19efd48724ca477890ec7dc48098a5b55b0b501",
+      "subject": "precalculus",
+      "source": "data/raw/MATH/train/precalculus/66.json"
+    },
+    {
+      "id": "b5566c690879add2e6ad0e2938948d4168aae566607d930ba948c162ffc88c82",
+      "subject": "precalculus",
+      "source": "data/raw/MATH/train/precalculus/1054.json"
+    }
+  ],
+  "results": [
+    {
+      "id": "781f6d3c63d318969054f717736013a82a1910714994a5ee82f882137da2079f",
+      "phase": "before",
+      "answer": "38",
+      "routes": [
+        [
+          "Generate"
+        ]
+      ],
+      "status": "correct",
+      "calls": 2
+    },
+    {
+      "id": "781f6d3c63d318969054f717736013a82a1910714994a5ee82f882137da2079f",
+      "phase": "after",
+      "answer": "38",
+      "routes": [
+        [
+          "Generate"
+        ]
+      ],
+      "status": "correct",
+      "calls": 2
+    },
+    {
+      "id": "3eccc4838f57ab78c4b5515c8ba2213d987ddb76c4b53ebfb02f5fc91fa2d7ca",
+      "phase": "after",
+      "answer": "10",
+      "routes": [
+        [
+          "Generate"
+        ],
+        [
+          "Generate",
+          "GenerateCoT",
+          "ScEnsemble"
+        ],
+        [
+          "SelfRefine",
+          "MultiGenerateCoT",
+          "GenerateCoT"
+        ],
+        [
+          "GenerateCoT",
+          "SelfRefine",
+          "EarlyStop"
+        ]
+      ],
+      "status": "correct",
+      "calls": 6
+    },
+    {
+      "id": "3eccc4838f57ab78c4b5515c8ba2213d987ddb76c4b53ebfb02f5fc91fa2d7ca",
+      "phase": "before",
+      "answer": "10",
+      "routes": [
+        [
+          "Generate",
+          "Programmer",
+          "SelfRefine"
+        ],
+        [
+          "MultiGenerateCoT",
+          "ScEnsemble",
+          "Generate"
+        ],
+        [
+          "Programmer",
+          "MultiGenerateCoT",
+          "GenerateCoT"
+        ],
+        [
+          "GenerateCoT",
+          "EarlyStop",
+          "Generate"
+        ]
+      ],
+      "status": "correct",
+      "calls": 6
+    },
+    {
+      "id": "50085daca8ebf259a18e5c06d696df9cab6373b1329a0e0a5bd0b89d13b90382",
+      "phase": "before",
+      "answer": "200",
+      "routes": [
+        [
+          "Generate"
+        ]
+      ],
+      "status": "correct",
+      "calls": 2
+    },
+    {
+      "id": "50085daca8ebf259a18e5c06d696df9cab6373b1329a0e0a5bd0b89d13b90382",
+      "phase": "after",
+      "answer": "200",
+      "routes": [
+        [
+          "Generate"
+        ]
+      ],
+      "status": "correct",
+      "calls": 2
+    },
+    {
+      "id": "13af83f2234d8564f5e5d2943dc56fe6b2ab379cae5046e4ae5a52d02ce1da1f",
+      "phase": "after",
+      "status": "invalid",
+      "error": "OutputIncomplete",
+      "calls": 1
+    },
+    {
+      "id": "13af83f2234d8564f5e5d2943dc56fe6b2ab379cae5046e4ae5a52d02ce1da1f",
+      "phase": "before",
+      "status": "invalid",
+      "error": "OutputIncomplete",
+      "calls": 1
+    },
+    {
+      "id": "d4311619bf7b6b264b3d3ed59b20a3cc68c56861ffabcb6abf5501ab08f22be8",
+      "phase": "before",
+      "answer": "118",
+      "routes": [
+        [
+          "Generate",
+          "SelfRefine",
+          "GenerateCoT"
+        ],
+        [
+          "Generate",
+          "GenerateCoT",
+          "ScEnsemble"
+        ],
+        [
+          "ScEnsemble",
+          "Generate",
+          "EarlyStop"
+        ]
+      ],
+      "status": "correct",
+      "calls": 6
+    },
+    {
+      "id": "d4311619bf7b6b264b3d3ed59b20a3cc68c56861ffabcb6abf5501ab08f22be8",
+      "phase": "after",
+      "answer": "118",
+      "routes": [
+        [
+          "Generate",
+          "SelfRefine",
+          "GenerateCoT"
+        ],
+        [
+          "Generate",
+          "GenerateCoT",
+          "ScEnsemble"
+        ],
+        [
+          "ScEnsemble",
+          "Generate"
+        ],
+        [
+          "Programmer",
+          "GenerateCoT",
+          "SelfRefine"
+        ]
+      ],
+      "status": "correct",
+      "calls": 6
+    },
+    {
+      "id": "49b22a2caf5843320829b1e4322f46175893a65195c5c7cde38eeb0db81257c0",
+      "phase": "after",
+      "status": "invalid",
+      "error": "OutputIncomplete",
+      "calls": 1
+    },
+    {
+      "id": "49b22a2caf5843320829b1e4322f46175893a65195c5c7cde38eeb0db81257c0",
+      "phase": "before",
+      "status": "invalid",
+      "error": "OutputIncomplete",
+      "calls": 1
+    },
+    {
+      "id": "0a5ebcbbe1b2f2d83d56f461862e88b2c58dc15e858b7332e6ff758d4b2030c1",
+      "phase": "before",
+      "status": "invalid",
+      "error": "OutputIncomplete",
+      "calls": 1
+    },
+    {
+      "id": "0a5ebcbbe1b2f2d83d56f461862e88b2c58dc15e858b7332e6ff758d4b2030c1",
+      "phase": "after",
+      "status": "invalid",
+      "error": "OutputIncomplete",
+      "calls": 1
+    },
+    {
+      "id": "9d2142a26113c9c01c775d744097f21f2e486478cbd6ea403bedf021146197dc",
+      "phase": "after",
+      "answer": "2005",
+      "routes": [
+        [
+          "MultiGenerateCoT",
+          "GenerateCoT"
+        ],
+        [
+          "GenerateCoT",
+          "EarlyStop",
+          "Programmer"
+        ]
+      ],
+      "status": "correct",
+      "calls": 6
+    },
+    {
+      "id": "9d2142a26113c9c01c775d744097f21f2e486478cbd6ea403bedf021146197dc",
+      "phase": "before",
+      "answer": "2005",
+      "routes": [
+        [
+          "GenerateCoT",
+          "Programmer",
+          "Generate"
+        ],
+        [
+          "Programmer",
+          "SelfRefine",
+          "EarlyStop"
+        ]
+      ],
+      "status": "correct",
+      "calls": 6
+    },
+    {
+      "id": "9ad6115b7ea9b2ff99de58b19a23029dad3845aa9bfdb42032be3356626de7e5",
+      "phase": "before",
+      "answer": "26",
+      "routes": [
+        [
+          "GenerateCoT",
+          "SelfRefine",
+          "Generate"
+        ],
+        [
+          "ScEnsemble",
+          "MultiGenerateCoT",
+          "Generate"
+        ],
+        [
+          "MultiGenerateCoT",
+          "GenerateCoT",
+          "Programmer"
+        ],
+        [
+          "ScEnsemble",
+          "Programmer"
+        ]
+      ],
+      "status": "correct",
+      "calls": 6
+    },
+    {
+      "id": "9ad6115b7ea9b2ff99de58b19a23029dad3845aa9bfdb42032be3356626de7e5",
+      "phase": "after",
+      "status": "invalid",
+      "error": "OutputIncomplete",
+      "calls": 5
+    },
+    {
+      "id": "569bd78c6b8742c41e30778e8998493954b0f6776179ad112dbffa8d5f2904fa",
+      "phase": "after",
+      "answer": "6",
+      "routes": [
+        [
+          "Generate"
+        ]
+      ],
+      "status": "correct",
+      "calls": 2
+    },
+    {
+      "id": "569bd78c6b8742c41e30778e8998493954b0f6776179ad112dbffa8d5f2904fa",
+      "phase": "before",
+      "answer": "6",
+      "routes": [
+        [
+          "Generate"
+        ]
+      ],
+      "status": "correct",
+      "calls": 2
+    },
+    {
+      "id": "851ac1924d226e8e3da3ec55af649fdcec6fac4ba2288fc4b3db556a81eac72f",
+      "phase": "before",
+      "answer": "100",
+      "routes": [
+        [
+          "Generate"
+        ]
+      ],
+      "status": "correct",
+      "calls": 2
+    },
+    {
+      "id": "851ac1924d226e8e3da3ec55af649fdcec6fac4ba2288fc4b3db556a81eac72f",
+      "phase": "after",
+      "answer": "100",
+      "routes": [
+        [
+          "Generate"
+        ]
+      ],
+      "status": "correct",
+      "calls": 2
+    },
+    {
+      "id": "ca1d17a044b3fbd6ee349dc351cd3d0f61ea0670f8fc6c0c885130956a06ad8c",
+      "phase": "after",
+      "answer": "35",
+      "routes": [
+        [
+          "GenerateCoT",
+          "SelfRefine"
+        ],
+        [
+          "EarlyStop",
+          "Generate",
+          "ScEnsemble"
+        ]
+      ],
+      "status": "correct",
+      "calls": 4
+    },
+    {
+      "id": "ca1d17a044b3fbd6ee349dc351cd3d0f61ea0670f8fc6c0c885130956a06ad8c",
+      "phase": "before",
+      "answer": "35",
+      "routes": [
+        [
+          "GenerateCoT",
+          "ScEnsemble",
+          "MultiGenerateCoT"
+        ],
+        [
+          "GenerateCoT",
+          "Programmer",
+          "SelfRefine"
+        ],
+        [
+          "SelfRefine",
+          "MultiGenerateCoT",
+          "Generate"
+        ],
+        [
+          "SelfRefine",
+          "ScEnsemble",
+          "Programmer"
+        ]
+      ],
+      "status": "correct",
+      "calls": 6
+    },
+    {
+      "id": "49f9ac9adeae1ff0a286a3adb19efd48724ca477890ec7dc48098a5b55b0b501",
+      "phase": "before",
+      "answer": "9",
+      "routes": [
+        [
+          "Generate",
+          "SelfRefine",
+          "GenerateCoT"
+        ],
+        [
+          "SelfRefine",
+          "MultiGenerateCoT",
+          "GenerateCoT"
+        ],
+        [
+          "Programmer",
+          "Generate",
+          "EarlyStop"
+        ]
+      ],
+      "status": "correct",
+      "calls": 6
+    },
+    {
+      "id": "49f9ac9adeae1ff0a286a3adb19efd48724ca477890ec7dc48098a5b55b0b501",
+      "phase": "after",
+      "answer": "9",
+      "routes": [
+        [
+          "Generate",
+          "SelfRefine",
+          "GenerateCoT"
+        ],
+        [
+          "SelfRefine",
+          "MultiGenerateCoT",
+          "GenerateCoT"
+        ],
+        [
+          "Programmer",
+          "Generate",
+          "EarlyStop"
+        ]
+      ],
+      "status": "correct",
+      "calls": 6
+    },
+    {
+      "id": "b5566c690879add2e6ad0e2938948d4168aae566607d930ba948c162ffc88c82",
+      "phase": "after",
+      "answer": "4",
+      "routes": [
+        [
+          "MultiGenerateCoT",
+          "SelfRefine",
+          "Programmer"
+        ],
+        [
+          "Generate",
+          "EarlyStop",
+          "SelfRefine"
+        ]
+      ],
+      "status": "correct",
+      "calls": 6
+    },
+    {
+      "id": "b5566c690879add2e6ad0e2938948d4168aae566607d930ba948c162ffc88c82",
+      "phase": "before",
+      "answer": "4",
+      "routes": [
+        [
+          "Generate",
+          "SelfRefine",
+          "ScEnsemble"
+        ],
+        [
+          "Generate",
+          "EarlyStop",
+          "SelfRefine"
+        ]
+      ],
+      "status": "correct",
+      "calls": 6
+    }
+  ],
+  "usage": {
+    "requests": 103,
+    "prompt_tokens": 188663,
+    "completion_tokens": 75356,
+    "estimated_cost_cny": 0.9801739999999995
+  }
+}

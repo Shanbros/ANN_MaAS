@@ -1,0 +1,9 @@
+{
+  "Generate": "Generate an independent solution to the question.",
+  "GenerateCoT": "Generate a chain of thought with arithmetic reasoning.",
+  "MultiGenerateCoT": "Generate three independent chains of thought.",
+  "ScEnsemble": "Choose the best solution among candidate solutions.",
+  "Programmer": "Write a Python solve function to verify arithmetic.",
+  "SelfRefine": "Review the current solution and refine incorrect steps.",
+  "EarlyStop": "Stop the workflow and return the current solution."
+}

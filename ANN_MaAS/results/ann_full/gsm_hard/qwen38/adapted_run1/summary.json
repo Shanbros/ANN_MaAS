@@ -1,0 +1,19 @@
+{
+  "status": "ended",
+  "condition": "adapted",
+  "test_total": 50,
+  "test_completed": 45,
+  "test_correct": 25,
+  "accuracy": 0.5,
+  "proposals": 4,
+  "accepted": 0,
+  "initial_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+  "frozen_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+  "test_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+  "usage": {
+    "requests": 1065,
+    "prompt_tokens": 1249689,
+    "completion_tokens": 249569,
+    "estimated_cost_cny": 1.6735874999999987
+  }
+}

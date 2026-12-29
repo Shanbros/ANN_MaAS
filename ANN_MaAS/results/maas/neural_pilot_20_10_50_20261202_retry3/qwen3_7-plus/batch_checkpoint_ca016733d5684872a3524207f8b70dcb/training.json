@@ -1,0 +1,89 @@
+[
+  {
+    "status": "batch_error",
+    "start": 0,
+    "error_type": "OperatorContractError",
+    "operator": "Programmer",
+    "reason": "missing_code"
+  },
+  {
+    "status": "updated",
+    "loss": 10.977066040039062,
+    "rows": [
+      {
+        "id": "faadfaace20f1ebdd2c79cd3c0f6e78fca109e3442748b9f1044eed35b5ecfcf",
+        "correct": true,
+        "cost": 0.030191999999999997,
+        "routes": [
+          [
+            "Generate",
+            "SelfRefine",
+            "MultiGenerateCoT"
+          ],
+          [
+            "EarlyStop",
+            "GenerateCoT"
+          ]
+        ]
+      },
+      {
+        "id": "7f7096f2ce17035531c312103c1829f5c0a12902dc551d87ca2b4192826b74f6",
+        "correct": true,
+        "cost": 0.006926000000000002,
+        "routes": [
+          [
+            "Generate"
+          ]
+        ]
+      },
+      {
+        "id": "2453cdf22ac56cd8c9ce7d8efac35838b2290b2a06ffa7094d118f46502c6514",
+        "correct": true,
+        "cost": 0.05162799999999999,
+        "routes": [
+          [
+            "GenerateCoT",
+            "MultiGenerateCoT",
+            "ScEnsemble"
+          ],
+          [
+            "Generate",
+            "SelfRefine",
+            "MultiGenerateCoT"
+          ],
+          [
+            "Programmer",
+            "GenerateCoT",
+            "Generate"
+          ],
+          [
+            "Programmer",
+            "ScEnsemble",
+            "EarlyStop"
+          ]
+        ]
+      },
+      {
+        "id": "eea2db7722d684d404c4d8bf8505ce57db1512053ea7ed11798044fd3b4bd12e",
+        "correct": true,
+        "cost": 0.07811800000000005,
+        "routes": [
+          [
+            "Generate",
+            "MultiGenerateCoT",
+            "SelfRefine"
+          ],
+          [
+            "Programmer",
+            "MultiGenerateCoT"
+          ],
+          [
+            "ScEnsemble",
+            "Programmer",
+            "EarlyStop"
+          ]
+        ]
+      }
+    ]
+  }
+]

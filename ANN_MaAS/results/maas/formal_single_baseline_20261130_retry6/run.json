@@ -1,0 +1,20 @@
+{
+  "condition": "single_model_baseline",
+  "models": [
+    "qwen3.7-plus",
+    "qwen3.8-flash"
+  ],
+  "heldout_size": 200,
+  "heldout_manifest_sha256": "f36dfe7082a442f0c5e567b0621b653e40782baa4e6cbeb4567dbccb464e19ad",
+  "heldout_ids_sha256": "b6c41f97916ed828228b7d87b497eb1048f4787674de8c4f7324f0227ee87049",
+  "max_requests": 19600,
+  "max_cost_cny": 100.0,
+  "single_request_output_cap": 16384,
+  "max_failure_retries_after_initial": 6,
+  "cumulative_prompt_token_limit": "disabled",
+  "worst_case_cost_reserve_cny": 39.491936,
+  "thinking": false,
+  "tuner_calls": 0,
+  "judge_calls": 0,
+  "controller_updates": 0
+}

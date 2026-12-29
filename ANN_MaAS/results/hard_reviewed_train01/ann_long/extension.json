@@ -1,0 +1,32 @@
+[
+  {
+    "id": "53ee34cd8d5583589c330245c057c181dbc62163e8c33ffe60c77154df934213",
+    "question": "Fred was preparing for a party to be held in four days.  So, he made 25956168 gallons of root beer on the first day and put them in the refrigerator cooler.  But later that evening, his children discovered the delicious nectar and robbed the cooler, drinking 5956168 of those gallons of root beer.  On the second day, his wife Barbie also discovered the root beer and accidentally spilled 7 gallons. On the third day, Fred's friend Ronnie visited Fred's house and helped himself to the root beer, further reducing the amount remaining by 5 gallons.  On the fourth day, 3 people showed up for the party.  If Fred and the others shared the remaining root beer equally, how much was available for each to drink during the party?",
+    "target": 4999997,
+    "index": 1210
+  },
+  {
+    "id": "f29cc49868a9b93fc1f8bc183ee65933c5743a67523e973f84fc6014cd9d4809",
+    "question": "Two track teams are competing against each other in a 4 by 400 meter relay; a race where each competing team has four members that each run 400 meters, or one lap, around a standard track.  One of the two teams is very well-rounded and each of their members will run their 400 meter leg in precisely 55 seconds.  The other team is less well-rounded; their first runner will run their 400 meter leg in 60 seconds then each subsequent runner will be 3 seconds faster than the previous runner.  Using this information, how many seconds will the faster team win by?",
+    "target": 2,
+    "index": 1205
+  },
+  {
+    "id": "259a353192fcb98cb3cd298a540304596d48603db3aff3767a48920ae6dd2b93",
+    "question": "Paul is at a train station and is waiting for his train. He isn't sure how long he needs to wait, but he knows that the fourth train scheduled to arrive at the station is the one he needs to get on. The first train is scheduled to arrive in 10 minutes, and this train will stay in the station for 20 minutes. The second train is to arrive half an hour after the first train leaves the station, and this second train will stay in the station for a quarter of the amount of time that the first train stayed in the station. The third train is to arrive an hour after the second train leaves the station, and this third train is to leave the station immediately after it arrives.  The fourth train will arrive 20 minutes after the third train leaves, and this is the train Paul will board.  In total, how long, in minutes, will Paul wait for his train?",
+    "target": 145,
+    "index": 781
+  },
+  {
+    "id": "e632b901772441b7dac4bca2d913129fc6c0058037d7637274760e20a499c33a",
+    "question": "Mr. Maxim works at The Best Cookeries Around restaurant. On a particular day, 3937468 people entered the restaurant in the morning to eat. At around 10:00, 40 more people entered the restaurant and ordered the same amount of food as the first people. After a while, twice the number of people who entered the restaurant at 10:00 came in and ordered lunch. By evening, an additional 3 times as many people as the number that came in first had entered the restaurant. Calculate the total number of people that entered the restaurant on that day.",
+    "target": 15749992,
+    "index": 860
+  },
+  {
+    "id": "55a162e4b38af59af46a60fc870a09bc900561992a794f5eee859485694bf185",
+    "question": "Maria was charging her power bank before going to the park when she disconnected it and noticed the power bank wasn\u2019t fully charged yet. Once at the park, her friends asked her if they could charge their phones. While charging her friends\u2019 phones, she noticed that her power bank was losing 9% of the total capacity each hour. 5 hours later the battery started to lose instead 7% of the total capacity each hour for about 3 hours. In the end, the charge remaining was 28%. What was the charge of the power bank when Maria went out to the park?",
+    "target": 94,
+    "index": 1194
+  }
+]

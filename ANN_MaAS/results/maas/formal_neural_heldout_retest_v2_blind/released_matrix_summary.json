@@ -1,0 +1,151 @@
+{
+  "status": "revealed",
+  "protocol": "neural-blind-retest-v1",
+  "heldout_manifest_sha256": "d9b69b10aa42e8cc2a58adcb62a1e5f970581f0b04ce6ab7b8c5d960433e6b5c",
+  "matrix_cells": 14,
+  "heldout_questions_per_cell": 200,
+  "aggregates": {
+    "qwen3.7-plus/single_model": {
+      "total": 200,
+      "completed": 200,
+      "correct": 193,
+      "accuracy": 0.965,
+      "status_counts": {
+        "ok": 200
+      }
+    },
+    "qwen3.7-plus/vanilla": {
+      "total": 200,
+      "completed": 200,
+      "correct": 193,
+      "accuracy": 0.965,
+      "status_counts": {
+        "ok": 200
+      }
+    },
+    "qwen3.7-plus/random_architecture": {
+      "total": 200,
+      "completed": 200,
+      "correct": 194,
+      "accuracy": 0.97,
+      "status_counts": {
+        "ok": 200
+      }
+    },
+    "qwen3.7-plus/heuristic_router": {
+      "total": 200,
+      "completed": 199,
+      "correct": 192,
+      "accuracy": 0.96,
+      "status_counts": {
+        "in_flight_unknown": 1,
+        "ok": 199
+      }
+    },
+    "qwen3.7-plus/maas_frozen_pi": {
+      "total": 200,
+      "completed": 199,
+      "correct": 192,
+      "accuracy": 0.96,
+      "status_counts": {
+        "invalid": 1,
+        "ok": 199
+      }
+    },
+    "qwen3.7-plus/maas_style": {
+      "total": 200,
+      "completed": 200,
+      "correct": 193,
+      "accuracy": 0.965,
+      "status_counts": {
+        "ok": 200
+      }
+    },
+    "qwen3.7-plus/maas_learned_pi_no_tuner": {
+      "total": 200,
+      "completed": 200,
+      "correct": 193,
+      "accuracy": 0.965,
+      "status_counts": {
+        "ok": 200
+      }
+    },
+    "qwen3.8-flash/single_model": {
+      "total": 200,
+      "completed": 200,
+      "correct": 195,
+      "accuracy": 0.975,
+      "status_counts": {
+        "ok": 200
+      }
+    },
+    "qwen3.8-flash/vanilla": {
+      "total": 200,
+      "completed": 200,
+      "correct": 195,
+      "accuracy": 0.975,
+      "status_counts": {
+        "ok": 200
+      }
+    },
+    "qwen3.8-flash/random_architecture": {
+      "total": 200,
+      "completed": 200,
+      "correct": 196,
+      "accuracy": 0.98,
+      "status_counts": {
+        "ok": 200
+      }
+    },
+    "qwen3.8-flash/heuristic_router": {
+      "total": 200,
+      "completed": 200,
+      "correct": 194,
+      "accuracy": 0.97,
+      "status_counts": {
+        "ok": 200
+      }
+    },
+    "qwen3.8-flash/maas_frozen_pi": {
+      "total": 200,
+      "completed": 200,
+      "correct": 196,
+      "accuracy": 0.98,
+      "status_counts": {
+        "ok": 200
+      }
+    },
+    "qwen3.8-flash/maas_style": {
+      "total": 200,
+      "completed": 200,
+      "correct": 194,
+      "accuracy": 0.97,
+      "status_counts": {
+        "ok": 200
+      }
+    },
+    "qwen3.8-flash/maas_learned_pi_no_tuner": {
+      "total": 200,
+      "completed": 199,
+      "correct": 193,
+      "accuracy": 0.965,
+      "status_counts": {
+        "in_flight_unknown": 1,
+        "ok": 199
+      }
+    }
+  },
+  "retest_requests": 9434,
+  "retest_cost_cny": 26.0162099,
+  "aggregate_cost_including_prior_and_unknown_reserve_cny": 38.57369460000002,
+  "output_limits": [
+    512,
+    1024,
+    2048,
+    4096,
+    8192
+  ],
+  "budget_cap_cny": 1000.0,
+  "invalidated_prior_attempt_excluded": true,
+  "per_question_answers_written": false
+}

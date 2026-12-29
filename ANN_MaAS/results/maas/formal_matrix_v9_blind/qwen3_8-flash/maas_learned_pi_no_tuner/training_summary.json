@@ -1,0 +1,11 @@
+{
+  "condition": "maas_learned_pi_no_tuner",
+  "status": "frozen",
+  "adaptation_total": 40,
+  "validation_total": 20,
+  "controller_updates": 40,
+  "proposals": 0,
+  "accepted": 0,
+  "initial_state_sha256": "afca3faeb754d4d29b1d6fbdb290ccccdabc093da1341bcf316052bf4b2efe9e",
+  "frozen_state_sha256": "239b32915a11f4cb4aa88cf09ec388603807a61eac63dd4c334fedb6068fda18"
+}

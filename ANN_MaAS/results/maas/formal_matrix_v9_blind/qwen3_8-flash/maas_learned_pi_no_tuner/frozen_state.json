@@ -1,0 +1,82 @@
+{
+  "agents": {
+    "plan_a": {
+      "prompt": "Plan the math problem carefully. Produce an independent analysis.",
+      "contract": "Return JSON with reasoning (string) and answer (numeric string). No executable tools."
+    },
+    "plan_b": {
+      "prompt": "Plan the math problem carefully. Review earlier work and correct mistakes.",
+      "contract": "Return JSON with reasoning (string) and answer (numeric string). No executable tools."
+    },
+    "solve_a": {
+      "prompt": "Solve the math problem carefully. Produce an independent analysis.",
+      "contract": "Return JSON with reasoning (string) and answer (numeric string). No executable tools."
+    },
+    "solve_b": {
+      "prompt": "Solve the math problem carefully. Review earlier work and correct mistakes.",
+      "contract": "Return JSON with reasoning (string) and answer (numeric string). No executable tools."
+    },
+    "verify_a": {
+      "prompt": "Verify the math problem carefully. Produce an independent analysis.",
+      "contract": "Return JSON with reasoning (string) and answer (numeric string). No executable tools."
+    },
+    "verify_b": {
+      "prompt": "Verify the math problem carefully. Review earlier work and correct mistakes.",
+      "contract": "Return JSON with reasoning (string) and answer (numeric string). No executable tools."
+    }
+  },
+  "topology": [
+    [
+      "plan_a"
+    ],
+    [
+      "solve_a"
+    ],
+    [
+      "verify_a"
+    ]
+  ],
+  "team_pools": [
+    [
+      [
+        "plan_a"
+      ],
+      [
+        "plan_a",
+        "plan_b"
+      ]
+    ],
+    [
+      [
+        "solve_a"
+      ],
+      [
+        "solve_a",
+        "solve_b"
+      ]
+    ],
+    [
+      [
+        "verify_a"
+      ],
+      [
+        "verify_a",
+        "verify_b"
+      ]
+    ]
+  ],
+  "pi": [
+    [
+      -0.02907259714194482,
+      0.02907259714194482
+    ],
+    [
+      -0.05475926876603754,
+      0.05475926876603755
+    ],
+    [
+      0.016067136778769434,
+      -0.016067136778769427
+    ]
+  ]
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "status": "batch_error",
+    "start": 0,
+    "error_type": "OperatorContractError",
+    "operator": "Programmer",
+    "reason": "missing_code"
+  }
+]

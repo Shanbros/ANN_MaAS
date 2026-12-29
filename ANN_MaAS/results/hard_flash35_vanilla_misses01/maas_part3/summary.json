@@ -1,0 +1,139 @@
+{
+  "rows": [
+    {
+      "id": "f16b2f0f58eb89da301100c636b4b70b478a748f4f6bd232cf62f7cdc798d800",
+      "answer": "228918457",
+      "routes": [
+        [
+          "Generate"
+        ]
+      ],
+      "status": "incorrect",
+      "diagnostics": [
+        {
+          "operator": "Programmer",
+          "reason": "missing_code"
+        },
+        {
+          "operator": "Programmer",
+          "reason": "prior_candidate_fallback"
+        }
+      ],
+      "calls": 2
+    },
+    {
+      "id": "9275d0f05d3f836c4215fb51f827bac6f4e4598f2e2f9700daf469ffa9ccf572",
+      "answer": "0",
+      "routes": [
+        [
+          "Generate"
+        ]
+      ],
+      "status": "incorrect",
+      "diagnostics": [
+        {
+          "operator": "Programmer",
+          "reason": "missing_code"
+        },
+        {
+          "operator": "Programmer",
+          "reason": "prior_candidate_fallback"
+        }
+      ],
+      "calls": 2
+    },
+    {
+      "id": "d4ca3a23f0862974873ec1055f47d37fc5b61e2154cff053b079351704731899",
+      "answer": "4768737",
+      "routes": [
+        [
+          "MultiGenerateCoT",
+          "Programmer",
+          "GenerateCoT"
+        ],
+        [
+          "Generate",
+          "GenerateCoT",
+          "MultiGenerateCoT"
+        ],
+        [
+          "ScEnsemble",
+          "GenerateCoT"
+        ],
+        [
+          "Programmer",
+          "Generate",
+          "ScEnsemble"
+        ]
+      ],
+      "status": "incorrect",
+      "diagnostics": [
+        {
+          "operator": "Programmer",
+          "reason": "restricted_program_rejected"
+        },
+        {
+          "operator": "Generate",
+          "reason": "invalid_structured_derivation"
+        },
+        {
+          "operator": "Generate",
+          "reason": "prior_candidate_fallback"
+        }
+      ],
+      "calls": 6
+    },
+    {
+      "id": "f592e2d50986bf56626de5703c8fa1c202fccb41e4d3f2b54692206f583c0085",
+      "answer": "40",
+      "routes": [
+        [
+          "Generate"
+        ]
+      ],
+      "status": "incorrect",
+      "diagnostics": [],
+      "calls": 2
+    },
+    {
+      "id": "bcdc4bc7819168d4d9c5f1d7237233eae7643c8bf7d48d678f61bfaf6c79c631",
+      "answer": "25885043442075",
+      "routes": [
+        [
+          "MultiGenerateCoT",
+          "GenerateCoT",
+          "Generate"
+        ],
+        [
+          "GenerateCoT",
+          "SelfRefine"
+        ],
+        [
+          "MultiGenerateCoT",
+          "Programmer",
+          "Generate"
+        ],
+        [
+          "EarlyStop",
+          "GenerateCoT",
+          "MultiGenerateCoT"
+        ]
+      ],
+      "status": "incorrect",
+      "diagnostics": [
+        {
+          "operator": "SelfRefine",
+          "reason": "call_cap_fallback"
+        }
+      ],
+      "calls": 6
+    }
+  ],
+  "usage": {
+    "requests": 18,
+    "prompt_tokens": 17081,
+    "completion_tokens": 8456,
+    "estimated_cost_cny": 0.020328199999999998
+  },
+  "denominator": 8
+}

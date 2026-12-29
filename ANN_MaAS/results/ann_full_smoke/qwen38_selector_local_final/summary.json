@@ -1,0 +1,55 @@
+{
+  "model": "qwen3.8-flash",
+  "endpoint": "https://ws-6xdmqut5sijr7wlm.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+  "credential_variable": "LLM_API_KEY_2",
+  "stages": [
+    {
+      "stage": "select_team",
+      "status": "schema_invalid",
+      "response_keys": [
+        "selected_team_id"
+      ]
+    },
+    {
+      "stage": "local_gradient",
+      "status": "ok",
+      "response_keys": [
+        "gradient"
+      ],
+      "response_shape": {
+        "type": "object",
+        "fields": {
+          "gradient": {
+            "type": "object",
+            "fields": {
+              "action": {
+                "type": "str"
+              },
+              "details": {
+                "type": "str"
+              },
+              "expected_output": {
+                "type": "str"
+              },
+              "layer": {
+                "type": "str"
+              },
+              "type": {
+                "type": "str"
+              }
+            }
+          }
+        }
+      },
+      "prompt_sha256": "6317b092de8d65ab5c4da9372022d1773082c2b9b5a33f27eb174fff89e2377d"
+    }
+  ],
+  "all_stages_passed": false,
+  "usage": {
+    "requests": 2,
+    "prompt_tokens": 181,
+    "completion_tokens": 69,
+    "estimated_cost_cny": 0.0003311
+  },
+  "smoke_cap_cny": 0.5
+}

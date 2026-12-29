@@ -1,0 +1,8 @@
+{
+  "condition": "no_backward",
+  "initial_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+  "dataset_sha256": "fcd7c36972daf16781b23913ae6c4ad570861200944e1f142a34ff49fe5dac56",
+  "max_updates": 5,
+  "block_size": 8,
+  "code_sha256": "360c7a3c78ed58e793f62c59668d5af989639a46a9c6ec0bf23addf8ad23581c"
+}

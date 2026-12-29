@@ -1,0 +1,26 @@
+{
+  "strategy": "all_at_once",
+  "provider": "ollama",
+  "run_label": "qwen-smoke-run1",
+  "records_sha256": "982f3766c2d614cab2940f7363b7d676e62ef56f913b13d8404b3fc28c00fb15",
+  "code_sha256": "9ea3030e1bdf275f246c4883f610932209e1e2994d46787ab36d4986e8d6dff0",
+  "runner_sha256": "ce27dd49b40ebabc68fe0a69b2e70f470b8997a40d316748fb840484f7aec59b",
+  "adapter_sha256": "8802aa3a2ecca04b53f6fd0b8a94b2b0dde57bcf36a4a693f226654a6b9abba5",
+  "selected_samples": [
+    {
+      "question_id": "04a04a9b-226c-43fd-b319-d5e89743676f",
+      "subset": "Algorithm-Generated"
+    }
+  ],
+  "model": "qwen2.5:7b-instruct",
+  "base_url": "http://localhost:11434",
+  "thinking_type": "disabled",
+  "pricing": {
+    "currency": "CNY",
+    "input_uncached_per_million": 1.0,
+    "input_cached_per_million": 0.02,
+    "output_per_million": 4.0
+  },
+  "max_output_tokens": 4096,
+  "max_output_tokens_ceiling": 16384
+}

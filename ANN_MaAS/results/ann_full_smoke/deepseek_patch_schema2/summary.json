@@ -1,0 +1,121 @@
+{
+  "model": "deepseek-v4.1-flash",
+  "endpoint": "https://ws-6xdmqut5sijr7wlm.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+  "credential_variable": "LLM_API_KEY_2",
+  "stages": [
+    {
+      "stage": "patch",
+      "status": "ok",
+      "response_keys": [
+        "aggregations",
+        "layer_tasks",
+        "node_additions",
+        "team_additions",
+        "team_edges",
+        "team_nodes"
+      ],
+      "response_shape": {
+        "type": "object",
+        "fields": {
+          "aggregations": {
+            "type": "object",
+            "fields": {
+              "arithmetic_check": {
+                "type": "object",
+                "fields": {
+                  "checker": {
+                    "type": "str"
+                  }
+                }
+              }
+            }
+          },
+          "layer_tasks": {
+            "type": "object",
+            "fields": {
+              "arithmetic_check": {
+                "type": "str"
+              }
+            }
+          },
+          "node_additions": {
+            "type": "object",
+            "fields": {
+              "arithmetic_check": {
+                "type": "object",
+                "fields": {
+                  "verify": {
+                    "type": "object",
+                    "keys": [
+                      "prompt"
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "team_additions": {
+            "type": "object",
+            "fields": {
+              "arithmetic_check": {
+                "type": "object",
+                "fields": {
+                  "checker": {
+                    "type": "object",
+                    "keys": [
+                      "aggregation",
+                      "edges",
+                      "momentum",
+                      "nodes"
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "team_edges": {
+            "type": "object",
+            "fields": {
+              "arithmetic_check": {
+                "type": "object",
+                "fields": {
+                  "checker": {
+                    "type": "array",
+                    "length": 0,
+                    "item": null
+                  }
+                }
+              }
+            }
+          },
+          "team_nodes": {
+            "type": "object",
+            "fields": {
+              "arithmetic_check": {
+                "type": "object",
+                "fields": {
+                  "checker": {
+                    "type": "array",
+                    "length": 1,
+                    "item": {
+                      "type": "str"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "prompt_sha256": "c3b01fd3109e63df78f446aa260f208e9b068430677835dc12e72e2c41d919ae"
+    }
+  ],
+  "all_stages_passed": true,
+  "usage": {
+    "requests": 1,
+    "prompt_tokens": 255,
+    "completion_tokens": 149,
+    "estimated_cost_cny": 0.001702
+  },
+  "smoke_cap_cny": 0.5
+}

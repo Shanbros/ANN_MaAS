@@ -1,0 +1,74 @@
+{
+  "controller_identity": {
+    "encoder": {
+      "model": "references\\models\\all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "dimension": 384,
+      "local_files_sha256": "ef48a353b473d18ce459dca015db486295f5d544ea504186ac97586bfb7b6b10"
+    },
+    "input_dim": 384,
+    "hidden_dim": 32,
+    "num_layers": 4,
+    "seed": 42,
+    "threshold": 0.3,
+    "first_layer_penalty": -1.5
+  },
+  "optimizer_state": {
+    "0": {},
+    "1": {},
+    "2": {},
+    "3": {},
+    "4": {},
+    "5": {},
+    "6": {},
+    "7": {},
+    "8": {},
+    "9": {},
+    "10": {},
+    "11": {},
+    "12": {},
+    "13": {},
+    "14": {},
+    "15": {}
+  },
+  "param_groups": [
+    {
+      "lr": 0.01,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0,
+      "amsgrad": false,
+      "maximize": false,
+      "foreach": null,
+      "capturable": false,
+      "differentiable": false,
+      "fused": null,
+      "decoupled_weight_decay": false,
+      "params": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ],
+  "files": {
+    "controller.safetensors": "774dc7454b71ef4944bdd011b2c3d1f8b5f5e98047e3957fbd184816390c4148",
+    "optimizer.safetensors": "459417ebf2164e4d8554c5cab8fb675864b725b727a9fc5670d71c8c30e4dae6"
+  }
+}

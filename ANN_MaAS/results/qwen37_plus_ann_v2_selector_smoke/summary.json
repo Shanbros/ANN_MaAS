@@ -1,0 +1,10 @@
+{
+  "status": "error",
+  "error_type": "RequestFailed",
+  "usage": {
+    "requests": 1,
+    "prompt_tokens": 171,
+    "completion_tokens": 4096,
+    "estimated_cost_cny": 0.09933
+  }
+}

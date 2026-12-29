@@ -1,0 +1,40 @@
+{
+  "model": "qwen3.8-flash",
+  "provider_route": "https://ws-6xdmqut5sijr7wlm.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+  "credential_variable": "LLM_API_KEY_2",
+  "condition": "no_backward",
+  "manifest_sha256": "d4601aa3c19202d02f335688dac388e244c752f05a977fcabd93dcf477de5e62",
+  "dataset_profile_sha256": "43b25aa569bcef449a827b6f9c1c3047c3955d946d2a794d8ec55d0dbb2c803c",
+  "split_sizes": {
+    "adaptation": 40,
+    "validation": 20,
+    "test": 50
+  },
+  "prices_cny_per_million": {
+    "input": 0.8,
+    "cached_input": 0.1,
+    "output": 2.7
+  },
+  "limits": {
+    "single_run_max_cost_cny": 15.0,
+    "project_request_token_limits": "disabled",
+    "provider_max_output_tokens_per_request": 16384
+  },
+  "thinking": false,
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "transport_json_mode": false,
+  "stage_output_caps": {
+    "select_team": 16384,
+    "execute_team": 16384,
+    "aggregate": 16384,
+    "global_gradient": 16384,
+    "local_gradient": 16384,
+    "momentum": 16384,
+    "patch": 16384,
+    "format_validate": 16384,
+    "validation_agent": 16384,
+    "repair_json": 16384,
+    "*": 16384
+  }
+}

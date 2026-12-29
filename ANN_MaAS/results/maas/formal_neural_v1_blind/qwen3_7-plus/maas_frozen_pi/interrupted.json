@@ -1,0 +1,10 @@
+{
+  "sample_index": 16,
+  "error_type": "OperatorContractError",
+  "usage": {
+    "requests": 922,
+    "prompt_tokens": 962885,
+    "completion_tokens": 192807,
+    "estimated_cost_cny": 3.327914700000001
+  }
+}

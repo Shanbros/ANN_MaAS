@@ -1,0 +1,35 @@
+{
+  "model": "qwen3.8-flash",
+  "endpoint": "https://ws-6xdmqut5sijr7wlm.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+  "credential_variable": "LLM_API_KEY_2",
+  "stages": [
+    {
+      "stage": "format_validate",
+      "status": "ok",
+      "response_keys": [
+        "reason",
+        "valid"
+      ],
+      "response_shape": {
+        "type": "object",
+        "fields": {
+          "reason": {
+            "type": "str"
+          },
+          "valid": {
+            "type": "bool"
+          }
+        }
+      },
+      "prompt_sha256": "06dd8a021bc844cc1620ff817dcf238935758e873c4c300909da06d898f8dee0"
+    }
+  ],
+  "all_stages_passed": true,
+  "usage": {
+    "requests": 1,
+    "prompt_tokens": 592,
+    "completion_tokens": 58,
+    "estimated_cost_cny": 0.0006302
+  },
+  "smoke_cap_cny": 0.5
+}

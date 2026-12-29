@@ -1,0 +1,40 @@
+{
+  "model": "qwen3.7-plus",
+  "endpoint": "https://ws-6xdmqut5sijr7wlm.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+  "credential_variable": "LLM_API_KEY_2",
+  "stages": [
+    {
+      "stage": "momentum",
+      "status": "ok",
+      "response_keys": [
+        "global_gradient",
+        "instruction",
+        "layer",
+        "local_gradient",
+        "momentum",
+        "previous_momentum",
+        "stage",
+        "team_id"
+      ],
+      "prompt_sha256": "7a406b9a4467f16a40487e3720c866a1b3b4b67e06f0aec7a670db39beae2c53"
+    },
+    {
+      "stage": "patch",
+      "status": "ok",
+      "response_keys": [
+        "layer_tasks",
+        "node_prompts",
+        "team_additions"
+      ],
+      "prompt_sha256": "2874a7b073f477bc6322aa9c79aa67422a58e80577731a13a5b5045f5a3633a2"
+    }
+  ],
+  "all_stages_passed": true,
+  "usage": {
+    "requests": 2,
+    "prompt_tokens": 122,
+    "completion_tokens": 320,
+    "estimated_cost_cny": 0.002804
+  },
+  "smoke_cap_cny": 0.5
+}

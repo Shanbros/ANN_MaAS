@@ -1,0 +1,88 @@
+{
+  "status": "ended",
+  "condition": "adapted",
+  "test_total": 50,
+  "test_completed": 48,
+  "test_correct": 47,
+  "accuracy": 0.94,
+  "proposals": 3,
+  "accepted": 0,
+  "initial_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+  "frozen_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+  "test_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+  "usage_by_stage": {
+    "select_team": {
+      "requests": 266,
+      "prompt_tokens": 136725,
+      "completion_tokens": 2204,
+      "estimated_cost_cny": 0.29108199999999984,
+      "statuses": {
+        "ok": 266
+      },
+      "finish_reasons": {
+        "stop": 266
+      }
+    },
+    "execute_team": {
+      "requests": 266,
+      "prompt_tokens": 127239,
+      "completion_tokens": 38507,
+      "estimated_cost_cny": 0.562534,
+      "statuses": {
+        "ok": 266
+      },
+      "finish_reasons": {
+        "stop": 266
+      }
+    },
+    "aggregate": {
+      "requests": 262,
+      "prompt_tokens": 89883,
+      "completion_tokens": 35671,
+      "estimated_cost_cny": 0.46513399999999994,
+      "statuses": {
+        "ok": 262
+      },
+      "finish_reasons": {
+        "stop": 262
+      }
+    },
+    "global_gradient": {
+      "requests": 3,
+      "prompt_tokens": 4359,
+      "completion_tokens": 666,
+      "estimated_cost_cny": 0.014046,
+      "statuses": {
+        "ok": 3
+      },
+      "finish_reasons": {
+        "stop": 3
+      }
+    },
+    "local_gradient": {
+      "requests": 3,
+      "prompt_tokens": 4641,
+      "completion_tokens": 773,
+      "estimated_cost_cny": 0.015466,
+      "statuses": {
+        "ok": 3
+      },
+      "finish_reasons": {
+        "stop": 3
+      }
+    },
+    "repair_json": {
+      "requests": 5,
+      "prompt_tokens": 1684,
+      "completion_tokens": 1612,
+      "estimated_cost_cny": 0.016264,
+      "statuses": {
+        "ok": 5
+      },
+      "finish_reasons": {
+        "stop": 5
+      }
+    }
+  },
+  "dataset_record_count": 110
+}

@@ -1,0 +1,41 @@
+{
+  "protocol": "ANN-QWEN-DEV-v3",
+  "runtime_version": 1,
+  "dataset": "gsm-hard-reviewed-training-v1",
+  "split_digest": "aacde0037df1bda2a377237adc68a7fa848849929cfb15313d92dd4885e1f153",
+  "scorer": "exact-integer-v1",
+  "provider": "qwen_plus",
+  "mode": "live",
+  "source_manifest_digest": "6cc2f213dfb3d6a0f7b0cac0661971c8c4460b8dd74e63bbe8b74fa0510051db",
+  "gate": {
+    "complete_coverage": true,
+    "minimum_gain": 1
+  },
+  "max_attempts_per_layer": 3,
+  "pool_capacity": 3,
+  "controller": "synthetic-evidence-controller-v1",
+  "profile": "gsm-hard-reviewed-training-v1",
+  "model": "qwen3.5-flash",
+  "model_configuration_fingerprint": "4f1e4404b2308153e4a49cbb642154d186ab881f56982b193c1d2dd19e81fd00",
+  "transport": "live",
+  "experiment_arm": "ann_v1",
+  "run_id": "cc64bb8d24cc4d8fb9c239c4ee73c987",
+  "checkpoint_identity": "0314704393dd256af224f2cf81f3a262a7c47e5b8a612ca6267ac497c79e6838",
+  "adaptation": 5,
+  "gate_size": 4,
+  "invocations": 54,
+  "attempts": {
+    "plan": 0,
+    "solve": 0,
+    "verify": 0
+  },
+  "decisions": [],
+  "real_api_requests": 54,
+  "usage": {
+    "requests": 54,
+    "prompt_tokens": 21190,
+    "completion_tokens": 6227,
+    "estimated_cost_cny": 0.016692000000000005
+  },
+  "correct": 5
+}

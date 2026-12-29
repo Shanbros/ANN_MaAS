@@ -1,0 +1,130 @@
+{
+  "Algorithm-Generated": {
+    "status_counts": {
+      "ok": 125,
+      "retry_exhausted": 1
+    },
+    "pending": [
+      {
+        "source_subset": "Algorithm-Generated",
+        "question_id": "6f224e7730ed027cbac73aebb1aea7f954053082041b02b19f4ff126a0a8a208",
+        "status": "retry_exhausted"
+      }
+    ],
+    "complete": false,
+    "completion_rate": 0.9920634920634921,
+    "headline_metrics_including_failures": {
+      "total": 126,
+      "agent": {
+        "correct": 89,
+        "valid": 126,
+        "accuracy": 0.7063492063492064
+      },
+      "step_exact": {
+        "correct": 21,
+        "valid": 126,
+        "accuracy": 0.16666666666666666
+      },
+      "step_invalid_gold": 0,
+      "step_tolerance": {
+        "1": {
+          "correct": 82,
+          "valid": 126,
+          "accuracy": 0.6507936507936508
+        },
+        "2": {
+          "correct": 97,
+          "valid": 126,
+          "accuracy": 0.7698412698412699
+        }
+      }
+    }
+  },
+  "Hand-Crafted": {
+    "status_counts": {
+      "ok": 57,
+      "retry_exhausted": 1
+    },
+    "pending": [
+      {
+        "source_subset": "Hand-Crafted",
+        "question_id": "57d9dc6935e8a40b02e7f8ec81768fe70e68a0c05f6866927c9fda38db38a486",
+        "status": "retry_exhausted"
+      }
+    ],
+    "complete": false,
+    "completion_rate": 0.9827586206896551,
+    "headline_metrics_including_failures": {
+      "total": 58,
+      "agent": {
+        "correct": 27,
+        "valid": 58,
+        "accuracy": 0.46551724137931033
+      },
+      "step_exact": {
+        "correct": 3,
+        "valid": 55,
+        "accuracy": 0.05454545454545454
+      },
+      "step_invalid_gold": 3,
+      "step_tolerance": {
+        "1": {
+          "correct": 6,
+          "valid": 55,
+          "accuracy": 0.10909090909090909
+        },
+        "2": {
+          "correct": 11,
+          "valid": 55,
+          "accuracy": 0.2
+        }
+      }
+    }
+  },
+  "ALL": {
+    "status_counts": {
+      "ok": 182,
+      "retry_exhausted": 2
+    },
+    "pending": [
+      {
+        "source_subset": "ALL",
+        "question_id": "6f224e7730ed027cbac73aebb1aea7f954053082041b02b19f4ff126a0a8a208",
+        "status": "retry_exhausted"
+      },
+      {
+        "source_subset": "ALL",
+        "question_id": "57d9dc6935e8a40b02e7f8ec81768fe70e68a0c05f6866927c9fda38db38a486",
+        "status": "retry_exhausted"
+      }
+    ],
+    "complete": false,
+    "completion_rate": 0.9891304347826086,
+    "headline_metrics_including_failures": {
+      "total": 184,
+      "agent": {
+        "correct": 116,
+        "valid": 184,
+        "accuracy": 0.6304347826086957
+      },
+      "step_exact": {
+        "correct": 24,
+        "valid": 181,
+        "accuracy": 0.13259668508287292
+      },
+      "step_invalid_gold": 3,
+      "step_tolerance": {
+        "1": {
+          "correct": 88,
+          "valid": 181,
+          "accuracy": 0.4861878453038674
+        },
+        "2": {
+          "correct": 108,
+          "valid": 181,
+          "accuracy": 0.5966850828729282
+        }
+      }
+    }
+  }
+}

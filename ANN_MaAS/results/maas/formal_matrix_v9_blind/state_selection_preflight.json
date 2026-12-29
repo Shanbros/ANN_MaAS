@@ -1,0 +1,62 @@
+{
+  "status": "preflight_only",
+  "heldout_manifest_sha256": "8615551083351551cf0ae54cba0c9c9750b1873965296fe68d64f921106522ff",
+  "states": {
+    "qwen3.7-plus/single_model": {
+      "directory": "results/maas/formal_matrix_v9_blind/qwen3_7-plus/single_model",
+      "file_sha256": "84da62d614eb65ad60fdae3572b9801dbc816d19e94cecba0e972c319d68c480"
+    },
+    "qwen3.7-plus/vanilla": {
+      "directory": "results/maas/formal_matrix_v9_blind/qwen3_7-plus/vanilla",
+      "file_sha256": "84da62d614eb65ad60fdae3572b9801dbc816d19e94cecba0e972c319d68c480"
+    },
+    "qwen3.7-plus/random_architecture": {
+      "directory": "results/maas/formal_matrix_v9_blind/qwen3_7-plus/random_architecture",
+      "file_sha256": "84da62d614eb65ad60fdae3572b9801dbc816d19e94cecba0e972c319d68c480"
+    },
+    "qwen3.7-plus/heuristic_router": {
+      "directory": "results/maas/formal_matrix_v9_blind/qwen3_7-plus/heuristic_router",
+      "file_sha256": "84da62d614eb65ad60fdae3572b9801dbc816d19e94cecba0e972c319d68c480"
+    },
+    "qwen3.7-plus/maas_frozen_pi": {
+      "directory": "results/maas/formal_matrix_v9_blind/qwen3_7-plus/maas_frozen_pi",
+      "file_sha256": "84da62d614eb65ad60fdae3572b9801dbc816d19e94cecba0e972c319d68c480"
+    },
+    "qwen3.7-plus/maas_style": {
+      "directory": "results/maas/formal_matrix_v9_blind_retry4/qwen3_7-plus/maas_style",
+      "file_sha256": "9f67cb370927122df24d05d02bf564382f44890bab61cb5ee8675d1264e1e29d"
+    },
+    "qwen3.7-plus/maas_learned_pi_no_tuner": {
+      "directory": "results/maas/formal_matrix_v9_blind/qwen3_7-plus/maas_learned_pi_no_tuner",
+      "file_sha256": "fd40b7bd8d5f5b3aca8758b7d11715cf8d42e930de6373774fd93e145efb365f"
+    },
+    "qwen3.8-flash/single_model": {
+      "directory": "results/maas/formal_matrix_v9_blind/qwen3_8-flash/single_model",
+      "file_sha256": "84da62d614eb65ad60fdae3572b9801dbc816d19e94cecba0e972c319d68c480"
+    },
+    "qwen3.8-flash/vanilla": {
+      "directory": "results/maas/formal_matrix_v9_blind/qwen3_8-flash/vanilla",
+      "file_sha256": "84da62d614eb65ad60fdae3572b9801dbc816d19e94cecba0e972c319d68c480"
+    },
+    "qwen3.8-flash/random_architecture": {
+      "directory": "results/maas/formal_matrix_v9_blind/qwen3_8-flash/random_architecture",
+      "file_sha256": "84da62d614eb65ad60fdae3572b9801dbc816d19e94cecba0e972c319d68c480"
+    },
+    "qwen3.8-flash/heuristic_router": {
+      "directory": "results/maas/formal_matrix_v9_blind/qwen3_8-flash/heuristic_router",
+      "file_sha256": "84da62d614eb65ad60fdae3572b9801dbc816d19e94cecba0e972c319d68c480"
+    },
+    "qwen3.8-flash/maas_frozen_pi": {
+      "directory": "results/maas/formal_matrix_v9_blind/qwen3_8-flash/maas_frozen_pi",
+      "file_sha256": "84da62d614eb65ad60fdae3572b9801dbc816d19e94cecba0e972c319d68c480"
+    },
+    "qwen3.8-flash/maas_style": {
+      "directory": "results/maas/formal_matrix_v9_blind_retry4/qwen3_8-flash/maas_style",
+      "file_sha256": "9a9eeaaf7533cd21ec05b86a3862a9a68dc10c896135d1a6490c177559c1a310"
+    },
+    "qwen3.8-flash/maas_learned_pi_no_tuner": {
+      "directory": "results/maas/formal_matrix_v9_blind/qwen3_8-flash/maas_learned_pi_no_tuner",
+      "file_sha256": "7ace2ea1a5ca39f94b28e33a153351874d597dd2665a683641d103fdff780a2f"
+    }
+  }
+}

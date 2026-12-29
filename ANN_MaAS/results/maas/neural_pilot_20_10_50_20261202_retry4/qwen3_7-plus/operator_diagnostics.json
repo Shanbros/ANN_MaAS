@@ -1,0 +1,34 @@
+[
+  {
+    "operator": "Programmer",
+    "reason": "restricted_program_rejected"
+  },
+  {
+    "operator": "Programmer",
+    "reason": "restricted_program_rejected"
+  },
+  {
+    "operator": "Programmer",
+    "reason": "missing_code"
+  },
+  {
+    "operator": "Programmer",
+    "reason": "restricted_program_rejected"
+  },
+  {
+    "operator": "Programmer",
+    "reason": "restricted_program_rejected"
+  },
+  {
+    "operator": "Programmer",
+    "reason": "missing_code"
+  },
+  {
+    "operator": "Programmer",
+    "reason": "restricted_program_rejected"
+  },
+  {
+    "operator": "Programmer",
+    "reason": "restricted_program_rejected"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "source": "results\\maas\\neural_pilot_20_10_50_20261202_retry4\\manifest.json",
+  "sha256": "d157b8b170b8ad3660d7a2df396558ed61ebafb47b6b75c1630c4e28f227cf23",
+  "historical_exposure": true,
+  "reuse_weights": false
+}

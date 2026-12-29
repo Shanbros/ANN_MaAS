@@ -1,0 +1,52 @@
+{
+  "status": "ended",
+  "condition": "vanilla_fixed",
+  "test_total": 50,
+  "test_completed": 50,
+  "test_correct": 49,
+  "accuracy": 0.98,
+  "proposals": 0,
+  "accepted": 0,
+  "initial_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+  "frozen_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+  "test_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+  "usage_by_stage": {
+    "execute_team": {
+      "requests": 150,
+      "prompt_tokens": 74201,
+      "completion_tokens": 20354,
+      "estimated_cost_cny": 0.11431660000000002,
+      "statuses": {
+        "ok": 150
+      },
+      "finish_reasons": {
+        "stop": 150
+      }
+    },
+    "aggregate": {
+      "requests": 150,
+      "prompt_tokens": 52466,
+      "completion_tokens": 20883,
+      "estimated_cost_cny": 0.09835689999999998,
+      "statuses": {
+        "ok": 150
+      },
+      "finish_reasons": {
+        "stop": 150
+      }
+    },
+    "repair_json": {
+      "requests": 2,
+      "prompt_tokens": 787,
+      "completion_tokens": 278,
+      "estimated_cost_cny": 0.0013802000000000003,
+      "statuses": {
+        "ok": 2
+      },
+      "finish_reasons": {
+        "stop": 2
+      }
+    }
+  },
+  "dataset_record_count": 110
+}

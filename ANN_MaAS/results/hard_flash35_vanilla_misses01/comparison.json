@@ -1,0 +1,312 @@
+{
+  "vanilla": {
+    "rows": [
+      {
+        "position": 1,
+        "answer": 9810511,
+        "status": "incorrect",
+        "literal_match": true
+      },
+      {
+        "position": 3,
+        "answer": 347008,
+        "status": "incorrect",
+        "literal_match": null
+      },
+      {
+        "position": 29,
+        "answer": 1615657115893500,
+        "status": "incorrect",
+        "literal_match": true
+      },
+      {
+        "position": 34,
+        "answer": 228918457,
+        "status": "incorrect",
+        "literal_match": true
+      },
+      {
+        "position": 37,
+        "answer": 0,
+        "status": "incorrect",
+        "literal_match": true
+      },
+      {
+        "position": 45,
+        "answer": 4768737,
+        "status": "incorrect",
+        "literal_match": true
+      },
+      {
+        "position": 46,
+        "answer": 40,
+        "status": "incorrect",
+        "literal_match": null
+      },
+      {
+        "position": 48,
+        "answer": 25885044402075,
+        "status": "incorrect",
+        "literal_match": true
+      }
+    ],
+    "counts": {
+      "incorrect": 8
+    },
+    "diagnostic_matches": 6,
+    "diagnostic_total": 6,
+    "denominator": 8
+  },
+  "ann": {
+    "rows": [
+      {
+        "position": 1,
+        "answer": 1308068,
+        "status": "incorrect",
+        "literal_match": false
+      },
+      {
+        "position": 3,
+        "answer": 38965,
+        "status": "incorrect",
+        "literal_match": null
+      },
+      {
+        "position": 29,
+        "answer": 1202006600,
+        "status": "incorrect",
+        "literal_match": false
+      },
+      {
+        "position": 34,
+        "answer": 228918457,
+        "status": "incorrect",
+        "literal_match": true
+      },
+      {
+        "position": 37,
+        "answer": 0,
+        "status": "incorrect",
+        "literal_match": true
+      },
+      {
+        "position": 45,
+        "answer": 4768737,
+        "status": "incorrect",
+        "literal_match": true
+      },
+      {
+        "position": 46,
+        "answer": 35,
+        "status": "correct",
+        "literal_match": null
+      },
+      {
+        "position": 48,
+        "answer": 25885044402075,
+        "status": "incorrect",
+        "literal_match": true
+      }
+    ],
+    "counts": {
+      "incorrect": 7,
+      "correct": 1
+    },
+    "diagnostic_matches": 4,
+    "diagnostic_total": 6,
+    "denominator": 8
+  },
+  "ann_new": {
+    "rows": [
+      {
+        "position": 1,
+        "answer": null,
+        "status": "execution_error",
+        "literal_match": false
+      },
+      {
+        "position": 3,
+        "answer": 347008,
+        "status": "incorrect",
+        "literal_match": null
+      },
+      {
+        "position": 29,
+        "answer": null,
+        "status": "missing",
+        "literal_match": false
+      },
+      {
+        "position": 34,
+        "answer": 228918457,
+        "status": "incorrect",
+        "literal_match": true
+      },
+      {
+        "position": 37,
+        "answer": 0,
+        "status": "incorrect",
+        "literal_match": true
+      },
+      {
+        "position": 45,
+        "answer": 4768737,
+        "status": "incorrect",
+        "literal_match": true
+      },
+      {
+        "position": 46,
+        "answer": 35,
+        "status": "correct",
+        "literal_match": null
+      },
+      {
+        "position": 48,
+        "answer": 25885044402075,
+        "status": "incorrect",
+        "literal_match": true
+      }
+    ],
+    "counts": {
+      "execution_error": 1,
+      "incorrect": 5,
+      "missing": 1,
+      "correct": 1
+    },
+    "diagnostic_matches": 4,
+    "diagnostic_total": 6,
+    "denominator": 8,
+    "usage": {
+      "requests": 73,
+      "estimated_cost_cny": 0.03528880000000001,
+      "reserved_cny": 3.148026
+    },
+    "attempted": 8
+  },
+  "maas": {
+    "rows": [
+      {
+        "position": 1,
+        "answer": "9810511",
+        "status": "incorrect",
+        "literal_match": true
+      },
+      {
+        "position": 3,
+        "answer": null,
+        "status": "invalid",
+        "literal_match": null
+      },
+      {
+        "position": 29,
+        "answer": null,
+        "status": "missing",
+        "literal_match": false
+      },
+      {
+        "position": 34,
+        "answer": "228918457",
+        "status": "incorrect",
+        "literal_match": true
+      },
+      {
+        "position": 37,
+        "answer": "0",
+        "status": "incorrect",
+        "literal_match": true
+      },
+      {
+        "position": 45,
+        "answer": "4768737",
+        "status": "incorrect",
+        "literal_match": true
+      },
+      {
+        "position": 46,
+        "answer": "35",
+        "status": "correct",
+        "literal_match": null
+      },
+      {
+        "position": 48,
+        "answer": "25885028142075",
+        "status": "incorrect",
+        "literal_match": false
+      }
+    ],
+    "counts": {
+      "incorrect": 5,
+      "invalid": 1,
+      "missing": 1,
+      "correct": 1
+    },
+    "diagnostic_matches": 4,
+    "diagnostic_total": 6,
+    "denominator": 8
+  },
+  "maas_new": {
+    "rows": [
+      {
+        "position": 1,
+        "answer": "9810511",
+        "status": "incorrect",
+        "literal_match": true
+      },
+      {
+        "position": 3,
+        "answer": null,
+        "status": "missing",
+        "literal_match": null
+      },
+      {
+        "position": 29,
+        "answer": null,
+        "status": "missing",
+        "literal_match": false
+      },
+      {
+        "position": 34,
+        "answer": "228918457",
+        "status": "incorrect",
+        "literal_match": true
+      },
+      {
+        "position": 37,
+        "answer": "0",
+        "status": "incorrect",
+        "literal_match": true
+      },
+      {
+        "position": 45,
+        "answer": "4768737",
+        "status": "incorrect",
+        "literal_match": true
+      },
+      {
+        "position": 46,
+        "answer": "40",
+        "status": "incorrect",
+        "literal_match": null
+      },
+      {
+        "position": 48,
+        "answer": "25885043442075",
+        "status": "incorrect",
+        "literal_match": false
+      }
+    ],
+    "counts": {
+      "incorrect": 6,
+      "missing": 2
+    },
+    "diagnostic_matches": 4,
+    "diagnostic_total": 6,
+    "denominator": 8,
+    "usage": {
+      "requests": 23,
+      "estimated_cost_cny": 0.034701600000000006,
+      "reserved_cny": 6.299623199999999
+    },
+    "attempted": 8
+  }
+}

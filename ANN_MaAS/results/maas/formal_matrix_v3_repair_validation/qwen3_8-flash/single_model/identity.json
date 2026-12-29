@@ -1,0 +1,9 @@
+{
+  "condition": "single_model",
+  "seed": 20261130,
+  "max_updates": 5,
+  "dataset_sha256": "19b5b3eb17792c55482eed5f57c4748ef24cae71c63304d8e747ac768cbed394",
+  "initial_state_sha256": "afca3faeb754d4d29b1d6fbdb290ccccdabc093da1341bcf316052bf4b2efe9e",
+  "controller": null,
+  "code_sha256": "2910a225d08637fd5b9fdf3db3ce13beb6c406fa7c995fd4366e1f1034aeeb85"
+}

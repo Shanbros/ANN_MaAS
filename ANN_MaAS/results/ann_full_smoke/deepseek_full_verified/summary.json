@@ -1,0 +1,195 @@
+{
+  "model": "deepseek-v4.1-flash",
+  "endpoint": "https://ws-6xdmqut5sijr7wlm.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+  "credential_variable": "LLM_API_KEY_2",
+  "stages": [
+    {
+      "stage": "select_team",
+      "status": "ok",
+      "response_keys": [
+        "team_id"
+      ],
+      "response_shape": {
+        "type": "object",
+        "fields": {
+          "team_id": {
+            "type": "str"
+          }
+        }
+      },
+      "prompt_sha256": "68fd56b4e620f85e8b5642c9b5ec88ead74d4a63ef646f2ad76aada6418c5e59"
+    },
+    {
+      "stage": "execute_team",
+      "status": "ok",
+      "response_keys": [
+        "text"
+      ],
+      "response_shape": {
+        "type": "object",
+        "fields": {
+          "text": {
+            "type": "str"
+          }
+        }
+      },
+      "prompt_sha256": "96bf3fc2f78593aa096af75dda63ac6752960eae071c5e988f5f12c8a5c143a0"
+    },
+    {
+      "stage": "aggregate",
+      "status": "ok",
+      "response_keys": [
+        "answer",
+        "numeric_answer",
+        "reasoning"
+      ],
+      "response_shape": {
+        "type": "object",
+        "fields": {
+          "answer": {
+            "type": "str"
+          },
+          "numeric_answer": {
+            "type": "int"
+          },
+          "reasoning": {
+            "type": "str"
+          }
+        }
+      },
+      "prompt_sha256": "3170f6781267c069e9b4a3cdc46200700d6c96541c7c16975d0361e0aa434919"
+    },
+    {
+      "stage": "global_gradient",
+      "status": "ok",
+      "response_keys": [
+        "gradient"
+      ],
+      "response_shape": {
+        "type": "object",
+        "fields": {
+          "gradient": {
+            "type": "str"
+          }
+        }
+      },
+      "prompt_sha256": "f5860b2a057e43b6c8a69a058efab7bc105b6ec7326473122396378e1b22dad8"
+    },
+    {
+      "stage": "local_gradient",
+      "status": "ok",
+      "response_keys": [
+        "gradient"
+      ],
+      "response_shape": {
+        "type": "object",
+        "fields": {
+          "gradient": {
+            "type": "str"
+          }
+        }
+      },
+      "prompt_sha256": "6317b092de8d65ab5c4da9372022d1773082c2b9b5a33f27eb174fff89e2377d"
+    },
+    {
+      "stage": "momentum",
+      "status": "ok",
+      "response_keys": [
+        "momentum"
+      ],
+      "response_shape": {
+        "type": "object",
+        "fields": {
+          "momentum": {
+            "type": "str"
+          }
+        }
+      },
+      "prompt_sha256": "7a406b9a4467f16a40487e3720c866a1b3b4b67e06f0aec7a670db39beae2c53"
+    },
+    {
+      "stage": "patch",
+      "status": "ok",
+      "response_keys": [
+        "layer_tasks",
+        "node_prompts"
+      ],
+      "response_shape": {
+        "type": "object",
+        "fields": {
+          "layer_tasks": {
+            "type": "object",
+            "fields": {
+              "verify": {
+                "type": "str"
+              }
+            }
+          },
+          "node_prompts": {
+            "type": "object",
+            "fields": {
+              "verify": {
+                "type": "object",
+                "fields": {
+                  "verify_a": {
+                    "type": "str"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "prompt_sha256": "46a657a64c3d8d3c38c043c9b94944eb690b08676ec5f1d3809710ea723b4623"
+    },
+    {
+      "stage": "format_validate",
+      "status": "schema_invalid",
+      "response_keys": [
+        "reason",
+        "valid"
+      ],
+      "response_shape": {
+        "type": "object",
+        "fields": {
+          "reason": {
+            "type": "str"
+          },
+          "valid": {
+            "type": "bool"
+          }
+        }
+      },
+      "prompt_sha256": "ced15d6c0a1086d792f9cdbedf97a4e2c4570f94b95a7b5e1a8fb9752cd5206c",
+      "reason": "format_rejected"
+    },
+    {
+      "stage": "validation_agent",
+      "status": "ok",
+      "response_keys": [
+        "decision",
+        "reason"
+      ],
+      "response_shape": {
+        "type": "object",
+        "fields": {
+          "decision": {
+            "type": "str"
+          },
+          "reason": {
+            "type": "str"
+          }
+        }
+      },
+      "prompt_sha256": "6fb897136caf674481861872b1dbb1d8804cf1c5c3583dabd540a04821687ee2"
+    }
+  ],
+  "all_stages_passed": false,
+  "usage": {
+    "requests": 9,
+    "prompt_tokens": 937,
+    "completion_tokens": 310,
+    "estimated_cost_cny": 0.004354
+  },
+  "smoke_cap_cny": 0.5
+}

@@ -1,0 +1,12 @@
+{
+  "status": "ok",
+  "selected_team_id": "plan_team_0",
+  "agent": "plan_a",
+  "answer_parseable": true,
+  "usage": {
+    "requests": 2,
+    "prompt_tokens": 332,
+    "completion_tokens": 156,
+    "estimated_cost_cny": 0.001912
+  }
+}

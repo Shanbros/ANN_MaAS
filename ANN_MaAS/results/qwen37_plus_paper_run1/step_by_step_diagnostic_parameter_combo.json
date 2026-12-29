@@ -1,0 +1,19 @@
+{
+  "purpose": "isolate top_p=1 plus enable_thinking=false parameter combination",
+  "model": "qwen3.7-plus",
+  "sample_key": {
+    "source_subset": "Algorithm-Generated",
+    "question_id": "4d51c4bf-4b0e-4f3d-897b-3f6687a7d9f2"
+  },
+  "prompt_tokens_estimate": 910,
+  "max_output_tokens": 32,
+  "max_requests": 1,
+  "reserved_worst_case_cny": 0.006228,
+  "status": "response_received",
+  "finish_reason": "length",
+  "nonempty_content": true,
+  "usage": {
+    "prompt_tokens": 887,
+    "completion_tokens": 32
+  }
+}

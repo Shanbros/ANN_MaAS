@@ -1,0 +1,143 @@
+[
+  {
+    "status": "updated",
+    "loss": 7.425236701965332,
+    "rows": [
+      {
+        "id": "e998950f1f7148014260953c374fe33a0ac41c5945b2510a68e7a975e8ac31e1",
+        "correct": true,
+        "cost": 0.011814000000000002,
+        "routes": [
+          [
+            "Generate",
+            "ScEnsemble",
+            "SelfRefine"
+          ],
+          [
+            "EarlyStop",
+            "ScEnsemble",
+            "MultiGenerateCoT"
+          ]
+        ]
+      },
+      {
+        "id": "24aff0959d3a65e36fe24eddcee284a1c3e1d4966a53b477ccf52ce53916db72",
+        "correct": true,
+        "cost": 0.005299999999999999,
+        "routes": [
+          [
+            "Generate"
+          ]
+        ]
+      },
+      {
+        "id": "99c93669d063c21f3c4160988005ee0b93ca9cc212e4815db446c28f9bbff151",
+        "correct": true,
+        "cost": 0.057314000000000004,
+        "routes": [
+          [
+            "MultiGenerateCoT",
+            "Programmer",
+            "ScEnsemble"
+          ],
+          [
+            "GenerateCoT",
+            "ScEnsemble"
+          ],
+          [
+            "ScEnsemble",
+            "Generate",
+            "GenerateCoT"
+          ],
+          [
+            "SelfRefine",
+            "GenerateCoT",
+            "Generate"
+          ]
+        ]
+      },
+      {
+        "id": "5522c6a7128812475839bd97b1743fd915af6dde5e101d55ba74937b473e7550",
+        "correct": false,
+        "cost": 0.051626000000000005,
+        "routes": [
+          [
+            "Generate",
+            "Programmer"
+          ],
+          [
+            "ScEnsemble",
+            "Generate",
+            "MultiGenerateCoT"
+          ],
+          [
+            "EarlyStop",
+            "Generate",
+            "GenerateCoT"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "status": "updated",
+    "loss": 5.918370246887207,
+    "rows": [
+      {
+        "id": "947b30bb755394c8d4abc713aee5ee22de1ba3d8f7a0ed07cabb80e111e8c9a9",
+        "correct": true,
+        "cost": 0.005173999999999984,
+        "routes": [
+          [
+            "Generate"
+          ]
+        ]
+      },
+      {
+        "id": "362ae8877ef1ef6a8fc79b9dfbb61e5497505442c658a2a76f8c913601f44232",
+        "correct": true,
+        "cost": 0.006870000000000015,
+        "routes": [
+          [
+            "Generate"
+          ]
+        ]
+      },
+      {
+        "id": "0bca1dec1f6078aabef7a3d9b49a67b31265832246c7fb9226ff788e34115b70",
+        "correct": true,
+        "cost": 0.00741,
+        "routes": [
+          [
+            "Generate"
+          ]
+        ]
+      },
+      {
+        "id": "d548489e0f97140fbcc49550f90a0dcc7fc6ae2af7d56abfbed6fde0b8454cfa",
+        "correct": true,
+        "cost": 0.07358600000000004,
+        "routes": [
+          [
+            "MultiGenerateCoT",
+            "ScEnsemble"
+          ],
+          [
+            "ScEnsemble",
+            "Generate"
+          ],
+          [
+            "SelfRefine",
+            "MultiGenerateCoT",
+            "ScEnsemble"
+          ],
+          [
+            "Generate",
+            "Programmer",
+            "SelfRefine"
+          ]
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "condition": "no_backward",
+  "initial_state_sha256": {
+    "redacted": true,
+    "characters": 64,
+    "sha256": "c18210e3d2db7012a7411ec702bec5d6b7b58338fc0e4c48b9348638e3a840d4"
+  },
+  "dataset_sha256": {
+    "redacted": true,
+    "characters": 64,
+    "sha256": "bd5c2a63f781898e2701ecaf49e4178109460f0904e6f5118972822af11de406"
+  },
+  "max_updates": 5,
+  "block_size": 8,
+  "stage_output_caps": {
+    "select_team": 512,
+    "execute_team": 2048,
+    "aggregate": 1024,
+    "global_gradient": 1024,
+    "local_gradient": 1024,
+    "momentum": 512,
+    "patch": 2048,
+    "format_validate": 512,
+    "validation_agent": 512,
+    "repair_json": 512,
+    "*": 512
+  },
+  "code_sha256": {
+    "redacted": true,
+    "characters": 64,
+    "sha256": "19ccc8615951356d30753026fc4153e55b6cfc162b357622892aeb78518a2a24"
+  }
+}

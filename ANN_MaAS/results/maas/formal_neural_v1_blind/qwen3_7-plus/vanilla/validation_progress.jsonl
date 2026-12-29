@@ -1,0 +1,20 @@
+{"id": "9537ab5b47b5bb330129d18dcc792485ecda89e18618ee5ae52bf9962a9f9c98", "status": "ok", "correct": true}
+{"id": "622ad1760afe9d0a3a8ef3a90fb113d2253a50dc24db6a279e68acc09c3897c4", "status": "ok", "correct": true}
+{"id": "6d19b90aa3615625574152d6a1ad5e4e0265dc3d2be57610dd128962e57871bc", "status": "ok", "correct": true}
+{"id": "1d89fe7f057c3f23e66abaf8e66a6943a0f523331915b866a1afae22dd04d9c7", "status": "ok", "correct": false}
+{"id": "6a9e3b7c74a23ca7f2db0e1dc1f1bca8cbde3382f16949edaba931019ef8d11d", "status": "ok", "correct": true}
+{"id": "32c690915f468a2d0731ba49e537f2b05a85f8d077b3375c493c01c13ee56387", "status": "ok", "correct": true}
+{"id": "583b3a0016ffd85c7694c3c50779ff8a0e40e0212ee8f2d6727a6942a30eb4f2", "status": "invalid", "correct": false, "error_type": "OperatorContractError", "diagnostic": {"operator": "Generate", "reason": "invalid_numeric_answer"}}
+{"id": "2f3e216ca90cd7cd230e873d0abcd95c391c0a1aec4ca21fae00bd8b12d303f2", "status": "ok", "correct": true}
+{"id": "e5956f075e7d9c2e60cff6535d39e23de8048dfebe5fc7298cd33b0d776a277e", "status": "ok", "correct": false}
+{"id": "13f5a5c66ea6ebb70c1520bb7dc0a20e2dd5b7de739ac1b37c869530a80b397a", "status": "ok", "correct": true}
+{"id": "ded30dfff299f4fa3c0c9566e97dd17c6ebf692d1544229709c08c7b9b960de5", "status": "ok", "correct": true}
+{"id": "9f054a501ed15d6e115c2512ef25c490c8ef4d0be120f69b6d3eec8a69136a00", "status": "ok", "correct": true}
+{"id": "c769ffcd998cdf4bb5f68b3a971e88552ffb4a572359e6328bbaaf58e01a9784", "status": "ok", "correct": true}
+{"id": "8f5bd3b0fd1e778dabd2f51d564b8ed3855d57285a2d19b82e7beab1d0e8ece5", "status": "ok", "correct": true}
+{"id": "9191a1b16c3fa22c88a09b68fc4b40dd5da20abd92f23b8bd987163edc92516c", "status": "ok", "correct": true}
+{"id": "e1df99fd931e542993f7b33cab6a962b9f32f8c149f3146615dfb7d9df640728", "status": "ok", "correct": true}
+{"id": "cd7ac53e54ea4503ba38c6a13b0cc833f295243b7099bd1f7f681061f0b0e65c", "status": "ok", "correct": true}
+{"id": "0b498ea510d43e39b9e2996b8e5c1eb8d2a83a58fb2beba79dd226e81d6a244d", "status": "ok", "correct": true}
+{"id": "0ab77d6956c26f6b1d607bd5fba43ae5ec6076f27b0175941a7ff8f69f680e2e", "status": "ok", "correct": true}
+{"id": "d2c5163422f41c55defd7a756f8b76bca3ccfc0232c1732f26bb6adf98fe8510", "status": "ok", "correct": true}

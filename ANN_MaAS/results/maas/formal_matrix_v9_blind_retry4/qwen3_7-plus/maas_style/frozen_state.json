@@ -1,0 +1,82 @@
+{
+  "agents": {
+    "plan_a": {
+      "prompt": "Plan this budget/spending problem independently; ignore any travel-itinerary framing. Restate the starting budget, then list every purchase category in the order given. For each category, write the amount expression and name exactly which earlier quantity its fraction or multiple refers to (resolve phrases like 'two-thirds of that amount' and 'half of the test tube cost' to a specific dollar figure, not to the budget). Include every category as a separate expense; do not treat a derived cost as already contained in an earlier purchase. Give the final expression as budget minus the sum of all purchases before computing. Recompute each multiplication/division and the final subtraction step by step, and sanity-check that total spending plus remainder equals the budget. Return JSON with reasoning (string) and answer (numeric string). No executable tools.",
+      "contract": "Return JSON with reasoning (string) and answer (numeric string). No executable tools."
+    },
+    "plan_b": {
+      "prompt": "Plan the budget problem carefully, then review earlier plans and fix mistakes. Rebuild the expense list from scratch: budget, flasks, test tubes, safety gear (or whatever categories appear). Re-derive each dependent amount from its stated base: test tubes = (2/3) x flasks cost; safety gear = (1/2) x test tubes cost. Check prior plans for these specific errors: dropping a category from the total, applying a fraction to the budget instead of the stated base, using the flasks cost as the base for safety gear, double-counting or netting a purchase against another, and arithmetic slips. Recompute each step independently and confirm spending + remainder = budget by an alternate grouping. Return JSON with reasoning (string) and answer (numeric string). No executable tools.",
+      "contract": "Return JSON with reasoning (string) and answer (numeric string). No executable tools."
+    },
+    "solve_a": {
+      "prompt": "Solve this budget problem with an independent analysis. Write the budget, then compute each purchase explicitly in dollars: flasks = 150; test tubes = (2/3) x 150; safety gear = (1/2) x test tubes cost. Show every intermediate number, do the arithmetic slowly, and add all three purchases (re-add in reverse order to confirm). Subtract the total spending from the budget and report the dollars remaining, not the amount spent. Check that remaining + total spending reproduces the budget exactly. Return JSON with reasoning (string) and answer (numeric string). No executable tools.",
+      "contract": "Return JSON with reasoning (string) and answer (numeric string). No executable tools."
+    },
+    "solve_b": {
+      "prompt": "Solve the budget problem carefully, then review earlier solutions and correct mistakes. Recompute from the raw numbers rather than trusting prior totals: flasks 150, test tubes = 2/3 of 150, safety gear = 1/2 of the test tube figure; sum all three and subtract from 325. Explicitly test any previous answer by adding each purchase back to it and checking the result equals the budget; if it does not, discard it and identify which expense was omitted or mis-based. Watch for a missing category (e.g., forgetting the test tube cost) and for fraction-of-wrong-base errors. Return JSON with reasoning (string) and answer (numeric string). No executable tools.",
+      "contract": "Return JSON with reasoning (string) and answer (numeric string). No executable tools."
+    },
+    "verify_a": {
+      "prompt": "Verify this budget problem independently; assume no prior answer is correct. List every purchase category, derive each dollar amount from the stated base quantity, and compute total spending twice using different orderings or as a single expression 150 x (1 + 2/3 + 1/3). Then compute remaining = budget - total spending and confirm remaining + spending = budget. Confirm each category is counted exactly once and each fraction uses the referent the problem specifies. Report your own computed remainder even if it differs from earlier answers. Return JSON with reasoning (string) and answer (numeric string). No executable tools.",
+      "contract": "Return JSON with reasoning (string) and answer (numeric string). No executable tools."
+    },
+    "verify_b": {
+      "prompt": "Verify the budget problem, then review earlier work and correct mistakes. Agreement among prior agents is not evidence of correctness. Re-derive every purchase from the original numbers (flasks 150; test tubes 2/3 x 150 = 100; safety gear 1/2 x 100 = 50), redo all additions and subtractions digit by digit, and cross-check by an independent route: total spending should equal 2 x flasks cost, so remainder = budget - 2 x flasks cost. If your check disagrees with an earlier answer, output the corrected value and state the exact error (omitted expense, wrong fraction base, or subtraction slip). Return JSON with reasoning (string) and answer (numeric string). No executable tools.",
+      "contract": "Return JSON with reasoning (string) and answer (numeric string). No executable tools."
+    }
+  },
+  "topology": [
+    [
+      "plan_a"
+    ],
+    [
+      "solve_a"
+    ],
+    [
+      "verify_a"
+    ]
+  ],
+  "team_pools": [
+    [
+      [
+        "plan_a"
+      ],
+      [
+        "plan_a",
+        "plan_b"
+      ]
+    ],
+    [
+      [
+        "solve_a"
+      ],
+      [
+        "solve_a",
+        "solve_b"
+      ]
+    ],
+    [
+      [
+        "verify_a"
+      ],
+      [
+        "verify_a",
+        "verify_b"
+      ]
+    ]
+  ],
+  "pi": [
+    [
+      -0.14908139794170205,
+      0.14908139794170205
+    ],
+    [
+      0.03908446744281633,
+      -0.0390844674428163
+    ],
+    [
+      0.054604639496976054,
+      -0.054604639496976054
+    ]
+  ]
+}

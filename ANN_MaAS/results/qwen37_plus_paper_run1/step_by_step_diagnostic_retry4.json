@@ -1,0 +1,14 @@
+{
+  "purpose": "single transport-error diagnosis",
+  "max_requests": 1,
+  "max_output_tokens": 32,
+  "thinking_enabled": false,
+  "status": "response_received",
+  "expected_reply": true,
+  "usage_delta": {
+    "requests": 484,
+    "prompt_tokens": 352666,
+    "completion_tokens": 581629,
+    "estimated_cost_cny": 14.216336000000002
+  }
+}

@@ -1,0 +1,1 @@
+{"request_number": 1, "status": "http_error", "http_status": 404, "error_code": "model_not_found", "provider_error_type": "invalid_request_error", "prompt_tokens": 5, "completion_tokens": 32, "estimated_cost_cny": 0.000266, "usage_source": "reserved_unknown", "latency_ms": 500.28}

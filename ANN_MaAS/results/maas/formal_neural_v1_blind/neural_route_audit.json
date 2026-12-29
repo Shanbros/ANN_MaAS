@@ -1,0 +1,1326 @@
+{
+  "status": "offline_audit",
+  "cells": {
+    "qwen3.7-plus/single_model": {
+      "training_samples": 40,
+      "operator_counts": {
+        "Generate": 40
+      },
+      "route_accuracy": {
+        "Generate": {
+          "correct": 37,
+          "total": 40,
+          "accuracy": 0.925
+        }
+      },
+      "training_cost_cny": 0.0,
+      "controller_parameter_l1_delta": 0.0,
+      "controller_changed": false
+    },
+    "qwen3.7-plus/vanilla": {
+      "training_samples": 40,
+      "operator_counts": {
+        "EarlyStop": 40,
+        "Generate": 40,
+        "GenerateCoT": 40,
+        "SelfRefine": 40
+      },
+      "route_accuracy": {
+        "Generate|GenerateCoT|SelfRefine|EarlyStop": {
+          "correct": 37,
+          "total": 40,
+          "accuracy": 0.925
+        }
+      },
+      "training_cost_cny": 0.0,
+      "controller_parameter_l1_delta": 0.0,
+      "controller_changed": false
+    },
+    "qwen3.7-plus/random_architecture": {
+      "training_samples": 40,
+      "operator_counts": {
+        "EarlyStop": 40,
+        "Generate": 40,
+        "GenerateCoT": 23,
+        "MultiGenerateCoT": 6,
+        "ScEnsemble": 21,
+        "SelfRefine": 30
+      },
+      "route_accuracy": {
+        "Generate|GenerateCoT|GenerateCoT|EarlyStop": {
+          "correct": 2,
+          "total": 3,
+          "accuracy": 0.6666666666666666
+        },
+        "Generate|GenerateCoT|ScEnsemble|EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|GenerateCoT|SelfRefine|EarlyStop": {
+          "correct": 6,
+          "total": 6,
+          "accuracy": 1.0
+        },
+        "Generate|MultiGenerateCoT|GenerateCoT|EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|MultiGenerateCoT|ScEnsemble|EarlyStop": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "Generate|MultiGenerateCoT|SelfRefine|EarlyStop": {
+          "correct": 3,
+          "total": 3,
+          "accuracy": 1.0
+        },
+        "Generate|ScEnsemble|GenerateCoT|EarlyStop": {
+          "correct": 5,
+          "total": 5,
+          "accuracy": 1.0
+        },
+        "Generate|ScEnsemble|ScEnsemble|EarlyStop": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "Generate|ScEnsemble|SelfRefine|EarlyStop": {
+          "correct": 4,
+          "total": 5,
+          "accuracy": 0.8
+        },
+        "Generate|SelfRefine|GenerateCoT|EarlyStop": {
+          "correct": 3,
+          "total": 4,
+          "accuracy": 0.75
+        },
+        "Generate|SelfRefine|ScEnsemble|EarlyStop": {
+          "correct": 4,
+          "total": 4,
+          "accuracy": 1.0
+        },
+        "Generate|SelfRefine|SelfRefine|EarlyStop": {
+          "correct": 4,
+          "total": 4,
+          "accuracy": 1.0
+        }
+      },
+      "training_cost_cny": 0.0,
+      "controller_parameter_l1_delta": 0.0,
+      "controller_changed": false
+    },
+    "qwen3.7-plus/heuristic_router": {
+      "training_samples": 40,
+      "operator_counts": {
+        "EarlyStop": 40,
+        "Generate": 40,
+        "GenerateCoT": 40
+      },
+      "route_accuracy": {
+        "Generate|GenerateCoT|EarlyStop": {
+          "correct": 37,
+          "total": 40,
+          "accuracy": 0.925
+        }
+      },
+      "training_cost_cny": 0.0,
+      "controller_parameter_l1_delta": 0.0,
+      "controller_changed": false
+    },
+    "qwen3.7-plus/maas_frozen_pi": {
+      "training_samples": 40,
+      "operator_counts": {
+        "EarlyStop": 26,
+        "Generate": 52,
+        "GenerateCoT": 32,
+        "MultiGenerateCoT": 37,
+        "Programmer": 41,
+        "ScEnsemble": 35,
+        "SelfRefine": 41
+      },
+      "route_accuracy": {
+        "Generate": {
+          "correct": 8,
+          "total": 8,
+          "accuracy": 1.0
+        },
+        "Generate,GenerateCoT|Generate,MultiGenerateCoT,SelfRefine|MultiGenerateCoT,SelfRefine,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,GenerateCoT|Generate,ScEnsemble,SelfRefine|Programmer,SelfRefine,MultiGenerateCoT|SelfRefine,EarlyStop,ScEnsemble": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,GenerateCoT|ScEnsemble,EarlyStop,SelfRefine": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,MultiGenerateCoT,Programmer|ScEnsemble,Generate,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,Programmer|EarlyStop,SelfRefine,GenerateCoT": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,Programmer|EarlyStop,SelfRefine,Programmer": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,Programmer|Generate,EarlyStop,GenerateCoT": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,Programmer|Programmer,MultiGenerateCoT|Generate,SelfRefine,Programmer|GenerateCoT,MultiGenerateCoT,ScEnsemble": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,Programmer|SelfRefine,EarlyStop,MultiGenerateCoT": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,ScEnsemble|EarlyStop,SelfRefine,Generate": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,ScEnsemble|EarlyStop,SelfRefine,ScEnsemble": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,ScEnsemble|MultiGenerateCoT,GenerateCoT|Programmer,Generate,GenerateCoT|MultiGenerateCoT,GenerateCoT,Programmer": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "Generate,ScEnsemble|MultiGenerateCoT,GenerateCoT|SelfRefine,EarlyStop,Programmer": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "Generate,ScEnsemble|ScEnsemble,Generate,MultiGenerateCoT|Generate,SelfRefine,GenerateCoT|SelfRefine,Programmer,Generate": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,ScEnsemble|ScEnsemble,Programmer,Generate|Generate,Programmer,SelfRefine|EarlyStop,Programmer": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,SelfRefine,GenerateCoT|MultiGenerateCoT,Generate,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "GenerateCoT,MultiGenerateCoT,Generate|GenerateCoT,Programmer|EarlyStop,Programmer,SelfRefine": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "GenerateCoT,MultiGenerateCoT,Programmer|MultiGenerateCoT,GenerateCoT|SelfRefine,Generate,Programmer|Generate,MultiGenerateCoT,ScEnsemble": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "GenerateCoT,MultiGenerateCoT,ScEnsemble|Generate,MultiGenerateCoT,ScEnsemble|SelfRefine,EarlyStop,ScEnsemble": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "GenerateCoT,MultiGenerateCoT,SelfRefine|Programmer,EarlyStop,Generate": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "GenerateCoT,Programmer,Generate|Generate,MultiGenerateCoT,ScEnsemble|Generate,MultiGenerateCoT,GenerateCoT|SelfRefine,EarlyStop,Programmer": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "GenerateCoT,Programmer|Programmer,GenerateCoT|GenerateCoT,SelfRefine,Programmer|SelfRefine,MultiGenerateCoT,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "GenerateCoT,ScEnsemble,Programmer|Generate,GenerateCoT,Programmer|Programmer,EarlyStop,SelfRefine": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,Programmer|EarlyStop,Programmer": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,Programmer|ScEnsemble,SelfRefine,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,ScEnsemble,Generate|GenerateCoT,MultiGenerateCoT,ScEnsemble|SelfRefine,ScEnsemble,MultiGenerateCoT|ScEnsemble,EarlyStop,SelfRefine": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,ScEnsemble,Programmer|Programmer,MultiGenerateCoT|ScEnsemble,EarlyStop,Generate": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,ScEnsemble,SelfRefine|Generate,GenerateCoT|SelfRefine,Programmer,Generate|EarlyStop,SelfRefine,MultiGenerateCoT": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,SelfRefine,GenerateCoT|GenerateCoT,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,SelfRefine,Generate|SelfRefine,MultiGenerateCoT,Programmer|SelfRefine,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,SelfRefine,Programmer|ScEnsemble,SelfRefine,GenerateCoT|ScEnsemble,SelfRefine,Programmer|Generate,ScEnsemble,GenerateCoT": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,SelfRefine,ScEnsemble|GenerateCoT,ScEnsemble,Programmer|ScEnsemble,SelfRefine,MultiGenerateCoT|Programmer,ScEnsemble,SelfRefine": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        }
+      },
+      "training_cost_cny": 0.0,
+      "controller_parameter_l1_delta": 0.0,
+      "controller_changed": false
+    },
+    "qwen3.7-plus/maas_style": {
+      "training_samples": 40,
+      "operator_counts": {
+        "EarlyStop": 34,
+        "Generate": 52,
+        "GenerateCoT": 12,
+        "MultiGenerateCoT": 20,
+        "Programmer": 18,
+        "ScEnsemble": 22,
+        "SelfRefine": 15
+      },
+      "route_accuracy": {
+        "Generate": {
+          "correct": 5,
+          "total": 5,
+          "accuracy": 1.0
+        },
+        "Generate,Programmer|EarlyStop,SelfRefine,Programmer": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,ScEnsemble|MultiGenerateCoT,ScEnsemble,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,ScEnsemble|SelfRefine,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,SelfRefine|MultiGenerateCoT,EarlyStop,GenerateCoT": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,SelfRefine|Programmer,MultiGenerateCoT,SelfRefine|Programmer,MultiGenerateCoT,SelfRefine|MultiGenerateCoT,EarlyStop,SelfRefine": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,SelfRefine|ScEnsemble,GenerateCoT,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "GenerateCoT,MultiGenerateCoT,Programmer,Generate|Programmer,ScEnsemble|GenerateCoT,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|EarlyStop,Programmer": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "Generate|EarlyStop,ScEnsemble": {
+          "correct": 3,
+          "total": 3,
+          "accuracy": 1.0
+        },
+        "Generate|Generate,EarlyStop": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "Generate|Generate,ScEnsemble,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|Generate,ScEnsemble,Programmer|Programmer,ScEnsemble,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|Generate,ScEnsemble,SelfRefine|EarlyStop,ScEnsemble": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|Generate,SelfRefine,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|GenerateCoT,EarlyStop": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "Generate|GenerateCoT,EarlyStop,ScEnsemble": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|GenerateCoT,Generate,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|GenerateCoT,MultiGenerateCoT,ScEnsemble|Generate,Programmer,MultiGenerateCoT|SelfRefine,MultiGenerateCoT": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|MultiGenerateCoT,EarlyStop": {
+          "correct": 2,
+          "total": 3,
+          "accuracy": 0.6666666666666666
+        },
+        "Generate|MultiGenerateCoT,GenerateCoT,ScEnsemble|EarlyStop,GenerateCoT": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "Generate|Programmer,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|Programmer,ScEnsemble,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|ScEnsemble,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|ScEnsemble,MultiGenerateCoT,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|SelfRefine,Programmer,Generate|Generate,GenerateCoT,MultiGenerateCoT|ScEnsemble,EarlyStop,Programmer": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,Generate|EarlyStop,Programmer": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,ScEnsemble,Generate|GenerateCoT,EarlyStop,MultiGenerateCoT": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,ScEnsemble,Programmer,Generate|Generate,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,SelfRefine,Generate|SelfRefine,Generate,Programmer|SelfRefine,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        }
+      },
+      "training_cost_cny": 0.5888020000000056,
+      "controller_parameter_l1_delta": 4919.579287827015,
+      "controller_changed": true
+    },
+    "qwen3.7-plus/maas_learned_pi_no_tuner": {
+      "training_samples": 40,
+      "operator_counts": {
+        "EarlyStop": 34,
+        "Generate": 52,
+        "GenerateCoT": 12,
+        "MultiGenerateCoT": 20,
+        "Programmer": 18,
+        "ScEnsemble": 22,
+        "SelfRefine": 15
+      },
+      "route_accuracy": {
+        "Generate": {
+          "correct": 5,
+          "total": 5,
+          "accuracy": 1.0
+        },
+        "Generate,Programmer|EarlyStop,SelfRefine,Programmer": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,ScEnsemble|MultiGenerateCoT,ScEnsemble,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,ScEnsemble|SelfRefine,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,SelfRefine|MultiGenerateCoT,EarlyStop,GenerateCoT": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,SelfRefine|Programmer,MultiGenerateCoT,SelfRefine|Programmer,MultiGenerateCoT,SelfRefine|MultiGenerateCoT,EarlyStop,SelfRefine": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,SelfRefine|ScEnsemble,GenerateCoT,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "GenerateCoT,MultiGenerateCoT,Programmer,Generate|Programmer,ScEnsemble|GenerateCoT,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|EarlyStop,Programmer": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "Generate|EarlyStop,ScEnsemble": {
+          "correct": 3,
+          "total": 3,
+          "accuracy": 1.0
+        },
+        "Generate|Generate,EarlyStop": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "Generate|Generate,ScEnsemble,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|Generate,ScEnsemble,Programmer|Programmer,ScEnsemble,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|Generate,ScEnsemble,SelfRefine|EarlyStop,ScEnsemble": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|Generate,SelfRefine,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|GenerateCoT,EarlyStop": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "Generate|GenerateCoT,EarlyStop,ScEnsemble": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|GenerateCoT,Generate,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|GenerateCoT,MultiGenerateCoT,ScEnsemble|Generate,Programmer,MultiGenerateCoT|SelfRefine,MultiGenerateCoT": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|MultiGenerateCoT,EarlyStop": {
+          "correct": 2,
+          "total": 3,
+          "accuracy": 0.6666666666666666
+        },
+        "Generate|MultiGenerateCoT,GenerateCoT,ScEnsemble|EarlyStop,GenerateCoT": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "Generate|Programmer,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|Programmer,ScEnsemble,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|ScEnsemble,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|ScEnsemble,MultiGenerateCoT,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|SelfRefine,Programmer,Generate|Generate,GenerateCoT,MultiGenerateCoT|ScEnsemble,EarlyStop,Programmer": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,Generate|EarlyStop,Programmer": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,ScEnsemble,Generate|GenerateCoT,EarlyStop,MultiGenerateCoT": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,ScEnsemble,Programmer,Generate|Generate,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,SelfRefine,Generate|SelfRefine,Generate,Programmer|SelfRefine,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        }
+      },
+      "training_cost_cny": 0.5926979999999968,
+      "controller_parameter_l1_delta": 4920.827590167522,
+      "controller_changed": true
+    },
+    "qwen3.8-flash/single_model": {
+      "training_samples": 40,
+      "operator_counts": {
+        "Generate": 40
+      },
+      "route_accuracy": {
+        "Generate": {
+          "correct": 36,
+          "total": 40,
+          "accuracy": 0.9
+        }
+      },
+      "training_cost_cny": 0.0,
+      "controller_parameter_l1_delta": 0.0,
+      "controller_changed": false
+    },
+    "qwen3.8-flash/vanilla": {
+      "training_samples": 40,
+      "operator_counts": {
+        "EarlyStop": 40,
+        "Generate": 40,
+        "GenerateCoT": 40,
+        "SelfRefine": 40
+      },
+      "route_accuracy": {
+        "Generate|GenerateCoT|SelfRefine|EarlyStop": {
+          "correct": 37,
+          "total": 40,
+          "accuracy": 0.925
+        }
+      },
+      "training_cost_cny": 0.0,
+      "controller_parameter_l1_delta": 0.0,
+      "controller_changed": false
+    },
+    "qwen3.8-flash/random_architecture": {
+      "training_samples": 40,
+      "operator_counts": {
+        "EarlyStop": 40,
+        "Generate": 40,
+        "GenerateCoT": 23,
+        "MultiGenerateCoT": 6,
+        "ScEnsemble": 21,
+        "SelfRefine": 30
+      },
+      "route_accuracy": {
+        "Generate|GenerateCoT|GenerateCoT|EarlyStop": {
+          "correct": 2,
+          "total": 3,
+          "accuracy": 0.6666666666666666
+        },
+        "Generate|GenerateCoT|ScEnsemble|EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|GenerateCoT|SelfRefine|EarlyStop": {
+          "correct": 6,
+          "total": 6,
+          "accuracy": 1.0
+        },
+        "Generate|MultiGenerateCoT|GenerateCoT|EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|MultiGenerateCoT|ScEnsemble|EarlyStop": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "Generate|MultiGenerateCoT|SelfRefine|EarlyStop": {
+          "correct": 3,
+          "total": 3,
+          "accuracy": 1.0
+        },
+        "Generate|ScEnsemble|GenerateCoT|EarlyStop": {
+          "correct": 5,
+          "total": 5,
+          "accuracy": 1.0
+        },
+        "Generate|ScEnsemble|ScEnsemble|EarlyStop": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "Generate|ScEnsemble|SelfRefine|EarlyStop": {
+          "correct": 4,
+          "total": 5,
+          "accuracy": 0.8
+        },
+        "Generate|SelfRefine|GenerateCoT|EarlyStop": {
+          "correct": 3,
+          "total": 4,
+          "accuracy": 0.75
+        },
+        "Generate|SelfRefine|ScEnsemble|EarlyStop": {
+          "correct": 4,
+          "total": 4,
+          "accuracy": 1.0
+        },
+        "Generate|SelfRefine|SelfRefine|EarlyStop": {
+          "correct": 4,
+          "total": 4,
+          "accuracy": 1.0
+        }
+      },
+      "training_cost_cny": 0.0,
+      "controller_parameter_l1_delta": 0.0,
+      "controller_changed": false
+    },
+    "qwen3.8-flash/heuristic_router": {
+      "training_samples": 40,
+      "operator_counts": {
+        "EarlyStop": 40,
+        "Generate": 40,
+        "GenerateCoT": 40
+      },
+      "route_accuracy": {
+        "Generate|GenerateCoT|EarlyStop": {
+          "correct": 37,
+          "total": 40,
+          "accuracy": 0.925
+        }
+      },
+      "training_cost_cny": 0.0,
+      "controller_parameter_l1_delta": 0.0,
+      "controller_changed": false
+    },
+    "qwen3.8-flash/maas_frozen_pi": {
+      "training_samples": 40,
+      "operator_counts": {
+        "EarlyStop": 26,
+        "Generate": 52,
+        "GenerateCoT": 32,
+        "MultiGenerateCoT": 37,
+        "Programmer": 41,
+        "ScEnsemble": 35,
+        "SelfRefine": 41
+      },
+      "route_accuracy": {
+        "Generate": {
+          "correct": 8,
+          "total": 8,
+          "accuracy": 1.0
+        },
+        "Generate,GenerateCoT|Generate,MultiGenerateCoT,SelfRefine|MultiGenerateCoT,SelfRefine,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,GenerateCoT|Generate,ScEnsemble,SelfRefine|Programmer,SelfRefine,MultiGenerateCoT|SelfRefine,EarlyStop,ScEnsemble": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,GenerateCoT|ScEnsemble,EarlyStop,SelfRefine": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,MultiGenerateCoT,Programmer|ScEnsemble,Generate,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,Programmer|EarlyStop,SelfRefine,GenerateCoT": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,Programmer|EarlyStop,SelfRefine,Programmer": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,Programmer|Generate,EarlyStop,GenerateCoT": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,Programmer|Programmer,MultiGenerateCoT|Generate,SelfRefine,Programmer|GenerateCoT,MultiGenerateCoT,ScEnsemble": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,Programmer|SelfRefine,EarlyStop,MultiGenerateCoT": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,ScEnsemble|EarlyStop,SelfRefine,Generate": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,ScEnsemble|EarlyStop,SelfRefine,ScEnsemble": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,ScEnsemble|MultiGenerateCoT,GenerateCoT|Programmer,Generate,GenerateCoT|MultiGenerateCoT,GenerateCoT,Programmer": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "Generate,ScEnsemble|MultiGenerateCoT,GenerateCoT|SelfRefine,EarlyStop,Programmer": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "Generate,ScEnsemble|ScEnsemble,Generate,MultiGenerateCoT|Generate,SelfRefine,GenerateCoT|SelfRefine,Programmer,Generate": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,ScEnsemble|ScEnsemble,Programmer,Generate|Generate,Programmer,SelfRefine|EarlyStop,Programmer": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,SelfRefine,GenerateCoT|MultiGenerateCoT,Generate,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "GenerateCoT,MultiGenerateCoT,Generate|GenerateCoT,Programmer|EarlyStop,Programmer,SelfRefine": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "GenerateCoT,MultiGenerateCoT,Programmer|MultiGenerateCoT,GenerateCoT|SelfRefine,Generate,Programmer|Generate,MultiGenerateCoT,ScEnsemble": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "GenerateCoT,MultiGenerateCoT,ScEnsemble|Generate,MultiGenerateCoT,ScEnsemble|SelfRefine,EarlyStop,ScEnsemble": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "GenerateCoT,MultiGenerateCoT,SelfRefine|Programmer,EarlyStop,Generate": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "GenerateCoT,Programmer,Generate|Generate,MultiGenerateCoT,ScEnsemble|Generate,MultiGenerateCoT,GenerateCoT|SelfRefine,EarlyStop,Programmer": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "GenerateCoT,Programmer|Programmer,GenerateCoT|GenerateCoT,SelfRefine,Programmer|SelfRefine,MultiGenerateCoT,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "GenerateCoT,ScEnsemble,Programmer|Generate,GenerateCoT,Programmer|Programmer,EarlyStop,SelfRefine": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,Programmer|EarlyStop,Programmer": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,Programmer|ScEnsemble,SelfRefine,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,ScEnsemble,Generate|GenerateCoT,MultiGenerateCoT,ScEnsemble|SelfRefine,ScEnsemble,MultiGenerateCoT|ScEnsemble,EarlyStop,SelfRefine": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,ScEnsemble,Programmer|Programmer,MultiGenerateCoT|ScEnsemble,EarlyStop,Generate": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,ScEnsemble,SelfRefine|Generate,GenerateCoT|SelfRefine,Programmer,Generate|EarlyStop,SelfRefine,MultiGenerateCoT": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,SelfRefine,GenerateCoT|GenerateCoT,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,SelfRefine,Generate|SelfRefine,MultiGenerateCoT,Programmer|SelfRefine,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,SelfRefine,Programmer|ScEnsemble,SelfRefine,GenerateCoT|ScEnsemble,SelfRefine,Programmer|Generate,ScEnsemble,GenerateCoT": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,SelfRefine,ScEnsemble|GenerateCoT,ScEnsemble,Programmer|ScEnsemble,SelfRefine,MultiGenerateCoT|Programmer,ScEnsemble,SelfRefine": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        }
+      },
+      "training_cost_cny": 0.0,
+      "controller_parameter_l1_delta": 0.0,
+      "controller_changed": false
+    },
+    "qwen3.8-flash/maas_style": {
+      "training_samples": 40,
+      "operator_counts": {
+        "EarlyStop": 33,
+        "Generate": 53,
+        "GenerateCoT": 17,
+        "MultiGenerateCoT": 24,
+        "Programmer": 23,
+        "ScEnsemble": 23,
+        "SelfRefine": 20
+      },
+      "route_accuracy": {
+        "Generate": {
+          "correct": 5,
+          "total": 5,
+          "accuracy": 1.0
+        },
+        "Generate,Programmer|EarlyStop,SelfRefine,Programmer": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,ScEnsemble|MultiGenerateCoT,ScEnsemble,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,ScEnsemble|SelfRefine,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,SelfRefine|Programmer,MultiGenerateCoT,SelfRefine|SelfRefine,MultiGenerateCoT,Programmer|MultiGenerateCoT,EarlyStop,SelfRefine": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,SelfRefine|ScEnsemble,GenerateCoT,Programmer|GenerateCoT,MultiGenerateCoT,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "GenerateCoT,MultiGenerateCoT,Programmer,Generate|Programmer,ScEnsemble|GenerateCoT,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|EarlyStop,Programmer": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|EarlyStop,ScEnsemble": {
+          "correct": 3,
+          "total": 3,
+          "accuracy": 1.0
+        },
+        "Generate|Generate,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|Generate,EarlyStop,MultiGenerateCoT": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|Generate,ScEnsemble,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|Generate,ScEnsemble,Programmer|Programmer,ScEnsemble,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|Generate,ScEnsemble,SelfRefine|EarlyStop,ScEnsemble,Programmer": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|Generate,SelfRefine,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|GenerateCoT,EarlyStop": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "Generate|GenerateCoT,EarlyStop,ScEnsemble": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|GenerateCoT,Generate,Programmer|GenerateCoT,Generate,SelfRefine|SelfRefine,EarlyStop,GenerateCoT": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|GenerateCoT,MultiGenerateCoT,ScEnsemble|Generate,Programmer,MultiGenerateCoT|SelfRefine,MultiGenerateCoT": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|MultiGenerateCoT,EarlyStop": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "Generate|MultiGenerateCoT,GenerateCoT,Programmer|MultiGenerateCoT,EarlyStop,GenerateCoT": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|MultiGenerateCoT,GenerateCoT,ScEnsemble|EarlyStop,GenerateCoT": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "Generate|MultiGenerateCoT,Programmer,GenerateCoT|SelfRefine,GenerateCoT,MultiGenerateCoT|ScEnsemble,MultiGenerateCoT,SelfRefine": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "Generate|Programmer,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|Programmer,ScEnsemble,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|Programmer,SelfRefine,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|ScEnsemble,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|ScEnsemble,MultiGenerateCoT,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|SelfRefine,Programmer|SelfRefine,Programmer,ScEnsemble|Generate,MultiGenerateCoT,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,Generate|EarlyStop,Programmer": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,ScEnsemble,Generate|GenerateCoT,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,ScEnsemble,Programmer,Generate|Generate,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,SelfRefine,Generate|SelfRefine,Generate,Programmer|SelfRefine,EarlyStop,Generate": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        }
+      },
+      "training_cost_cny": 0.2540844,
+      "controller_parameter_l1_delta": 5365.48032951355,
+      "controller_changed": true
+    },
+    "qwen3.8-flash/maas_learned_pi_no_tuner": {
+      "training_samples": 40,
+      "operator_counts": {
+        "EarlyStop": 33,
+        "Generate": 54,
+        "GenerateCoT": 18,
+        "MultiGenerateCoT": 24,
+        "Programmer": 22,
+        "ScEnsemble": 23,
+        "SelfRefine": 19
+      },
+      "route_accuracy": {
+        "Generate": {
+          "correct": 5,
+          "total": 5,
+          "accuracy": 1.0
+        },
+        "Generate,Programmer|EarlyStop,SelfRefine,Programmer": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,ScEnsemble|MultiGenerateCoT,ScEnsemble,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,ScEnsemble|SelfRefine,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,SelfRefine|Programmer,MultiGenerateCoT,SelfRefine|SelfRefine,MultiGenerateCoT,Programmer|MultiGenerateCoT,EarlyStop,SelfRefine": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate,SelfRefine|ScEnsemble,GenerateCoT,Programmer|GenerateCoT,MultiGenerateCoT,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "GenerateCoT,MultiGenerateCoT,Programmer,Generate|Programmer,ScEnsemble|GenerateCoT,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|EarlyStop,Programmer": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "Generate|EarlyStop,ScEnsemble": {
+          "correct": 3,
+          "total": 3,
+          "accuracy": 1.0
+        },
+        "Generate|Generate,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|Generate,EarlyStop,MultiGenerateCoT": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|Generate,ScEnsemble,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|Generate,ScEnsemble,Programmer|Programmer,ScEnsemble,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|Generate,ScEnsemble,SelfRefine|EarlyStop,ScEnsemble,Programmer": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|Generate,SelfRefine,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|GenerateCoT,EarlyStop": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "Generate|GenerateCoT,EarlyStop,ScEnsemble": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|GenerateCoT,Generate,Programmer|GenerateCoT,Generate,SelfRefine|SelfRefine,EarlyStop,GenerateCoT": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|GenerateCoT,MultiGenerateCoT,ScEnsemble|Generate,Programmer,MultiGenerateCoT|SelfRefine,MultiGenerateCoT": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|MultiGenerateCoT,EarlyStop": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "Generate|MultiGenerateCoT,GenerateCoT,Programmer|MultiGenerateCoT,EarlyStop,GenerateCoT": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|MultiGenerateCoT,GenerateCoT,ScEnsemble|EarlyStop,GenerateCoT": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "Generate|MultiGenerateCoT,Programmer,GenerateCoT|SelfRefine,GenerateCoT,MultiGenerateCoT|ScEnsemble,MultiGenerateCoT,SelfRefine": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "Generate|Programmer,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|Programmer,ScEnsemble,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|Programmer,SelfRefine,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|ScEnsemble,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|ScEnsemble,MultiGenerateCoT,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "Generate|SelfRefine,Programmer,Generate|Generate,GenerateCoT,MultiGenerateCoT|ScEnsemble,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,Generate|EarlyStop,Programmer": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,ScEnsemble,Generate|GenerateCoT,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,ScEnsemble,Programmer,Generate|Generate,EarlyStop": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "MultiGenerateCoT,SelfRefine,Generate|SelfRefine,Generate,Programmer|SelfRefine,EarlyStop,Generate": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        }
+      },
+      "training_cost_cny": 0.25063969999999003,
+      "controller_parameter_l1_delta": 5378.379963219166,
+      "controller_changed": true
+    }
+  },
+  "heldout_accessed": false
+}

@@ -1,0 +1,37 @@
+{
+  "scope": "96 failed run2 step-by-step samples only",
+  "selected_total": 96,
+  "status_counts": {
+    "error": 96
+  },
+  "headline_metrics_including_failures": {
+    "total": 96,
+    "agent": {
+      "correct": 0,
+      "valid": 96,
+      "accuracy": 0.0
+    },
+    "step_exact": {
+      "correct": 0,
+      "valid": 93,
+      "accuracy": 0.0
+    },
+    "step_invalid_gold": 3,
+    "step_tolerance": {
+      "1": {
+        "correct": 0,
+        "valid": 93,
+        "accuracy": 0.0
+      },
+      "2": {
+        "correct": 0,
+        "valid": 93,
+        "accuracy": 0.0
+      }
+    }
+  },
+  "requests": 96,
+  "prompt_tokens": 46709,
+  "completion_tokens": 393216,
+  "estimated_cost_cny": 9.717437999999998
+}

@@ -1,0 +1,104 @@
+{
+  "Algorithm-Generated": {
+    "status_counts": {
+      "ok": 126
+    },
+    "pending": [],
+    "complete": true,
+    "completion_rate": 1.0,
+    "headline_metrics_including_failures": {
+      "total": 126,
+      "agent": {
+        "correct": 55,
+        "valid": 126,
+        "accuracy": 0.4365079365079365
+      },
+      "step_exact": {
+        "correct": 28,
+        "valid": 126,
+        "accuracy": 0.2222222222222222
+      },
+      "step_invalid_gold": 0,
+      "step_tolerance": {
+        "1": {
+          "correct": 64,
+          "valid": 126,
+          "accuracy": 0.5079365079365079
+        },
+        "2": {
+          "correct": 81,
+          "valid": 126,
+          "accuracy": 0.6428571428571429
+        }
+      }
+    }
+  },
+  "Hand-Crafted": {
+    "status_counts": {
+      "ok": 58
+    },
+    "pending": [],
+    "complete": true,
+    "completion_rate": 1.0,
+    "headline_metrics_including_failures": {
+      "total": 58,
+      "agent": {
+        "correct": 18,
+        "valid": 58,
+        "accuracy": 0.3103448275862069
+      },
+      "step_exact": {
+        "correct": 2,
+        "valid": 55,
+        "accuracy": 0.03636363636363636
+      },
+      "step_invalid_gold": 3,
+      "step_tolerance": {
+        "1": {
+          "correct": 6,
+          "valid": 55,
+          "accuracy": 0.10909090909090909
+        },
+        "2": {
+          "correct": 8,
+          "valid": 55,
+          "accuracy": 0.14545454545454545
+        }
+      }
+    }
+  },
+  "ALL": {
+    "status_counts": {
+      "ok": 184
+    },
+    "pending": [],
+    "complete": true,
+    "completion_rate": 1.0,
+    "headline_metrics_including_failures": {
+      "total": 184,
+      "agent": {
+        "correct": 73,
+        "valid": 184,
+        "accuracy": 0.3967391304347826
+      },
+      "step_exact": {
+        "correct": 30,
+        "valid": 181,
+        "accuracy": 0.16574585635359115
+      },
+      "step_invalid_gold": 3,
+      "step_tolerance": {
+        "1": {
+          "correct": 70,
+          "valid": 181,
+          "accuracy": 0.3867403314917127
+        },
+        "2": {
+          "correct": 89,
+          "valid": 181,
+          "accuracy": 0.49171270718232046
+        }
+      }
+    }
+  }
+}

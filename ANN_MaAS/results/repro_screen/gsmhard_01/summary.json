@@ -1,0 +1,18 @@
+{
+  "scores": {
+    "gsmhard": {
+      "correct": 5,
+      "valid": 8,
+      "missing": 0
+    }
+  },
+  "selected": [
+    "gsmhard"
+  ],
+  "usage": {
+    "requests": 8,
+    "prompt_tokens": 1059,
+    "completion_tokens": 6817,
+    "estimated_cost_cny": 0.056653999999999996
+  }
+}

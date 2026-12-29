@@ -1,0 +1,375 @@
+{
+  "runs": [
+    {
+      "model": "qwen3.7-plus",
+      "condition": "Vanilla-fixed",
+      "output_dir": "results/ann_full/gsm_hard/qwen37/vanilla_fixed_run2",
+      "test_total": 50,
+      "test_completed": 42,
+      "test_correct": 24,
+      "accuracy": 0.48,
+      "proposals": 0,
+      "accepted": 0,
+      "update_decisions": [],
+      "test_error_types": {
+        "JSONDecodeError": 8
+      },
+      "requests": 283,
+      "prompt_tokens": 143463,
+      "completion_tokens": 71805,
+      "estimated_cost_cny": 0.8613660000000001,
+      "request_counts_by_stage": {
+        "execute_team": 139,
+        "aggregate": 136,
+        "test": 1
+      },
+      "initial_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+      "frozen_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+      "manifest_sha256": "d4601aa3c19202d02f335688dac388e244c752f05a977fcabd93dcf477de5e62"
+    },
+    {
+      "model": "qwen3.7-plus",
+      "condition": "ANN-no-backward",
+      "output_dir": "results/ann_full/gsm_hard/qwen37/no_backward_run1",
+      "test_total": 50,
+      "test_completed": 47,
+      "test_correct": 25,
+      "accuracy": 0.5,
+      "proposals": 0,
+      "accepted": 0,
+      "update_decisions": [],
+      "test_error_types": {
+        "JSONDecodeError": 3
+      },
+      "requests": 821,
+      "prompt_tokens": 511659,
+      "completion_tokens": 139727,
+      "estimated_cost_cny": 2.1411340000000023,
+      "request_counts_by_stage": {
+        "select_team": 268,
+        "execute_team": 285,
+        "aggregate": 263,
+        "adaptation": 40,
+        "test": 1
+      },
+      "initial_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+      "frozen_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+      "manifest_sha256": "d4601aa3c19202d02f335688dac388e244c752f05a977fcabd93dcf477de5e62"
+    },
+    {
+      "model": "qwen3.7-plus",
+      "condition": "ANN-adapted",
+      "output_dir": "results/ann_full/gsm_hard/qwen37/adapted_run1",
+      "test_total": 50,
+      "test_completed": 44,
+      "test_correct": 27,
+      "accuracy": 0.54,
+      "proposals": 5,
+      "accepted": 0,
+      "update_decisions": [
+        {
+          "block": 0,
+          "accepted": false,
+          "error_type": "ValueError",
+          "current_correct": null,
+          "candidate_correct": null,
+          "validation_agent_called": false
+        },
+        {
+          "block": 1,
+          "accepted": false,
+          "error_type": "ValueError",
+          "current_correct": null,
+          "candidate_correct": null,
+          "validation_agent_called": false
+        },
+        {
+          "block": 2,
+          "accepted": false,
+          "error_type": "ValueError",
+          "current_correct": null,
+          "candidate_correct": null,
+          "validation_agent_called": false
+        },
+        {
+          "block": 3,
+          "accepted": false,
+          "error_type": "JSONDecodeError",
+          "current_correct": null,
+          "candidate_correct": null,
+          "validation_agent_called": false
+        },
+        {
+          "block": 4,
+          "accepted": false,
+          "error_type": "ValueError",
+          "current_correct": null,
+          "candidate_correct": null,
+          "validation_agent_called": false
+        }
+      ],
+      "test_error_types": {
+        "JSONDecodeError": 6
+      },
+      "requests": 802,
+      "prompt_tokens": 509850,
+      "completion_tokens": 143548,
+      "estimated_cost_cny": 2.168084000000002,
+      "request_counts_by_stage": {
+        "select_team": 259,
+        "execute_team": 274,
+        "aggregate": 248,
+        "adaptation": 40,
+        "global_gradient": 5,
+        "update_decision": 5,
+        "test": 1
+      },
+      "initial_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+      "frozen_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+      "manifest_sha256": "d4601aa3c19202d02f335688dac388e244c752f05a977fcabd93dcf477de5e62"
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "condition": "Vanilla-fixed",
+      "output_dir": "results/ann_full/gsm_hard/deepseek_v41_flash/vanilla_fixed_run1",
+      "test_total": 50,
+      "test_completed": 22,
+      "test_correct": 12,
+      "accuracy": 0.24,
+      "proposals": 0,
+      "accepted": 0,
+      "update_decisions": [],
+      "test_error_types": {
+        "ValueError": 18,
+        "JSONDecodeError": 10
+      },
+      "requests": 258,
+      "prompt_tokens": 92680,
+      "completion_tokens": 34764,
+      "estimated_cost_cny": 0.46347199999999983,
+      "request_counts_by_stage": {
+        "execute_team": 124,
+        "aggregate": 124,
+        "test": 1
+      },
+      "initial_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+      "frozen_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+      "manifest_sha256": "d4601aa3c19202d02f335688dac388e244c752f05a977fcabd93dcf477de5e62"
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "condition": "ANN-no-backward",
+      "output_dir": "results/ann_full/gsm_hard/deepseek_v41_flash/no_backward_run1",
+      "test_total": 50,
+      "test_completed": 19,
+      "test_correct": 13,
+      "accuracy": 0.26,
+      "proposals": 0,
+      "accepted": 0,
+      "update_decisions": [],
+      "test_error_types": {
+        "ValueError": 23,
+        "JSONDecodeError": 8
+      },
+      "requests": 742,
+      "prompt_tokens": 301935,
+      "completion_tokens": 64587,
+      "estimated_cost_cny": 1.1205659999999993,
+      "request_counts_by_stage": {
+        "select_team": 248,
+        "adaptation": 40,
+        "execute_team": 247,
+        "aggregate": 234,
+        "test": 1
+      },
+      "initial_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+      "frozen_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+      "manifest_sha256": "d4601aa3c19202d02f335688dac388e244c752f05a977fcabd93dcf477de5e62"
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "condition": "ANN-adapted",
+      "output_dir": "results/ann_full/gsm_hard/deepseek_v41_flash/adapted_run1",
+      "test_total": 50,
+      "test_completed": 26,
+      "test_correct": 16,
+      "accuracy": 0.32,
+      "proposals": 3,
+      "accepted": 0,
+      "update_decisions": [
+        {
+          "block": 0,
+          "accepted": false,
+          "error_type": "ValueError",
+          "current_correct": null,
+          "candidate_correct": null,
+          "validation_agent_called": false
+        },
+        {
+          "block": 1,
+          "accepted": false,
+          "error_type": "ValueError",
+          "current_correct": null,
+          "candidate_correct": null,
+          "validation_agent_called": false
+        },
+        {
+          "block": 2,
+          "accepted": false,
+          "error_type": "ValueError",
+          "current_correct": null,
+          "candidate_correct": null,
+          "validation_agent_called": false
+        }
+      ],
+      "test_error_types": {
+        "ValueError": 19,
+        "JSONDecodeError": 5
+      },
+      "requests": 748,
+      "prompt_tokens": 307046,
+      "completion_tokens": 69299,
+      "estimated_cost_cny": 1.168484000000001,
+      "request_counts_by_stage": {
+        "select_team": 249,
+        "adaptation": 40,
+        "execute_team": 244,
+        "aggregate": 236,
+        "global_gradient": 3,
+        "update_decision": 3,
+        "test": 1
+      },
+      "initial_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+      "frozen_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+      "manifest_sha256": "d4601aa3c19202d02f335688dac388e244c752f05a977fcabd93dcf477de5e62"
+    },
+    {
+      "model": "qwen3.8-flash",
+      "condition": "Vanilla-fixed",
+      "output_dir": "results/ann_full/gsm_hard/qwen38/vanilla_fixed_run1",
+      "test_total": 50,
+      "test_completed": 47,
+      "test_correct": 27,
+      "accuracy": 0.54,
+      "proposals": 0,
+      "accepted": 0,
+      "update_decisions": [],
+      "test_error_types": {
+        "JSONDecodeError": 2,
+        "ValueError": 1
+      },
+      "requests": 295,
+      "prompt_tokens": 159350,
+      "completion_tokens": 78959,
+      "estimated_cost_cny": 0.3406693,
+      "request_counts_by_stage": {
+        "execute_team": 147,
+        "aggregate": 146,
+        "test": 1
+      },
+      "initial_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+      "frozen_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+      "manifest_sha256": "d4601aa3c19202d02f335688dac388e244c752f05a977fcabd93dcf477de5e62"
+    },
+    {
+      "model": "qwen3.8-flash",
+      "condition": "ANN-no-backward",
+      "output_dir": "results/ann_full/gsm_hard/qwen38/no_backward_run1",
+      "test_total": 50,
+      "test_completed": 43,
+      "test_correct": 28,
+      "accuracy": 0.56,
+      "proposals": 0,
+      "accepted": 0,
+      "update_decisions": [],
+      "test_error_types": {
+        "JSONDecodeError": 7
+      },
+      "requests": 1036,
+      "prompt_tokens": 1154686,
+      "completion_tokens": 232393,
+      "estimated_cost_cny": 1.5512099000000013,
+      "request_counts_by_stage": {
+        "select_team": 259,
+        "execute_team": 519,
+        "aggregate": 248,
+        "adaptation": 40,
+        "test": 1
+      },
+      "initial_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+      "frozen_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+      "manifest_sha256": "d4601aa3c19202d02f335688dac388e244c752f05a977fcabd93dcf477de5e62"
+    },
+    {
+      "model": "qwen3.8-flash",
+      "condition": "ANN-adapted",
+      "output_dir": "results/ann_full/gsm_hard/qwen38/adapted_run1",
+      "test_total": 50,
+      "test_completed": 45,
+      "test_correct": 25,
+      "accuracy": 0.5,
+      "proposals": 4,
+      "accepted": 0,
+      "update_decisions": [
+        {
+          "block": 0,
+          "accepted": false,
+          "error_type": "ValueError",
+          "current_correct": null,
+          "candidate_correct": null,
+          "validation_agent_called": false
+        },
+        {
+          "block": 1,
+          "accepted": false,
+          "error_type": "ValueError",
+          "current_correct": null,
+          "candidate_correct": null,
+          "validation_agent_called": false
+        },
+        {
+          "block": 2,
+          "accepted": false,
+          "error_type": "ValueError",
+          "current_correct": null,
+          "candidate_correct": null,
+          "validation_agent_called": false
+        },
+        {
+          "block": 4,
+          "accepted": false,
+          "error_type": "ValueError",
+          "current_correct": null,
+          "candidate_correct": null,
+          "validation_agent_called": false
+        }
+      ],
+      "test_error_types": {
+        "JSONDecodeError": 4,
+        "ValueError": 1
+      },
+      "requests": 1065,
+      "prompt_tokens": 1249689,
+      "completion_tokens": 249569,
+      "estimated_cost_cny": 1.6735874999999987,
+      "request_counts_by_stage": {
+        "select_team": 267,
+        "execute_team": 522,
+        "aggregate": 261,
+        "adaptation": 40,
+        "global_gradient": 4,
+        "update_decision": 4,
+        "local_gradient": 1,
+        "test": 1
+      },
+      "initial_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+      "frozen_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+      "manifest_sha256": "d4601aa3c19202d02f335688dac388e244c752f05a977fcabd93dcf477de5e62"
+    }
+  ],
+  "total_requests": 6050,
+  "total_cost_cny": 11.488572700000004,
+  "all_runs_same_manifest": true,
+  "all_runs_same_initial_state": true,
+  "within_aggregate_cap_90_cny": true
+}

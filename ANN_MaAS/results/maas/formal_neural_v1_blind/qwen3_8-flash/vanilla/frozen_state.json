@@ -1,0 +1,34 @@
+{
+  "model": "qwen3.8-flash",
+  "condition": "vanilla",
+  "route_mode": "vanilla",
+  "controller": {
+    "encoder": {
+      "model": "references\\models\\all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "dimension": 384,
+      "local_files_sha256": "ef48a353b473d18ce459dca015db486295f5d544ea504186ac97586bfb7b6b10"
+    },
+    "input_dim": 384,
+    "hidden_dim": 32,
+    "num_layers": 4,
+    "seed": 42,
+    "threshold": 0.3,
+    "first_layer_penalty": -1.5
+  },
+  "controller_sha256": "0fb48bec47b9f95910128cfc769a706a61a2bb3858781069e6a0a186f6eccdcf",
+  "prompts": {
+    "Generate": "Generate an independent solution to the question.",
+    "GenerateCoT": "Generate a chain of thought with arithmetic reasoning.",
+    "MultiGenerateCoT": "Generate three independent chains of thought.",
+    "ScEnsemble": "Choose the best solution among candidate solutions.",
+    "Programmer": "Write a Python solve function to verify arithmetic.",
+    "SelfRefine": "Review the current solution and refine incorrect steps.",
+    "EarlyStop": "Stop the workflow and return the current solution."
+  },
+  "protocol_sha256": "778345b9dd71b8ca2d7a4163fa2e91df5672de7c2394598db35085b6944b947d",
+  "heldout_sha256": "d9b69b10aa42e8cc2a58adcb62a1e5f970581f0b04ce6ab7b8c5d960433e6b5c",
+  "adaptation_completed": 40,
+  "validation_completed": 20,
+  "training_updates": 0
+}

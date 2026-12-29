@@ -1,0 +1,45 @@
+{
+  "status": "all_conditions_frozen",
+  "completed_by_model": {
+    "qwen3.7-plus": [
+      "single_model",
+      "vanilla",
+      "random_architecture",
+      "heuristic_router",
+      "maas_frozen_pi",
+      "maas_style",
+      "maas_learned_pi_no_tuner"
+    ],
+    "qwen3.8-flash": [
+      "single_model",
+      "vanilla",
+      "random_architecture",
+      "heuristic_router",
+      "maas_frozen_pi",
+      "maas_style",
+      "maas_learned_pi_no_tuner"
+    ]
+  },
+  "models": [
+    "qwen3.7-plus",
+    "qwen3.8-flash"
+  ],
+  "conditions": [
+    "single_model",
+    "vanilla",
+    "random_architecture",
+    "heuristic_router",
+    "maas_frozen_pi",
+    "maas_style",
+    "maas_learned_pi_no_tuner"
+  ],
+  "heldout_manifest_sha256": "d9b69b10aa42e8cc2a58adcb62a1e5f970581f0b04ce6ab7b8c5d960433e6b5c",
+  "heldout_targets_loaded": false,
+  "usage": {
+    "requests": 3298,
+    "prompt_tokens": 3634877,
+    "completion_tokens": 742931,
+    "estimated_cost_cny": 9.0556547
+  },
+  "heldout_reserve_cny": 63.556416000000006
+}

@@ -1,0 +1,18 @@
+{
+  "model": "qwen3.8-flash",
+  "task_ids": [
+    "HumanEval/20",
+    "HumanEval/140",
+    "HumanEval/124",
+    "HumanEval/1",
+    "HumanEval/75",
+    "HumanEval/99",
+    "HumanEval/156",
+    "HumanEval/39"
+  ],
+  "seed": 42,
+  "arm": "vanilla",
+  "max_requests": 8,
+  "cost_cap": 15,
+  "trained": false
+}

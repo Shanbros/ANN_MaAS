@@ -1,0 +1,31 @@
+{
+  "condition": "ANN-adapted",
+  "internal_condition": "ann_style",
+  "provider": "qwen_plus",
+  "model": "qwen3.7-plus",
+  "base_url": "https://ws-6xdmqut5sijr7wlm.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "json_mode": true,
+  "enable_thinking": false,
+  "max_output_tokens": 4096,
+  "max_output_tokens_ceiling": 16384,
+  "min_request_interval_seconds": 1.0,
+  "budget": {
+    "max_requests": 10000,
+    "max_prompt_tokens": 1000000000,
+    "max_completion_tokens": 250000000,
+    "max_cost_cny": 0.0
+  },
+  "max_cost_cny": 15.0,
+  "manifest_sha256": "9b484e9375d26cc002de3146a4e03778a6e8134f974f0158df0a343785c1351d",
+  "split_sizes": {
+    "adaptation": 40,
+    "validation": 20,
+    "test": 50
+  },
+  "max_updates": 5,
+  "update_schedule": "at most one proposal per eight adaptation questions",
+  "validation_gate": "accept only strict improvement in validation correct count",
+  "protocol": "ANN-style global feedback and prompt/topology patch, frozen test"
+}

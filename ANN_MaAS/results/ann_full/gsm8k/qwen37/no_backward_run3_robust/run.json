@@ -1,0 +1,44 @@
+{
+  "model": "qwen3.7-plus",
+  "provider_route": "https://ws-6xdmqut5sijr7wlm.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+  "credential_variable": "LLM_API_KEY_2",
+  "condition": "no_backward",
+  "manifest_sha256": "9b484e9375d26cc002de3146a4e03778a6e8134f974f0158df0a343785c1351d",
+  "dataset_profile_sha256": null,
+  "split_sizes": {
+    "adaptation": 40,
+    "validation": 20,
+    "test": 50
+  },
+  "prices_cny_per_million": {
+    "input": 2.0,
+    "cached_input": 0.02,
+    "output": 8.0
+  },
+  "limits": {
+    "max_cost_cny": 14.99,
+    "max_requests": 10000,
+    "max_input_tokens": 1000000000,
+    "max_output_tokens": 250000000,
+    "aggregate_cap_cny": 90.0,
+    "planned_runs": 2,
+    "prior_smoke_cost_cny": 6.1413694
+  },
+  "thinking": false,
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "transport_json_mode": false,
+  "stage_output_caps": {
+    "select_team": 512,
+    "execute_team": 2048,
+    "aggregate": 1024,
+    "global_gradient": 1024,
+    "local_gradient": 1024,
+    "momentum": 512,
+    "patch": 2048,
+    "format_validate": 512,
+    "validation_agent": 512,
+    "repair_json": 512,
+    "*": 512
+  }
+}

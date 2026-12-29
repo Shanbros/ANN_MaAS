@@ -1,0 +1,118 @@
+{
+  "Algorithm-Generated": {
+    "status_counts": {
+      "ok": 126
+    },
+    "pending": [],
+    "complete": true,
+    "completion_rate": 1.0,
+    "headline_metrics_including_failures": {
+      "total": 126,
+      "agent": {
+        "correct": 77,
+        "valid": 126,
+        "accuracy": 0.6111111111111112
+      },
+      "step_exact": {
+        "correct": 26,
+        "valid": 126,
+        "accuracy": 0.20634920634920634
+      },
+      "step_invalid_gold": 0,
+      "step_tolerance": {
+        "1": {
+          "correct": 70,
+          "valid": 126,
+          "accuracy": 0.5555555555555556
+        },
+        "2": {
+          "correct": 91,
+          "valid": 126,
+          "accuracy": 0.7222222222222222
+        }
+      }
+    }
+  },
+  "Hand-Crafted": {
+    "status_counts": {
+      "ok": 57,
+      "retry_exhausted": 1
+    },
+    "pending": [
+      {
+        "source_subset": "Hand-Crafted",
+        "question_id": "57d9dc6935e8a40b02e7f8ec81768fe70e68a0c05f6866927c9fda38db38a486",
+        "status": "retry_exhausted"
+      }
+    ],
+    "complete": false,
+    "completion_rate": 0.9827586206896551,
+    "headline_metrics_including_failures": {
+      "total": 58,
+      "agent": {
+        "correct": 35,
+        "valid": 58,
+        "accuracy": 0.603448275862069
+      },
+      "step_exact": {
+        "correct": 6,
+        "valid": 55,
+        "accuracy": 0.10909090909090909
+      },
+      "step_invalid_gold": 3,
+      "step_tolerance": {
+        "1": {
+          "correct": 11,
+          "valid": 55,
+          "accuracy": 0.2
+        },
+        "2": {
+          "correct": 14,
+          "valid": 55,
+          "accuracy": 0.2545454545454545
+        }
+      }
+    }
+  },
+  "ALL": {
+    "status_counts": {
+      "ok": 183,
+      "retry_exhausted": 1
+    },
+    "pending": [
+      {
+        "source_subset": "ALL",
+        "question_id": "57d9dc6935e8a40b02e7f8ec81768fe70e68a0c05f6866927c9fda38db38a486",
+        "status": "retry_exhausted"
+      }
+    ],
+    "complete": false,
+    "completion_rate": 0.9945652173913043,
+    "headline_metrics_including_failures": {
+      "total": 184,
+      "agent": {
+        "correct": 112,
+        "valid": 184,
+        "accuracy": 0.6086956521739131
+      },
+      "step_exact": {
+        "correct": 32,
+        "valid": 181,
+        "accuracy": 0.17679558011049723
+      },
+      "step_invalid_gold": 3,
+      "step_tolerance": {
+        "1": {
+          "correct": 81,
+          "valid": 181,
+          "accuracy": 0.44751381215469616
+        },
+        "2": {
+          "correct": 105,
+          "valid": 181,
+          "accuracy": 0.580110497237569
+        }
+      }
+    }
+  }
+}

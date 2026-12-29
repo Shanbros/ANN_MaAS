@@ -1,0 +1,63 @@
+[
+  {
+    "variant": "minimal_json",
+    "json_mode": true,
+    "thinking_setting": false,
+    "status": "request_failed",
+    "http_status": 400,
+    "error_code": "invalid_parameter_error",
+    "provider_error_type": "invalid_request_error",
+    "usage": {
+      "requests": 1,
+      "prompt_tokens": 7,
+      "completion_tokens": 256,
+      "estimated_cost_cny": 0.006186
+    }
+  },
+  {
+    "variant": "selector_text",
+    "json_mode": false,
+    "thinking_setting": false,
+    "parsed_keys": [
+      "team_id"
+    ],
+    "selected_team_id": "plan_team_0",
+    "status": "ok",
+    "usage": {
+      "requests": 1,
+      "prompt_tokens": 197,
+      "completion_tokens": 10,
+      "estimated_cost_cny": 0.000474
+    }
+  },
+  {
+    "variant": "selector_json",
+    "json_mode": true,
+    "thinking_setting": false,
+    "status": "request_failed",
+    "http_status": 400,
+    "error_code": "invalid_parameter_error",
+    "provider_error_type": "invalid_request_error",
+    "usage": {
+      "requests": 1,
+      "prompt_tokens": 171,
+      "completion_tokens": 256,
+      "estimated_cost_cny": 0.00717
+    }
+  },
+  {
+    "variant": "selector_json_no_thinking_field",
+    "json_mode": true,
+    "thinking_setting": "omitted",
+    "status": "request_failed",
+    "http_status": 400,
+    "error_code": "invalid_parameter_error",
+    "provider_error_type": "invalid_request_error",
+    "usage": {
+      "requests": 1,
+      "prompt_tokens": 171,
+      "completion_tokens": 256,
+      "estimated_cost_cny": 0.00717
+    }
+  }
+]

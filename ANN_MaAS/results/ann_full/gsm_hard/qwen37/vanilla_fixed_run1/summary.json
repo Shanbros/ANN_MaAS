@@ -1,0 +1,10 @@
+{
+  "status": "aborted",
+  "error_type": "ValueError",
+  "usage": {
+    "requests": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_cost_cny": 0.0
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "purpose": "single replay of one run2 HTTP-400 sample",
+  "sample_key": {
+    "source_subset": "Algorithm-Generated",
+    "question_id": "bfcd99e1-0690-4b53-a85c-0174a8629083"
+  },
+  "max_requests": 1,
+  "max_output_tokens": 4096,
+  "thinking_field": "omitted",
+  "prompt_top_p": 1.0,
+  "status": "request_failed",
+  "safe_error": "API request failed: HTTP 400 (invalid_parameter_error).",
+  "usage_delta": {
+    "requests": 707,
+    "prompt_tokens": 556100,
+    "completion_tokens": 488938,
+    "estimated_cost_cny": 11.855212
+  }
+}

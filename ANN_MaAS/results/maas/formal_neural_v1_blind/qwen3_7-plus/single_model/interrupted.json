@@ -1,0 +1,10 @@
+{
+  "sample_index": 4,
+  "error_type": "OutputIncomplete",
+  "usage": {
+    "requests": 5,
+    "prompt_tokens": 2996,
+    "completion_tokens": 1323,
+    "estimated_cost_cny": 0.016576
+  }
+}

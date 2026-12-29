@@ -1,0 +1,35 @@
+{
+  "estimate_method": "characters/4 + 500 per call; not a hard token bound",
+  "subsets": {
+    "Algorithm-Generated": {
+      "samples": 126,
+      "max_turns": 10,
+      "all_at_once_requests": 126,
+      "binary_requests_upper": 585,
+      "step_requests_upper": 1099,
+      "all_input_rough": 436297,
+      "max_input_rough": 28605,
+      "step_input_rough_upper": 2647812
+    },
+    "Hand-Crafted": {
+      "samples": 58,
+      "max_turns": 130,
+      "all_at_once_requests": 58,
+      "binary_requests_upper": 388,
+      "step_requests_upper": 2993,
+      "all_input_rough": 975118,
+      "max_input_rough": 77534,
+      "step_input_rough_upper": 42587043
+    },
+    "ALL": {
+      "samples": 184,
+      "max_turns": 130,
+      "all_at_once_requests": 184,
+      "binary_requests_upper": 973,
+      "step_requests_upper": 4092,
+      "all_input_rough": 1411415,
+      "max_input_rough": 77534,
+      "step_input_rough_upper": 45234855
+    }
+  }
+}

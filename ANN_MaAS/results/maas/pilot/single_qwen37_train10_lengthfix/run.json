@@ -1,0 +1,27 @@
+{
+  "mode": "execute",
+  "condition": "single_model_baseline",
+  "model": "qwen3.7-plus",
+  "thinking": false,
+  "size": 10,
+  "seed": 20261130,
+  "split": "official_train_unseen_subset",
+  "excluded_manifest_sha256": "9b484e9375d26cc002de3146a4e03778a6e8134f974f0158df0a343785c1351d",
+  "source_sha256": "ea82612ea9582142387730c793eb67d3b12849002bc0b7fa6f8efafa7351419d",
+  "sample_ids_sha256": "1ef2bbafb6f230493bbd2027831735d99f5f5786d518bd54b9534584c9584209",
+  "requests_max": 20,
+  "max_requests": 20,
+  "max_tokens_initial": 512,
+  "max_tokens_after_length": 2048,
+  "max_cost_cny": 1.0,
+  "worst_case_reserved_cny": 0.32384,
+  "prices_cny_per_million": {
+    "input": 2.0,
+    "cached_input": 0.02,
+    "output": 8.0
+  },
+  "tuner_calls": 0,
+  "judge_calls": 0,
+  "controller_updates": 0,
+  "heldout_accessed": false
+}

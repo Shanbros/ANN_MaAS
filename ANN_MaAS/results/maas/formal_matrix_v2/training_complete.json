@@ -1,0 +1,12 @@
+{
+  "status": "all_conditions_frozen",
+  "usage": {
+    "requests": 1358,
+    "prompt_tokens": 386117,
+    "completion_tokens": 116591,
+    "estimated_cost_cny": 1.1774842000000032
+  },
+  "heldout_manifest_sha256": "f36dfe7082a442f0c5e567b0621b653e40782baa4e6cbeb4567dbccb464e19ad",
+  "protected_test_reserve_cny": 14.623488,
+  "heldout_targets_loaded": false
+}

@@ -1,0 +1,122 @@
+{
+  "protocol": "neural-blind-retest-v1",
+  "heldout_manifest_sha256": "d9b69b10aa42e8cc2a58adcb62a1e5f970581f0b04ce6ab7b8c5d960433e6b5c",
+  "training_root": "results\\maas\\formal_neural_v1_blind",
+  "frozen_selection": {
+    "qwen3.7-plus/single_model": {
+      "results\\maas\\formal_neural_v1_blind\\qwen3_7-plus\\single_model\\frozen_state.json": "65940008f8dc080d6b4b133c6b0f10f49327fc9e1f290e6f169426a660db1dae",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_7-plus\\single_model\\frozen_checkpoint\\checkpoint.json": "88c4393b00518d125b0536940f0db3d9bd3f3476d72487245a508ada55f247db",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_7-plus\\single_model\\frozen_checkpoint\\controller.safetensors": "0fb48bec47b9f95910128cfc769a706a61a2bb3858781069e6a0a186f6eccdcf"
+    },
+    "qwen3.7-plus/vanilla": {
+      "results\\maas\\formal_neural_v1_blind\\qwen3_7-plus\\vanilla\\frozen_state.json": "ade27090082fa20c439c8d29c0dab15fc6ec250a8fcf2f97839e2bf5d62a640c",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_7-plus\\vanilla\\frozen_checkpoint\\checkpoint.json": "88c4393b00518d125b0536940f0db3d9bd3f3476d72487245a508ada55f247db",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_7-plus\\vanilla\\frozen_checkpoint\\controller.safetensors": "0fb48bec47b9f95910128cfc769a706a61a2bb3858781069e6a0a186f6eccdcf"
+    },
+    "qwen3.7-plus/random_architecture": {
+      "results\\maas\\formal_neural_v1_blind\\qwen3_7-plus\\random_architecture\\frozen_state.json": "853aa07f3e1984d25474dc7ec43bc16ac4ebb718cc91e1b9b65e72b354f7dcb5",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_7-plus\\random_architecture\\frozen_checkpoint\\checkpoint.json": "88c4393b00518d125b0536940f0db3d9bd3f3476d72487245a508ada55f247db",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_7-plus\\random_architecture\\frozen_checkpoint\\controller.safetensors": "0fb48bec47b9f95910128cfc769a706a61a2bb3858781069e6a0a186f6eccdcf"
+    },
+    "qwen3.7-plus/heuristic_router": {
+      "results\\maas\\formal_neural_v1_blind\\qwen3_7-plus\\heuristic_router\\frozen_state.json": "3bed374cdef2d0834231cd0d22bf194ee31b45b76b2eeb2511f97252d18170aa",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_7-plus\\heuristic_router\\frozen_checkpoint\\checkpoint.json": "88c4393b00518d125b0536940f0db3d9bd3f3476d72487245a508ada55f247db",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_7-plus\\heuristic_router\\frozen_checkpoint\\controller.safetensors": "0fb48bec47b9f95910128cfc769a706a61a2bb3858781069e6a0a186f6eccdcf"
+    },
+    "qwen3.7-plus/maas_frozen_pi": {
+      "results\\maas\\formal_neural_v1_blind\\qwen3_7-plus\\maas_frozen_pi\\frozen_state.json": "ee2f4d17bd373be3c5f9addd72bcd8681a40736798f06297632c9c19bbfb8f1e",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_7-plus\\maas_frozen_pi\\frozen_checkpoint\\checkpoint.json": "88c4393b00518d125b0536940f0db3d9bd3f3476d72487245a508ada55f247db",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_7-plus\\maas_frozen_pi\\frozen_checkpoint\\controller.safetensors": "0fb48bec47b9f95910128cfc769a706a61a2bb3858781069e6a0a186f6eccdcf"
+    },
+    "qwen3.7-plus/maas_style": {
+      "results\\maas\\formal_neural_v1_blind\\qwen3_7-plus\\maas_style\\frozen_state.json": "c3c3dfe50e0e327fbf0661d08349b6bfd9871512a03286da505e98d94fd04ac8",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_7-plus\\maas_style\\frozen_checkpoint\\checkpoint.json": "576663a484d8f2fd12a0ff037f1d471e97f834c5276824134137cf99e94e3c0f",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_7-plus\\maas_style\\frozen_checkpoint\\controller.safetensors": "4f4b9eb0693caea8af713d8abc5039f55f4bda633228f7322224aa43cd1463bd",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_7-plus\\maas_style\\frozen_checkpoint\\optimizer.safetensors": "f78a25b416ccf2e3a65bf9d5549204f524d2b3988bc6dcae962b305dfa0bda1d"
+    },
+    "qwen3.7-plus/maas_learned_pi_no_tuner": {
+      "results\\maas\\formal_neural_v1_blind\\qwen3_7-plus\\maas_learned_pi_no_tuner\\frozen_state.json": "de9dde62b4d4b34dca7e7c738ab161302781a66eb7813af8dc1f5ac26fb457f5",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_7-plus\\maas_learned_pi_no_tuner\\frozen_checkpoint\\checkpoint.json": "f1b0a91b51ea57ec3d8892c4a5e4f1d072ccadfc484071b015d6319bd6d43db6",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_7-plus\\maas_learned_pi_no_tuner\\frozen_checkpoint\\controller.safetensors": "f537e0cd06450173c883c5d5caa3158fe6b176b4a75adaee58e05badc9582c31",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_7-plus\\maas_learned_pi_no_tuner\\frozen_checkpoint\\optimizer.safetensors": "5ca716e3fcd8e86afd47586be2acebd97023d4756e11381eee36bb3ff942aa40"
+    },
+    "qwen3.8-flash/single_model": {
+      "results\\maas\\formal_neural_v1_blind\\qwen3_8-flash\\single_model\\frozen_state.json": "be0ef4e0583f1ccc5f9366b14653e4e5febfabe8082a5d34c5c209de23d36b88",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_8-flash\\single_model\\frozen_checkpoint\\checkpoint.json": "88c4393b00518d125b0536940f0db3d9bd3f3476d72487245a508ada55f247db",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_8-flash\\single_model\\frozen_checkpoint\\controller.safetensors": "0fb48bec47b9f95910128cfc769a706a61a2bb3858781069e6a0a186f6eccdcf"
+    },
+    "qwen3.8-flash/vanilla": {
+      "results\\maas\\formal_neural_v1_blind\\qwen3_8-flash\\vanilla\\frozen_state.json": "b4c91877e66b381a89d6f14d68fa3a9ef4f54f2c44221bf3c5fe10b714c906ed",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_8-flash\\vanilla\\frozen_checkpoint\\checkpoint.json": "88c4393b00518d125b0536940f0db3d9bd3f3476d72487245a508ada55f247db",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_8-flash\\vanilla\\frozen_checkpoint\\controller.safetensors": "0fb48bec47b9f95910128cfc769a706a61a2bb3858781069e6a0a186f6eccdcf"
+    },
+    "qwen3.8-flash/random_architecture": {
+      "results\\maas\\formal_neural_v1_blind\\qwen3_8-flash\\random_architecture\\frozen_state.json": "8e0804b9675f40c7c684fe4069734c84930e198620ca42990edc5990f86452c8",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_8-flash\\random_architecture\\frozen_checkpoint\\checkpoint.json": "88c4393b00518d125b0536940f0db3d9bd3f3476d72487245a508ada55f247db",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_8-flash\\random_architecture\\frozen_checkpoint\\controller.safetensors": "0fb48bec47b9f95910128cfc769a706a61a2bb3858781069e6a0a186f6eccdcf"
+    },
+    "qwen3.8-flash/heuristic_router": {
+      "results\\maas\\formal_neural_v1_blind\\qwen3_8-flash\\heuristic_router\\frozen_state.json": "45dced1553d112b1f3626dee6f840bc2a146d20c6523d241ac9db063002929e0",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_8-flash\\heuristic_router\\frozen_checkpoint\\checkpoint.json": "88c4393b00518d125b0536940f0db3d9bd3f3476d72487245a508ada55f247db",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_8-flash\\heuristic_router\\frozen_checkpoint\\controller.safetensors": "0fb48bec47b9f95910128cfc769a706a61a2bb3858781069e6a0a186f6eccdcf"
+    },
+    "qwen3.8-flash/maas_frozen_pi": {
+      "results\\maas\\formal_neural_v1_blind\\qwen3_8-flash\\maas_frozen_pi\\frozen_state.json": "aee4cf96728e79c40645b30ca766c408798034b6cf667a17b61a9b4034fd480b",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_8-flash\\maas_frozen_pi\\frozen_checkpoint\\checkpoint.json": "88c4393b00518d125b0536940f0db3d9bd3f3476d72487245a508ada55f247db",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_8-flash\\maas_frozen_pi\\frozen_checkpoint\\controller.safetensors": "0fb48bec47b9f95910128cfc769a706a61a2bb3858781069e6a0a186f6eccdcf"
+    },
+    "qwen3.8-flash/maas_style": {
+      "results\\maas\\formal_neural_v1_blind\\qwen3_8-flash\\maas_style\\frozen_state.json": "efd1f38c9759b34006a3350241562e44496e2d328cb5fad00af33af4c19529d0",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_8-flash\\maas_style\\frozen_checkpoint\\checkpoint.json": "af6654d8a36496703118bf20ec6d88cd104a29394f6527b1b261f407ee6a2933",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_8-flash\\maas_style\\frozen_checkpoint\\controller.safetensors": "487bc1a81abae7ded729097355258db72fbd68dadef2ebd2c288f26f835cc22e",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_8-flash\\maas_style\\frozen_checkpoint\\optimizer.safetensors": "9504466bd5193dcc646ae5a4c4bd43ef0e3771974215312d4c37640f125773a6"
+    },
+    "qwen3.8-flash/maas_learned_pi_no_tuner": {
+      "results\\maas\\formal_neural_v1_blind\\qwen3_8-flash\\maas_learned_pi_no_tuner\\frozen_state.json": "4654aa32a0f0a2a26d36f8b8bdcbb18f53c46948090dc979a1d12cdc379a19ce",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_8-flash\\maas_learned_pi_no_tuner\\frozen_checkpoint\\checkpoint.json": "26f31afd7de52b84a13f542fdae9303cbffe6361efcfd6427081ca0ba8b60f39",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_8-flash\\maas_learned_pi_no_tuner\\frozen_checkpoint\\controller.safetensors": "a4191e645ad3cb1f43bacce4d074c2df7b91861d2a7b56c962ff27a400769220",
+      "results\\maas\\formal_neural_v1_blind\\qwen3_8-flash\\maas_learned_pi_no_tuner\\frozen_checkpoint\\optimizer.safetensors": "09f2be8d9c7e3c17ce8c05aa9f88b1672ecd78795c8791ddd14ca38cb18121ad"
+    }
+  },
+  "models": [
+    "qwen3.7-plus",
+    "qwen3.8-flash"
+  ],
+  "conditions": [
+    "single_model",
+    "vanilla",
+    "random_architecture",
+    "heuristic_router",
+    "maas_frozen_pi",
+    "maas_style",
+    "maas_learned_pi_no_tuner"
+  ],
+  "limits": [
+    512,
+    1024,
+    2048,
+    4096,
+    8192
+  ],
+  "cost_cap_cny": 1000.0,
+  "request_cap": 100000,
+  "prior_usage": {
+    "requests": 3990,
+    "prompt_tokens": 4329088,
+    "completion_tokens": 882107,
+    "estimated_cost_cny": 12.557484700000016
+  },
+  "unknown_old_request_reserve_cny": 1.0,
+  "gold_access": false,
+  "automatic_release": false,
+  "code_hashes": {
+    "scripts/run_maas_blind_retest.py": "07b9508ab112b4e6dc37f0cdb05af4dd1a7e3c5eba1e8cae2642bde62f4b56b0",
+    "src/api_adapter.py": "606d35ecd2b518c3db3e2a0f6f0330347b2235d5914c6e666849bc214ce7d532",
+    "src/maas_neural.py": "0fb043b9082e7f602b8aae888f94faed203770aa9aa799f8ce5c70d56a086911",
+    "src/maas_paper_workflow.py": "ab37d4e7857963d7270960dca95601a191c0308160b299fd01d160d198bf59a4",
+    "src/maas_neural_checkpoint.py": "4860eee1fa6bb281892d1fb9eecf382a584b3609bcfb353b99f6ca01f9a1613f",
+    "src/maas_reference_prompts.py": "a41b06ed705dda00e4833a1a28728794fcdc6198cbbe3ca9d6331d526439d22f",
+    "src/ann_full.py": "79e25cc6beb5df7f7463565cf60fa47696286ef51511320db900f800255cb775",
+    "src/maas_arithmetic.py": "c3a007efe8a32e340d54b98d10f6427357a563e27a77522c58f31b7156c8b13b"
+  }
+}

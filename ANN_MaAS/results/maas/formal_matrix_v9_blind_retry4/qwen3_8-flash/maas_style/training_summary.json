@@ -1,0 +1,11 @@
+{
+  "condition": "maas_style",
+  "status": "frozen",
+  "adaptation_total": 40,
+  "validation_total": 20,
+  "controller_updates": 40,
+  "proposals": 5,
+  "accepted": 0,
+  "initial_state_sha256": "afca3faeb754d4d29b1d6fbdb290ccccdabc093da1341bcf316052bf4b2efe9e",
+  "frozen_state_sha256": "2508501ad26ee5800a935504d35b7c2b83f0afaa755a9124595c0b52d580891e"
+}

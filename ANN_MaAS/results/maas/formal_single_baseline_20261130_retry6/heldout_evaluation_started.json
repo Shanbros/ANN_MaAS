@@ -1,0 +1,20 @@
+{
+  "status": "completed",
+  "manifest_sha256": "f36dfe7082a442f0c5e567b0621b653e40782baa4e6cbeb4567dbccb464e19ad",
+  "models": {
+    "qwen3.7-plus": {
+      "completed": 200,
+      "correct": 142
+    },
+    "qwen3.8-flash": {
+      "completed": 200,
+      "correct": 101
+    }
+  },
+  "usage": {
+    "requests": 400,
+    "prompt_tokens": 47096,
+    "completion_tokens": 978,
+    "estimated_cost_cny": 0.0695696
+  }
+}

@@ -1,0 +1,524 @@
+{
+  "schema_version": 1,
+  "experiment_id": "a422e4cc5f58e3832f8d69009f44860dfa0f6b90d1cbe044584b67f52c43a0b0",
+  "identity": {
+    "condition": "adapted",
+    "initial_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+    "split_hashes": {
+      "adaptation": "09be8a575b0d5dfea45a5f67748510acab9fa6eef12d200f0378893fc909b31a",
+      "validation": "c0e5a928d5b791f8495bc76c77e2e4108730b185235673531635384d3ab9517d",
+      "test": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "dataset_record_count": 6,
+    "max_updates": 1,
+    "validation_sample_ids": [
+      "22b918b178fed80ad73cedf077d9d14e2c54c98f76234f60aa057fb90745ab67",
+      "e3353cc524bc46ecb51128e0fbbf4a3dd1faa6a43e2fc20274eb515e5a9f8638"
+    ],
+    "adaptation_sample_ids": [
+      "249b4e7d7bd67c9779b753332b0af0e2adf9646aaf986cdc65a07c52237c38c2",
+      "9759069da1167a92116958ab30015fdcab8d10af84d83e7f9000bbdb753a50cf",
+      "7f2577b7be20511df97251248af60e3a6c92009fef99749f315048743e82d31b",
+      "64a179dd6bc94d90ca44ecbe9951c86b4fe184630da2d119b670e30962e5a78e"
+    ],
+    "test_sample_ids": [],
+    "development_only": true,
+    "block_size": 8,
+    "stage_output_caps": {
+      "select_team": 2048,
+      "execute_team": 2048,
+      "aggregate": 2048,
+      "global_gradient": 2048,
+      "local_gradient": 2048,
+      "momentum": 2048,
+      "patch": 2048,
+      "format_validate": 2048,
+      "validation_agent": 2048,
+      "repair_json": 2048,
+      "*": 2048
+    },
+    "code_sha256": "5514c47aee8e84e5bcb45f07a5280a67bd51ebd47934a7a1bcc02465301994b9"
+  },
+  "identity_hash": "a422e4cc5f58e3832f8d69009f44860dfa0f6b90d1cbe044584b67f52c43a0b0",
+  "sample_cursor": 4,
+  "committed_sample_ids": [
+    "249b4e7d7bd67c9779b753332b0af0e2adf9646aaf986cdc65a07c52237c38c2",
+    "9759069da1167a92116958ab30015fdcab8d10af84d83e7f9000bbdb753a50cf",
+    "7f2577b7be20511df97251248af60e3a6c92009fef99749f315048743e82d31b",
+    "64a179dd6bc94d90ca44ecbe9951c86b4fe184630da2d119b670e30962e5a78e"
+  ],
+  "pending_sample_id": null,
+  "state": {
+    "layers": [
+      {
+        "name": "plan",
+        "task": "Decompose the question into a short solution plan.",
+        "nodes": {
+          "plan_a": {
+            "prompt": "Plan the task carefully and show concise reasoning."
+          },
+          "plan_b": {
+            "prompt": "Independently review upstream work and correct errors."
+          },
+          "plan_summary": {
+            "prompt": "Synthesize team outputs for the plan layer."
+          }
+        },
+        "teams": {
+          "plan_single": {
+            "nodes": [
+              "plan_a"
+            ],
+            "edges": [],
+            "aggregation": "identity",
+            "momentum": ""
+          },
+          "plan_review": {
+            "nodes": [
+              "plan_a",
+              "plan_b",
+              "plan_summary"
+            ],
+            "edges": [
+              [
+                "plan_a",
+                "plan_b"
+              ],
+              [
+                "plan_a",
+                "plan_summary"
+              ],
+              [
+                "plan_b",
+                "plan_summary"
+              ]
+            ],
+            "aggregation": "summary_node",
+            "momentum": ""
+          }
+        }
+      },
+      {
+        "name": "solve",
+        "task": "Solve the planned subproblem and derive a candidate answer.",
+        "nodes": {
+          "solve_a": {
+            "prompt": "Solve the task carefully and show concise reasoning."
+          },
+          "solve_b": {
+            "prompt": "Independently review upstream work and correct errors."
+          },
+          "solve_summary": {
+            "prompt": "Synthesize team outputs for the solve layer."
+          }
+        },
+        "teams": {
+          "solve_single": {
+            "nodes": [
+              "solve_a"
+            ],
+            "edges": [],
+            "aggregation": "identity",
+            "momentum": ""
+          },
+          "solve_review": {
+            "nodes": [
+              "solve_a",
+              "solve_b",
+              "solve_summary"
+            ],
+            "edges": [
+              [
+                "solve_a",
+                "solve_b"
+              ],
+              [
+                "solve_a",
+                "solve_summary"
+              ],
+              [
+                "solve_b",
+                "solve_summary"
+              ]
+            ],
+            "aggregation": "summary_node",
+            "momentum": ""
+          }
+        }
+      },
+      {
+        "name": "verify",
+        "task": "Check the derivation and provide the final numeric answer.",
+        "nodes": {
+          "verify_a": {
+            "prompt": "Verify the task carefully and show concise reasoning."
+          },
+          "verify_b": {
+            "prompt": "Independently review upstream work and correct errors."
+          },
+          "verify_summary": {
+            "prompt": "Synthesize team outputs for the verify layer."
+          }
+        },
+        "teams": {
+          "verify_single": {
+            "nodes": [
+              "verify_a"
+            ],
+            "edges": [],
+            "aggregation": "identity",
+            "momentum": ""
+          },
+          "verify_review": {
+            "nodes": [
+              "verify_a",
+              "verify_b",
+              "verify_summary"
+            ],
+            "edges": [
+              [
+                "verify_a",
+                "verify_b"
+              ],
+              [
+                "verify_a",
+                "verify_summary"
+              ],
+              [
+                "verify_b",
+                "verify_summary"
+              ]
+            ],
+            "aggregation": "summary_node",
+            "momentum": ""
+          }
+        }
+      }
+    ]
+  },
+  "state_hash": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+  "candidate_state": null,
+  "momentum_state": {
+    "plan": {
+      "plan_single": "",
+      "plan_review": ""
+    },
+    "solve": {
+      "solve_single": "",
+      "solve_review": ""
+    },
+    "verify": {
+      "verify_single": "",
+      "verify_review": ""
+    }
+  },
+  "proposals": 0,
+  "accepted": 0,
+  "updates_per_block": {},
+  "paired_validation_snapshot": null,
+  "adaptation_audit": {},
+  "request_ledger_cursor": 28,
+  "usage_journal_cursor": 28,
+  "request_prefix": [
+    [
+      "fb8e15a7a7a3441abdc22eee1027be4e",
+      "e4667785e463dd0e32e5638811d360b6bb9106527e5db0a985364d64528bf0fd"
+    ],
+    [
+      "c8253c13219948bcbb044b48bf9e21f6",
+      "54cbeb321011f078ae5dc0a9a6260d3e51e95c7ee2699f783de4457a3fa7d319"
+    ],
+    [
+      "79bccceaaa564233883dfdd72a63a4bc",
+      "f0acd1512ce27c7a00fb25a30fad90de4af3a4e774b98e264a0ef85e8e5027d6"
+    ],
+    [
+      "0123415ec02c489ea979c07cccca335d",
+      "711e0d9a639ed883d54f040c87096e537bc59e32de366df5a2031115fa49904b"
+    ],
+    [
+      "ee74191f932f44f7be915500576d63de",
+      "54caa04319536f20976045425bb76eebfd5c2e22b31bdb2b0b5a7b3180959e59"
+    ],
+    [
+      "75882883c07b46f982488182da3f5e4a",
+      "596fedbc9af7fa6feb0d8ee478a5575471d65188ca10b1b217ccee5204257acb"
+    ],
+    [
+      "d17c0dbe7f4c4d34803c86ef806a863c",
+      "668d19e9f2e27f5da589bb4846685814643c07dcce4f1270fb96d9f1eb826f97"
+    ],
+    [
+      "f66a73db1fbc4d8b8d14587c6b219956",
+      "c7a09ead0eef867ff2cb36675c1a8d91c881bb10046af3ef55f4a409a1b27d3d"
+    ],
+    [
+      "0a12ad4453114a1ab47796e030332e06",
+      "b27a5f26601045dd3828abf0ff2380ed2583972b19d2e8d1478e0b32961cd6fd"
+    ],
+    [
+      "8938aa8931044f968eb042e6aa02cca2",
+      "cde7fdff4dbf145d45c660f292bfb36f98ba8715258259d6b77f5101002861c3"
+    ],
+    [
+      "f75d7b1085104b73899e488e6d9656d9",
+      "81471d08ff5db983aa751276dd47c6d1920ed3ee3cd2a314bc58166e71b8f2e5"
+    ],
+    [
+      "627f475d794949d7a6cbd588d1a9cad9",
+      "fa4bad6194a5150ac93ead471e4058cae46beac3c904253932427c1ec70f620e"
+    ],
+    [
+      "f13c70bdfc5a4f60bef6f0bb292ed509",
+      "9940085ac6697122d7866ac990a80f4ac796b0b3d0f7f623c6fcf696b5b6c7c9"
+    ],
+    [
+      "f7142bc18d5040d5adcb8e0fb576aa4c",
+      "94fc64a3d6b82292823aa3ff9b0e6eb3fdf46ea12127d2228e270919555ee25b"
+    ],
+    [
+      "8cc97165386042f2a751fe7b11fd3af3",
+      "400ebe1fce8c7d267cad97abf077a05118cb5b4c9a4b343afd84cf86a86c7a4a"
+    ],
+    [
+      "8ac6921865a74ab798a517c27a39dfc7",
+      "6c526b6e5068b0918ef77bc060f4e8f718d213af903c6436c93ef3c746c6b08c"
+    ],
+    [
+      "3b412a3ccaa248eeabe16b7a48c4309b",
+      "d2e72278275a29509426a661c0c34984f20c3eb23a83b715f41bdc08d940f63e"
+    ],
+    [
+      "8dcd8ab066024c5fb3ce99f0ab4f11c0",
+      "cf6ae85c129cee04b979fbcdbbc0cb6fd9b916b3032425e3272a32ad86cca3f4"
+    ],
+    [
+      "aae7781d43b34d0f8b36bb95bfe874b9",
+      "0855d652aaf7808e280f39bd8b9349f8b4b8e8c23038495d72226c3667f8fa84"
+    ],
+    [
+      "63bf48507c8a4a7cbc1d543e28c6cd4f",
+      "5f2679505320292c3071fe145c742521db618fa553a24dd51dc7146f9d1a296a"
+    ],
+    [
+      "eac3d3f94bb24994a47d296e2ca938f5",
+      "785d5bec841f44991d57ceaa7fa5dc9a3fe5a0bb693dc0a19d4527a13d6cf4e2"
+    ],
+    [
+      "d9cf15f41d644173aad6274af2353060",
+      "7e447f1db43b0e2a4c8d07b7a440384b174e378b832e6c8309e733ed2f0defa7"
+    ],
+    [
+      "d08f68138b164123a309628bc1b6e855",
+      "273e1830cb9622ab169ab9747b3dbdd1fcfa6eb4e823175db3f4a0ce0b05fc59"
+    ],
+    [
+      "dd0ab7fab6c8436abb96644899b268fc",
+      "f010dafd04cb9a361a52f92a1cbd89678bda80e1ba46abf59c0cea912f93baf4"
+    ],
+    [
+      "204f9772ffd5488cbdae025907543263",
+      "4733e9f122fec7213d86cb18801833f28e06832f1aa59273f714d7f048a80113"
+    ],
+    [
+      "3c33af088d92456d93d273dbb680cb86",
+      "bbde0c96e685ecae212f152a3817ef76feb9de1ffe79c6a32bcea6c9103a0954"
+    ],
+    [
+      "70d1ac9507944ac8a6dc9c8d355127fa",
+      "f25ae085743a69409bc6ee8e793984b708d0ef32dc65d8bedfe8c33e5aa62034"
+    ],
+    [
+      "a4d73e798ae14697bff2f063c6bcc3c5",
+      "6c937160b3634e40e21de4b4275f3f02dbf5e22812f53ef24e90edf9f0d480f0"
+    ]
+  ],
+  "pending_record_id": "64a179dd6bc94d90ca44ecbe9951c86b4fe184630da2d119b670e30962e5a78e",
+  "pending_stage": "aggregate:response_persisted",
+  "sample_artifacts": {
+    "249b4e7d7bd67c9779b753332b0af0e2adf9646aaf986cdc65a07c52237c38c2:sample_result": {
+      "schema_version": 2,
+      "experiment_id": "a422e4cc5f58e3832f8d69009f44860dfa0f6b90d1cbe044584b67f52c43a0b0",
+      "sample_id": "249b4e7d7bd67c9779b753332b0af0e2adf9646aaf986cdc65a07c52237c38c2",
+      "condition": "adapted",
+      "model_identity": "deepseek-v4.1-flash",
+      "code_identity": "5514c47aee8e84e5bcb45f07a5280a67bd51ebd47934a7a1bcc02465301994b9",
+      "prompt_identity": "07f58bd65f73559f09ad1cd0b201512a082d3d4ccacb82f37153540d1a72f98c",
+      "diagnosis": {
+        "correct": true,
+        "request_ids": [
+          "fb8e15a7a7a3441abdc22eee1027be4e",
+          "c8253c13219948bcbb044b48bf9e21f6",
+          "79bccceaaa564233883dfdd72a63a4bc",
+          "0123415ec02c489ea979c07cccca335d",
+          "ee74191f932f44f7be915500576d63de",
+          "75882883c07b46f982488182da3f5e4a",
+          "d17c0dbe7f4c4d34803c86ef806a863c"
+        ]
+      },
+      "selected_action": "ann_update",
+      "candidate_state_hash": null,
+      "state_hash_before": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+      "state_hash_after": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+      "update_stage": "ok",
+      "update_status": "ok",
+      "validation_before": null,
+      "validation_after": null,
+      "commit_status": "ok",
+      "rollback_reason": null,
+      "request_id": "d17c0dbe7f4c4d34803c86ef806a863c",
+      "request_intent_id": "86af9b8f408a4728900db8dd4b9fc72c",
+      "transaction_id": "249b4e7d7bd67c9779b753332b0af0e2adf9646aaf986cdc65a07c52237c38c2:sample_result",
+      "request_count": 7,
+      "token_usage": {
+        "prompt_tokens": 3051,
+        "completion_tokens": 335
+      },
+      "cost": 0.008782,
+      "checkpoint_identity": "a422e4cc5f58e3832f8d69009f44860dfa0f6b90d1cbe044584b67f52c43a0b0",
+      "resume_cursor": 1,
+      "failure_reason": null,
+      "recovery_status": "new",
+      "timestamp": "2026-12-21T03:35:23.552204+00:00",
+      "artifact_integrity_digest": "8681437939f371c0290ba716be7c14b0d8a7b585c1083eba3cfb51963087faa8"
+    },
+    "9759069da1167a92116958ab30015fdcab8d10af84d83e7f9000bbdb753a50cf:sample_result": {
+      "schema_version": 2,
+      "experiment_id": "a422e4cc5f58e3832f8d69009f44860dfa0f6b90d1cbe044584b67f52c43a0b0",
+      "sample_id": "9759069da1167a92116958ab30015fdcab8d10af84d83e7f9000bbdb753a50cf",
+      "condition": "adapted",
+      "model_identity": "deepseek-v4.1-flash",
+      "code_identity": "5514c47aee8e84e5bcb45f07a5280a67bd51ebd47934a7a1bcc02465301994b9",
+      "prompt_identity": "07f58bd65f73559f09ad1cd0b201512a082d3d4ccacb82f37153540d1a72f98c",
+      "diagnosis": {
+        "correct": true,
+        "request_ids": [
+          "f66a73db1fbc4d8b8d14587c6b219956",
+          "0a12ad4453114a1ab47796e030332e06",
+          "8938aa8931044f968eb042e6aa02cca2",
+          "f75d7b1085104b73899e488e6d9656d9",
+          "627f475d794949d7a6cbd588d1a9cad9",
+          "f13c70bdfc5a4f60bef6f0bb292ed509",
+          "f7142bc18d5040d5adcb8e0fb576aa4c"
+        ]
+      },
+      "selected_action": "ann_update",
+      "candidate_state_hash": null,
+      "state_hash_before": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+      "state_hash_after": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+      "update_stage": "ok",
+      "update_status": "ok",
+      "validation_before": null,
+      "validation_after": null,
+      "commit_status": "ok",
+      "rollback_reason": null,
+      "request_id": "f7142bc18d5040d5adcb8e0fb576aa4c",
+      "request_intent_id": "cc081be291744cf18f2162f3574a0317",
+      "transaction_id": "9759069da1167a92116958ab30015fdcab8d10af84d83e7f9000bbdb753a50cf:sample_result",
+      "request_count": 7,
+      "token_usage": {
+        "prompt_tokens": 2939,
+        "completion_tokens": 351
+      },
+      "cost": 0.008686,
+      "checkpoint_identity": "a422e4cc5f58e3832f8d69009f44860dfa0f6b90d1cbe044584b67f52c43a0b0",
+      "resume_cursor": 2,
+      "failure_reason": null,
+      "recovery_status": "new",
+      "timestamp": "2026-12-21T03:35:30.742920+00:00",
+      "artifact_integrity_digest": "716450f30163dda98837d62f0bed991bc3af3400cdd81b18918e129c4e6fd8db"
+    },
+    "7f2577b7be20511df97251248af60e3a6c92009fef99749f315048743e82d31b:sample_result": {
+      "schema_version": 2,
+      "experiment_id": "a422e4cc5f58e3832f8d69009f44860dfa0f6b90d1cbe044584b67f52c43a0b0",
+      "sample_id": "7f2577b7be20511df97251248af60e3a6c92009fef99749f315048743e82d31b",
+      "condition": "adapted",
+      "model_identity": "deepseek-v4.1-flash",
+      "code_identity": "5514c47aee8e84e5bcb45f07a5280a67bd51ebd47934a7a1bcc02465301994b9",
+      "prompt_identity": "07f58bd65f73559f09ad1cd0b201512a082d3d4ccacb82f37153540d1a72f98c",
+      "diagnosis": {
+        "correct": true,
+        "request_ids": [
+          "8cc97165386042f2a751fe7b11fd3af3",
+          "8ac6921865a74ab798a517c27a39dfc7",
+          "3b412a3ccaa248eeabe16b7a48c4309b",
+          "8dcd8ab066024c5fb3ce99f0ab4f11c0",
+          "aae7781d43b34d0f8b36bb95bfe874b9",
+          "63bf48507c8a4a7cbc1d543e28c6cd4f",
+          "eac3d3f94bb24994a47d296e2ca938f5"
+        ]
+      },
+      "selected_action": "ann_update",
+      "candidate_state_hash": null,
+      "state_hash_before": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+      "state_hash_after": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+      "update_stage": "ok",
+      "update_status": "ok",
+      "validation_before": null,
+      "validation_after": null,
+      "commit_status": "ok",
+      "rollback_reason": null,
+      "request_id": "eac3d3f94bb24994a47d296e2ca938f5",
+      "request_intent_id": "434ed658295346b796c7c725d98ae34f",
+      "transaction_id": "7f2577b7be20511df97251248af60e3a6c92009fef99749f315048743e82d31b:sample_result",
+      "request_count": 7,
+      "token_usage": {
+        "prompt_tokens": 2574,
+        "completion_tokens": 295
+      },
+      "cost": 0.007508,
+      "checkpoint_identity": "a422e4cc5f58e3832f8d69009f44860dfa0f6b90d1cbe044584b67f52c43a0b0",
+      "resume_cursor": 3,
+      "failure_reason": null,
+      "recovery_status": "new",
+      "timestamp": "2026-12-21T03:35:37.802851+00:00",
+      "artifact_integrity_digest": "08da98de72fc8d6c511098b9b5c2a324f96f8ccd1c9e42501d143f8e963e11db"
+    },
+    "64a179dd6bc94d90ca44ecbe9951c86b4fe184630da2d119b670e30962e5a78e:sample_result": {
+      "schema_version": 2,
+      "experiment_id": "a422e4cc5f58e3832f8d69009f44860dfa0f6b90d1cbe044584b67f52c43a0b0",
+      "sample_id": "64a179dd6bc94d90ca44ecbe9951c86b4fe184630da2d119b670e30962e5a78e",
+      "condition": "adapted",
+      "model_identity": "deepseek-v4.1-flash",
+      "code_identity": "5514c47aee8e84e5bcb45f07a5280a67bd51ebd47934a7a1bcc02465301994b9",
+      "prompt_identity": "07f58bd65f73559f09ad1cd0b201512a082d3d4ccacb82f37153540d1a72f98c",
+      "diagnosis": {
+        "correct": true,
+        "request_ids": [
+          "d9cf15f41d644173aad6274af2353060",
+          "d08f68138b164123a309628bc1b6e855",
+          "dd0ab7fab6c8436abb96644899b268fc",
+          "204f9772ffd5488cbdae025907543263",
+          "3c33af088d92456d93d273dbb680cb86",
+          "70d1ac9507944ac8a6dc9c8d355127fa",
+          "a4d73e798ae14697bff2f063c6bcc3c5"
+        ]
+      },
+      "selected_action": "ann_update",
+      "candidate_state_hash": null,
+      "state_hash_before": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+      "state_hash_after": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+      "update_stage": "ok",
+      "update_status": "ok",
+      "validation_before": null,
+      "validation_after": null,
+      "commit_status": "ok",
+      "rollback_reason": null,
+      "request_id": "a4d73e798ae14697bff2f063c6bcc3c5",
+      "request_intent_id": "8a27486f513a4b858d1fa938b8fabfc7",
+      "transaction_id": "64a179dd6bc94d90ca44ecbe9951c86b4fe184630da2d119b670e30962e5a78e:sample_result",
+      "request_count": 7,
+      "token_usage": {
+        "prompt_tokens": 2583,
+        "completion_tokens": 316
+      },
+      "cost": 0.007694,
+      "checkpoint_identity": "a422e4cc5f58e3832f8d69009f44860dfa0f6b90d1cbe044584b67f52c43a0b0",
+      "resume_cursor": 4,
+      "failure_reason": null,
+      "recovery_status": "new",
+      "timestamp": "2026-12-21T03:35:45.178856+00:00",
+      "artifact_integrity_digest": "33b09b8dcb2a5d9f2e13e73670fca8578319d2b5571f111b0f0be997b02e4ef8"
+    }
+  }
+}

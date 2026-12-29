@@ -1,0 +1,83 @@
+{
+  "model": "qwen3.7-plus",
+  "endpoint": "https://ws-6xdmqut5sijr7wlm.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+  "credential_variable": "LLM_API_KEY_2",
+  "stages": [
+    {
+      "stage": "select_team",
+      "status": "schema_invalid",
+      "response_keys": [
+        "selected_team_id"
+      ]
+    },
+    {
+      "stage": "execute_team",
+      "status": "ok",
+      "response_keys": [
+        "text"
+      ],
+      "prompt_sha256": "96bf3fc2f78593aa096af75dda63ac6752960eae071c5e988f5f12c8a5c143a0"
+    },
+    {
+      "stage": "aggregate",
+      "status": "ok",
+      "response_keys": [
+        "answer",
+        "reasoning"
+      ],
+      "prompt_sha256": "a2a2dffede41647ac936a47a1063a6c6a41ec2adc519460cd26b2cb237b3d804"
+    },
+    {
+      "stage": "global_gradient",
+      "status": "ok",
+      "response_keys": [
+        "gradient"
+      ],
+      "prompt_sha256": "ccabd076f20f05df349e4d16959cf179b6f902601033ca69b86be74d83e271b4"
+    },
+    {
+      "stage": "local_gradient",
+      "status": "ok",
+      "response_keys": [
+        "gradient"
+      ],
+      "prompt_sha256": "6317b092de8d65ab5c4da9372022d1773082c2b9b5a33f27eb174fff89e2377d"
+    },
+    {
+      "stage": "momentum",
+      "status": "local_or_parse_error",
+      "error_type": "JSONDecodeError"
+    },
+    {
+      "stage": "patch",
+      "status": "local_or_parse_error",
+      "error_type": "JSONDecodeError"
+    },
+    {
+      "stage": "format_validate",
+      "status": "ok",
+      "response_keys": [
+        "reason",
+        "valid"
+      ],
+      "prompt_sha256": "ced15d6c0a1086d792f9cdbedf97a4e2c4570f94b95a7b5e1a8fb9752cd5206c"
+    },
+    {
+      "stage": "validation_agent",
+      "status": "ok",
+      "response_keys": [
+        "decision",
+        "reason"
+      ],
+      "prompt_sha256": "6fb897136caf674481861872b1dbb1d8804cf1c5c3583dabd540a04821687ee2"
+    }
+  ],
+  "all_stages_passed": false,
+  "usage": {
+    "requests": 9,
+    "prompt_tokens": 633,
+    "completion_tokens": 483,
+    "estimated_cost_cny": 0.00513
+  },
+  "smoke_cap_cny": 0.5
+}

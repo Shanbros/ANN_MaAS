@@ -1,0 +1,170 @@
+{
+  "Algorithm-Generated": {
+    "status_counts": {
+      "ok": 123,
+      "retry_exhausted": 3
+    },
+    "pending": [
+      {
+        "source_subset": "Algorithm-Generated",
+        "question_id": "8ad84bd6fe38481ba49e7ad1f6fbd43219a999074e5c6fc940003281f55ec65b",
+        "status": "retry_exhausted"
+      },
+      {
+        "source_subset": "Algorithm-Generated",
+        "question_id": "e8cb5b03-41e0-4086-99e5-f6806cd97211",
+        "status": "retry_exhausted"
+      },
+      {
+        "source_subset": "Algorithm-Generated",
+        "question_id": "5188369a-3bbe-43d8-8b94-11558f909a08",
+        "status": "retry_exhausted"
+      }
+    ],
+    "complete": false,
+    "completion_rate": 0.9761904761904762,
+    "headline_metrics_including_failures": {
+      "total": 126,
+      "agent": {
+        "correct": 63,
+        "valid": 126,
+        "accuracy": 0.5
+      },
+      "step_exact": {
+        "correct": 30,
+        "valid": 126,
+        "accuracy": 0.23809523809523808
+      },
+      "step_invalid_gold": 0,
+      "step_tolerance": {
+        "1": {
+          "correct": 58,
+          "valid": 126,
+          "accuracy": 0.4603174603174603
+        },
+        "2": {
+          "correct": 73,
+          "valid": 126,
+          "accuracy": 0.5793650793650794
+        }
+      }
+    }
+  },
+  "Hand-Crafted": {
+    "status_counts": {
+      "ok": 55,
+      "retry_exhausted": 3
+    },
+    "pending": [
+      {
+        "source_subset": "Hand-Crafted",
+        "question_id": "8ad84bd6fe38481ba49e7ad1f6fbd43219a999074e5c6fc940003281f55ec65b",
+        "status": "retry_exhausted"
+      },
+      {
+        "source_subset": "Hand-Crafted",
+        "question_id": "2aa5dd83fbcd0dce9a3dd4592106e5b5edf738008d932e357d477bba80e59ccf",
+        "status": "retry_exhausted"
+      },
+      {
+        "source_subset": "Hand-Crafted",
+        "question_id": "9baaa267c95f9d8b75741ee9169c50563d297cfa592c20deaffd30dbc5984c74",
+        "status": "retry_exhausted"
+      }
+    ],
+    "complete": false,
+    "completion_rate": 0.9482758620689655,
+    "headline_metrics_including_failures": {
+      "total": 58,
+      "agent": {
+        "correct": 26,
+        "valid": 58,
+        "accuracy": 0.4482758620689655
+      },
+      "step_exact": {
+        "correct": 3,
+        "valid": 55,
+        "accuracy": 0.05454545454545454
+      },
+      "step_invalid_gold": 3,
+      "step_tolerance": {
+        "1": {
+          "correct": 7,
+          "valid": 55,
+          "accuracy": 0.12727272727272726
+        },
+        "2": {
+          "correct": 10,
+          "valid": 55,
+          "accuracy": 0.18181818181818182
+        }
+      }
+    }
+  },
+  "ALL": {
+    "status_counts": {
+      "ok": 178,
+      "retry_exhausted": 6
+    },
+    "pending": [
+      {
+        "source_subset": "ALL",
+        "question_id": "8ad84bd6fe38481ba49e7ad1f6fbd43219a999074e5c6fc940003281f55ec65b",
+        "status": "retry_exhausted"
+      },
+      {
+        "source_subset": "ALL",
+        "question_id": "e8cb5b03-41e0-4086-99e5-f6806cd97211",
+        "status": "retry_exhausted"
+      },
+      {
+        "source_subset": "ALL",
+        "question_id": "5188369a-3bbe-43d8-8b94-11558f909a08",
+        "status": "retry_exhausted"
+      },
+      {
+        "source_subset": "ALL",
+        "question_id": "8ad84bd6fe38481ba49e7ad1f6fbd43219a999074e5c6fc940003281f55ec65b",
+        "status": "retry_exhausted"
+      },
+      {
+        "source_subset": "ALL",
+        "question_id": "2aa5dd83fbcd0dce9a3dd4592106e5b5edf738008d932e357d477bba80e59ccf",
+        "status": "retry_exhausted"
+      },
+      {
+        "source_subset": "ALL",
+        "question_id": "9baaa267c95f9d8b75741ee9169c50563d297cfa592c20deaffd30dbc5984c74",
+        "status": "retry_exhausted"
+      }
+    ],
+    "complete": false,
+    "completion_rate": 0.967391304347826,
+    "headline_metrics_including_failures": {
+      "total": 184,
+      "agent": {
+        "correct": 89,
+        "valid": 184,
+        "accuracy": 0.483695652173913
+      },
+      "step_exact": {
+        "correct": 33,
+        "valid": 181,
+        "accuracy": 0.18232044198895028
+      },
+      "step_invalid_gold": 3,
+      "step_tolerance": {
+        "1": {
+          "correct": 65,
+          "valid": 181,
+          "accuracy": 0.35911602209944754
+        },
+        "2": {
+          "correct": 83,
+          "valid": 181,
+          "accuracy": 0.4585635359116022
+        }
+      }
+    }
+  }
+}

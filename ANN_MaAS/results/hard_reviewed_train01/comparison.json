@@ -1,0 +1,157 @@
+{
+  "vanilla": {
+    "counts": {
+      "correct": 48,
+      "incorrect": 2
+    },
+    "usage": {
+      "requests": 50,
+      "sources": {
+        "provider": 50
+      },
+      "estimated": 0.060324,
+      "reserved": 0
+    },
+    "training": {},
+    "original_text": 36,
+    "revised_text": 12,
+    "wins": [],
+    "losses": [],
+    "failed": [
+      27,
+      48
+    ]
+  },
+  "ann": {
+    "counts": {
+      "missing": 1,
+      "correct": 40,
+      "execution_error": 5,
+      "incorrect": 4
+    },
+    "usage": {
+      "requests": 511,
+      "sources": {
+        "provider": 511
+      },
+      "estimated": 0.560142,
+      "reserved": 0
+    },
+    "training": {
+      "pool_digest": "7650dc5c338399589f6fa31cca3431f4d11dfbc948e033be5a1e78f0622caa8a",
+      "commits": 0,
+      "decisions": []
+    },
+    "original_text": 31,
+    "revised_text": 9,
+    "wins": [],
+    "losses": [
+      1,
+      5,
+      19,
+      23,
+      24,
+      29,
+      40,
+      43
+    ],
+    "failed": [
+      1,
+      5,
+      19,
+      23,
+      24,
+      27,
+      29,
+      40,
+      43,
+      48
+    ],
+    "training_usage": {
+      "requests": 131,
+      "sources": {
+        "provider": 131
+      },
+      "estimated": 0.0401574,
+      "reserved": 0
+    },
+    "extra_usage": {
+      "requests": 2,
+      "sources": {
+        "provider": 1,
+        "reserved_unknown": 1
+      },
+      "estimated": 0.00016120000000000002,
+      "reserved": 3.1479564
+    },
+    "tail_usage": {
+      "requests": 14,
+      "sources": {
+        "provider": 14
+      },
+      "estimated": 0.0060706,
+      "reserved": 0
+    },
+    "remaining_usage": {
+      "requests": 54,
+      "sources": {
+        "provider": 54
+      },
+      "estimated": 0.016692000000000002,
+      "reserved": 0
+    },
+    "long_usage": {
+      "requests": 21,
+      "sources": {
+        "provider": 21
+      },
+      "estimated": 0.0069830000000000005,
+      "reserved": 0
+    }
+  },
+  "maas": {
+    "counts": {
+      "correct": 44,
+      "invalid": 2,
+      "incorrect": 4
+    },
+    "usage": {
+      "requests": 216,
+      "sources": {
+        "provider": 216
+      },
+      "estimated": 0.1999976,
+      "reserved": 0
+    },
+    "training": {
+      "checkpoint": "results\\hard_reviewed_train01\\maas_train\\batch_2",
+      "updates": 3,
+      "delta_l1": 1701.2833300828934
+    },
+    "original_text": 33,
+    "revised_text": 11,
+    "wins": [],
+    "losses": [
+      17,
+      37,
+      40,
+      46
+    ],
+    "failed": [
+      17,
+      27,
+      37,
+      40,
+      46,
+      48
+    ],
+    "training_usage": {
+      "requests": 55,
+      "sources": {
+        "provider": 55
+      },
+      "estimated": 0.0399354,
+      "reserved": 0
+    }
+  }
+}

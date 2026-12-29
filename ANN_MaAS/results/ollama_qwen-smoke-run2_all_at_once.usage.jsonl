@@ -1,0 +1,1 @@
+{"request_number": 1, "status": "ok", "finish_reason": "stop", "prompt_tokens": 1463, "completion_tokens": 15, "estimated_cost_cny": 0.0, "usage_source": "ollama_local", "latency_ms": 10156.95}

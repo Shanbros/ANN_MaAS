@@ -1,0 +1,15 @@
+{
+  "model": "DeepSeek-V4.1-Flash",
+  "status": "request_failed",
+  "http_status": 404,
+  "error_code": "model_not_found",
+  "provider_error_type": "invalid_request_error",
+  "usage": {
+    "requests": 1,
+    "prompt_tokens": 5,
+    "completion_tokens": 32,
+    "estimated_cost_cny": 0.000266
+  },
+  "configured_endpoint": "https://ws-6xdmqut5sijr7wlm.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+  "credential_variable": "LLM_API_KEY_2"
+}

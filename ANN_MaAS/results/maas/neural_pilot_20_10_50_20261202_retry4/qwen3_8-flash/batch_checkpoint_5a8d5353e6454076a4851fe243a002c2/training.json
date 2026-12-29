@@ -1,0 +1,72 @@
+[
+  {
+    "status": "updated",
+    "loss": 9.900776863098145,
+    "rows": [
+      {
+        "id": "44569716111b0570e8ee9a27cc27f0fcd8291acd6a68e1581b9e9b063accaa74",
+        "correct": true,
+        "cost": 0.014580799999999616,
+        "routes": [
+          [
+            "MultiGenerateCoT",
+            "ScEnsemble",
+            "Generate"
+          ],
+          [
+            "Programmer",
+            "Generate",
+            "EarlyStop"
+          ]
+        ]
+      },
+      {
+        "id": "f7422b6b41e4e5542bee1e0772d3f67d31131bd8d4199064702e2b0144f38ee2",
+        "correct": true,
+        "cost": 0.00155739999999982,
+        "routes": [
+          [
+            "Generate"
+          ]
+        ]
+      },
+      {
+        "id": "57f97a7d33e4f9b123a6507e774f24ca78b81c7707c59c4eb9e5fbe88bc9a884",
+        "correct": true,
+        "cost": 0.02001519999999868,
+        "routes": [
+          [
+            "MultiGenerateCoT",
+            "Programmer",
+            "Generate"
+          ],
+          [
+            "GenerateCoT",
+            "Generate",
+            "ScEnsemble"
+          ],
+          [
+            "GenerateCoT",
+            "ScEnsemble",
+            "Generate"
+          ],
+          [
+            "EarlyStop",
+            "ScEnsemble",
+            "GenerateCoT"
+          ]
+        ]
+      },
+      {
+        "id": "edb97f919ef1e01563e53f321558b1f9b5089cb743600905009d06cb99876ff3",
+        "correct": true,
+        "cost": 0.002009900000000009,
+        "routes": [
+          [
+            "Generate"
+          ]
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,347 @@
+{
+  "archive_type": "offline_formal_attribution_audit",
+  "source_record_count": 184,
+  "source_subset_counts": {
+    "Algorithm-Generated": 126,
+    "Hand-Crafted": 58
+  },
+  "cross_subset_duplicate_question_ids": 45,
+  "checkpoint_alignment": "All three 184-row checkpoints matched normalized source rows position-by-position.",
+  "metrics_note": "Metrics were recomputed with canonical agent labels; binary-search error is retained as a missing prediction in the full denominator.",
+  "gold_step_invalid_count": 3,
+  "strategies": {
+    "all_at_once": {
+      "usage": {
+        "row_count": 184,
+        "status_counts": {
+          "ok": 184
+        },
+        "request_count": 184,
+        "prompt_tokens": 1428382,
+        "completion_tokens": 2693,
+        "estimated_cost_cny": 1.439154,
+        "mean_latency_ms": 930.0045108695651,
+        "max_latency_ms": 2057.14
+      },
+      "metrics": {
+        "Algorithm-Generated": {
+          "total": 126,
+          "agent": {
+            "correct": 67,
+            "valid": 126,
+            "accuracy": 0.5317460317460317
+          },
+          "step_exact": {
+            "correct": 55,
+            "valid": 126,
+            "accuracy": 0.4365079365079365
+          },
+          "step_invalid_gold": 0,
+          "step_tolerance": {
+            "1": {
+              "correct": 70,
+              "valid": 126,
+              "accuracy": 0.5555555555555556
+            },
+            "2": {
+              "correct": 89,
+              "valid": 126,
+              "accuracy": 0.7063492063492064
+            }
+          }
+        },
+        "Hand-Crafted": {
+          "total": 58,
+          "agent": {
+            "correct": 26,
+            "valid": 58,
+            "accuracy": 0.4482758620689655
+          },
+          "step_exact": {
+            "correct": 9,
+            "valid": 55,
+            "accuracy": 0.16363636363636364
+          },
+          "step_invalid_gold": 3,
+          "step_tolerance": {
+            "1": {
+              "correct": 16,
+              "valid": 55,
+              "accuracy": 0.2909090909090909
+            },
+            "2": {
+              "correct": 18,
+              "valid": 55,
+              "accuracy": 0.32727272727272727
+            }
+          }
+        },
+        "ALL": {
+          "total": 184,
+          "agent": {
+            "correct": 93,
+            "valid": 184,
+            "accuracy": 0.5054347826086957
+          },
+          "step_exact": {
+            "correct": 64,
+            "valid": 181,
+            "accuracy": 0.35359116022099446
+          },
+          "step_invalid_gold": 3,
+          "step_tolerance": {
+            "1": {
+              "correct": 86,
+              "valid": 181,
+              "accuracy": 0.47513812154696133
+            },
+            "2": {
+              "correct": 107,
+              "valid": 181,
+              "accuracy": 0.5911602209944752
+            }
+          }
+        }
+      }
+    },
+    "binary_search": {
+      "usage": {
+        "row_count": 184,
+        "status_counts": {
+          "ok": 183,
+          "error": 1
+        },
+        "request_count": 840,
+        "prompt_tokens": 2974820,
+        "completion_tokens": 5548,
+        "estimated_cost_cny": 2.997012,
+        "mean_latency_ms": 851.1937023809523,
+        "max_latency_ms": 2148.35
+      },
+      "metrics": {
+        "Algorithm-Generated": {
+          "total": 126,
+          "agent": {
+            "correct": 71,
+            "valid": 126,
+            "accuracy": 0.5634920634920635
+          },
+          "step_exact": {
+            "correct": 43,
+            "valid": 126,
+            "accuracy": 0.3412698412698413
+          },
+          "step_invalid_gold": 0,
+          "step_tolerance": {
+            "1": {
+              "correct": 73,
+              "valid": 126,
+              "accuracy": 0.5793650793650794
+            },
+            "2": {
+              "correct": 87,
+              "valid": 126,
+              "accuracy": 0.6904761904761905
+            }
+          }
+        },
+        "Hand-Crafted": {
+          "total": 58,
+          "agent": {
+            "correct": 22,
+            "valid": 58,
+            "accuracy": 0.3793103448275862
+          },
+          "step_exact": {
+            "correct": 4,
+            "valid": 55,
+            "accuracy": 0.07272727272727272
+          },
+          "step_invalid_gold": 3,
+          "step_tolerance": {
+            "1": {
+              "correct": 7,
+              "valid": 55,
+              "accuracy": 0.12727272727272726
+            },
+            "2": {
+              "correct": 14,
+              "valid": 55,
+              "accuracy": 0.2545454545454545
+            }
+          }
+        },
+        "ALL": {
+          "total": 184,
+          "agent": {
+            "correct": 93,
+            "valid": 184,
+            "accuracy": 0.5054347826086957
+          },
+          "step_exact": {
+            "correct": 47,
+            "valid": 181,
+            "accuracy": 0.2596685082872928
+          },
+          "step_invalid_gold": 3,
+          "step_tolerance": {
+            "1": {
+              "correct": 80,
+              "valid": 181,
+              "accuracy": 0.4419889502762431
+            },
+            "2": {
+              "correct": 101,
+              "valid": 181,
+              "accuracy": 0.5580110497237569
+            }
+          }
+        }
+      }
+    },
+    "step_by_step": {
+      "usage": {
+        "row_count": 184,
+        "status_counts": {
+          "ok": 184
+        },
+        "request_count": 1156,
+        "prompt_tokens": 2919823,
+        "completion_tokens": 13488,
+        "estimated_cost_cny": 2.973775,
+        "mean_latency_ms": 835.2942906574394,
+        "max_latency_ms": 3481.65
+      },
+      "metrics": {
+        "Algorithm-Generated": {
+          "total": 126,
+          "agent": {
+            "correct": 73,
+            "valid": 126,
+            "accuracy": 0.5793650793650794
+          },
+          "step_exact": {
+            "correct": 30,
+            "valid": 126,
+            "accuracy": 0.23809523809523808
+          },
+          "step_invalid_gold": 0,
+          "step_tolerance": {
+            "1": {
+              "correct": 64,
+              "valid": 126,
+              "accuracy": 0.5079365079365079
+            },
+            "2": {
+              "correct": 84,
+              "valid": 126,
+              "accuracy": 0.6666666666666666
+            }
+          }
+        },
+        "Hand-Crafted": {
+          "total": 58,
+          "agent": {
+            "correct": 32,
+            "valid": 58,
+            "accuracy": 0.5517241379310345
+          },
+          "step_exact": {
+            "correct": 10,
+            "valid": 55,
+            "accuracy": 0.18181818181818182
+          },
+          "step_invalid_gold": 3,
+          "step_tolerance": {
+            "1": {
+              "correct": 13,
+              "valid": 55,
+              "accuracy": 0.23636363636363636
+            },
+            "2": {
+              "correct": 14,
+              "valid": 55,
+              "accuracy": 0.2545454545454545
+            }
+          }
+        },
+        "ALL": {
+          "total": 184,
+          "agent": {
+            "correct": 105,
+            "valid": 184,
+            "accuracy": 0.5706521739130435
+          },
+          "step_exact": {
+            "correct": 40,
+            "valid": 181,
+            "accuracy": 0.22099447513812154
+          },
+          "step_invalid_gold": 3,
+          "step_tolerance": {
+            "1": {
+              "correct": 77,
+              "valid": 181,
+              "accuracy": 0.425414364640884
+            },
+            "2": {
+              "correct": 98,
+              "valid": 181,
+              "accuracy": 0.5414364640883977
+            }
+          }
+        }
+      }
+    }
+  },
+  "source_files": {
+    "data/raw/who_when/Algorithm-Generated.parquet": {
+      "bytes": 625066,
+      "sha256": "1d1720f4a8416ee0ed64bc13fa3f75655891e760a917924a071deac443133cf8"
+    },
+    "data/raw/who_when/Hand-Crafted.parquet": {
+      "bytes": 1269999,
+      "sha256": "d28ffe10b124b2ba46a662be3b438fbe0de7c4c4fcba4f46302c0a4b2575f62f"
+    },
+    "data/processed/who_when_normalized.jsonl": {
+      "bytes": 5834641,
+      "sha256": "351e964b56d7b09583ab61e1ea11abf234fdd443b8320f7b84ca3f1e45e6e208"
+    },
+    "data/processed/gsm8k_main_seed42_manifest.json": {
+      "bytes": 16703,
+      "sha256": "9b484e9375d26cc002de3146a4e03778a6e8134f974f0158df0a343785c1351d"
+    },
+    "src/failure_attribution.py": {
+      "bytes": 19014,
+      "sha256": "9ea3030e1bdf275f246c4883f610932209e1e2994d46787ab36d4986e8d6dff0"
+    },
+    "src/api_adapter.py": {
+      "bytes": 9672,
+      "sha256": "62a803e088d3c52c767b5e5542c1072efae6ad2ee20b36fcb10b869283b2c726"
+    },
+    "src/smoke_runner.py": {
+      "bytes": 4758,
+      "sha256": "6a14dce127f4e591aeb1b5152e692b5e6eea120c66397097004f6df3e0ffcbb9"
+    },
+    "src/attribution_preflight.py": {
+      "bytes": 5535,
+      "sha256": "b2c0e2d52c14cd9cc2d042598393e4faf2b90183cd4cff831fe68304957ebc65"
+    },
+    "requirements.txt": {
+      "bytes": 232,
+      "sha256": "7e886f91c29cc7939ca514716f679c6164c228d66395ed740110dfdeb67dc5ec"
+    }
+  },
+  "archived_artifacts_sha256": {
+    "all_at_once.checkpoint.jsonl": "c3cd4a5f097a6c167617e9cf691f978892965a38baafdf8ff95487a59245a40b",
+    "all_at_once.usage.jsonl": "0777acfff46448c210b7592d0b621ab6c4cd82d764a6c8c84b31780bbc858445",
+    "all_at_once.config.json": "4d730d3ce27510c049face0affb15bad311280986b78c6980b733cdf9ae59ee6",
+    "binary_search.checkpoint.jsonl": "6bda171b6da0b5d3f9a1ecf37b723a9d328d3056ec20c31c8766355bea557c4c",
+    "binary_search.usage.jsonl": "ae347e153a7553273bda61f7b1d436041afd2b49713f73a0b4814784f8275a16",
+    "binary_search.config.json": "f83ecfd426449be019c08af54011eb7990bc57e1e7f0f1439d93cc73ec38837e",
+    "step_by_step.checkpoint.jsonl": "8278ad8370360c44f19e6dfdb0c0b5628878e8e3234b3514ad855eb41e95dbaf",
+    "step_by_step.usage.jsonl": "4777a6ca1bd8450abbf508fc671c771c7375df4ec9c942b041a78021a4babc93",
+    "step_by_step.config.json": "4183c94e6b2a4183c29cd4640a6e2c514fe2d5b0cbaee901fc30487b2520ef96"
+  },
+  "credential_values_read_or_archived": false
+}

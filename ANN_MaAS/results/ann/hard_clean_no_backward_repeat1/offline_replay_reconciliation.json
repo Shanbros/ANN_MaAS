@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "mode": "offline_replay_reconciliation",
+  "provider_requests": 0,
+  "source_run": "results\\ann\\hard_clean_no_backward_repeat1",
+  "recheck_run": "results\\ann\\hard_unjudgeable_recheck",
+  "rows": [
+    {
+      "id": "36605687239265d94c7cb59ead7d3b8aa96a2b29a3c1dde8673b54346a1bba1b",
+      "original_status": "unjudgeable",
+      "rerun_status": "unjudgeable",
+      "rerun_reason": "unsupported_or_limit",
+      "offline_status": "correct",
+      "offline_reason": "exact",
+      "retained_evidence": true,
+      "evidence_files": [
+        "results\\ann\\hard_unjudgeable_recheck\\review_responses\\e5a30d8f18f743b986af443ceb7b2473.json"
+      ]
+    },
+    {
+      "id": "d8382adb6ae040815f69f7661faf9aadb6f5cdcb529e34a64ca02f4a2ee6bbbd",
+      "original_status": "unjudgeable",
+      "rerun_status": "correct",
+      "rerun_reason": "exact",
+      "offline_status": "correct",
+      "offline_reason": "exact",
+      "retained_evidence": true,
+      "evidence_files": [
+        "results\\ann\\hard_unjudgeable_recheck\\review_responses\\30f05f045f4c4d0fb99cdf239a0b5ac3.json"
+      ]
+    },
+    {
+      "id": "3f3e663cddd92f4c391bf2af1e8fcfd0bd98ee544cd958f89a109675da95112a",
+      "original_status": "unjudgeable",
+      "rerun_status": null,
+      "rerun_reason": null,
+      "offline_status": "correct",
+      "offline_reason": "exact",
+      "retained_evidence": true,
+      "evidence_files": [
+        "results\\ann\\hard_clean_no_backward_repeat1\\review_responses\\f3222bffc7f145f9841c4b82e7650315.json"
+      ]
+    }
+  ],
+  "reconciled_counts": {
+    "correct": 24,
+    "format_error": 1,
+    "incorrect": 12,
+    "unjudgeable": 0
+  },
+  "fixed_denominator": {
+    "correct": 24,
+    "total": 37,
+    "accuracy": 0.6486486486486487
+  },
+  "scored_only": {
+    "correct": 24,
+    "scored": 37,
+    "accuracy": 0.6486486486486487
+  }
+}

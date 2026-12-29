@@ -1,0 +1,8 @@
+{
+  "condition": "ann_style",
+  "seed": 42,
+  "max_updates": 5,
+  "dataset_sha256": "4247bc1a2f49bb5571bf470e182854306420824b62d2af23ee4cbc9f305e4c45",
+  "initial_state_sha256": "2daf985b69652b8311dd0838f4c7222e94b3b60e9730d9d04d73ec14f60fcdd7",
+  "code_sha256": "18693f942cc334fb4d137ca5f8f69a0d74b52eefbc0cea3006f12384dedfc266"
+}

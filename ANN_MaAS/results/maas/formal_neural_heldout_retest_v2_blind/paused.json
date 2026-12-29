@@ -1,0 +1,10 @@
+{
+  "status": "paused_at_request_boundary",
+  "gold_access": false,
+  "usage": {
+    "requests": 13103,
+    "prompt_tokens": 14570312,
+    "completion_tokens": 2992882,
+    "estimated_cost_cny": 38.08486119999974
+  }
+}

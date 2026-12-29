@@ -1,0 +1,44 @@
+[
+  {
+    "id": "dbc46babb36b42a43c092144c6de4993e768f55424ce141aca69d3faac45f3db",
+    "question": "Rose is out picking flowers for a vase she wants to fill.  She starts off by picking 3 flowers with 5 petals each.  She then picks 4 flowers with 4884838 petals each.  She then adds another 5 flowers with 4 petals each.  Lastly she picks 4884838 flowers with 7 petals each.  As she's carrying these flowers over to fill the vase, she drops 1 of each and the wind blows them away.  She puts the remaining flowers in the vase.  How many petals in total are on the flowers in the vase?",
+    "target": 48848399,
+    "index": 1072
+  },
+  {
+    "id": "7cec5a76e5124ad02c835e66640ff3b38adcf6661eaf6ae54a8958cfd232cb0b",
+    "question": "James buys a new wardrobe.  He buys 1662810 suits and 1662810 dress pants.  He also buys 3 dress shirts per suit.  The suits cost $750 each and the dress pants cost 1/5 that cost.  The dress shirts were $60 each.  How much did everything cost?",
+    "target": 1795834800,
+    "index": 465
+  },
+  {
+    "id": "ed257ec3d2c49ac5fc07b3b1637f03c74eb682150572a82f465babd05d9966a4",
+    "question": "A factory used to make tractors, but now makes silos. When they made tractors, they sold 10 tractors a day and made $100 per tractor. Now, they sell 7277175 silos a day, and make $220 per silo. What percentage more are they making per day now?",
+    "target": 160097750,
+    "index": 958
+  },
+  {
+    "id": "3a8bfcb6189a8338cb888b7b052a4d33399bd2be3685cbc915f4b0d669a6bc5e",
+    "question": "Steve and Tim decide to see who can get home from school the fastest. Steve lives further away than Tim, so he is allowed to ride his bike. Steve lives 3 miles from the school and can bike at 440 feet per minute. Tim lives 2 miles away from the school. If Tim can ride his skateboard at 264 feet per minute, how long will the winner be waiting at their house before the loser finishes the race?",
+    "target": 4,
+    "index": 1086
+  },
+  {
+    "id": "8ced190281bcdd2a6ce0287b812512a26a894a36e47efc1d44644659a0fd6f9e",
+    "question": "A DVD can be played 4141140 times before it breaks. There are two DVDs in the public library, one has been played 356 times and the other has been played 135 times. How many total times can both DVDs be played before they break?",
+    "target": 8281789,
+    "index": 449
+  },
+  {
+    "id": "04652af213b74506abd3f15174298a9bc0e0ac09aed9eed6b1f1edad55136824",
+    "question": "Shiloh is 44 years old today.  In 7 years, he will be three times as old as his nephew.  How old is his nephew today?",
+    "target": 10,
+    "index": 1065
+  },
+  {
+    "id": "d57cde2828033a4bc986ba634996e6c4666e3f3f7642f8ab5f639f9cce773b3d",
+    "question": "Amber, Micah, and Ahito ran 52 miles in total. Amber ran 8 miles. Micah ran 3.5 times what Amber ran. How many miles did Ahito run?",
+    "target": 16,
+    "index": 796
+  }
+]

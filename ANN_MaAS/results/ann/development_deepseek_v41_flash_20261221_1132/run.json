@@ -1,0 +1,80 @@
+{
+  "model": "deepseek-v4.1-flash",
+  "provider_route": "https://ws-6xdmqut5sijr7wlm.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+  "credential_variable": "LLM_API_KEY_2",
+  "condition": "adapted",
+  "manifest_sha256": "2181fef68d201b04e57aa95701637a8e0a99a91fe078508c263ff5a13ac75bea",
+  "dataset_profile_sha256": null,
+  "split_sizes": {
+    "adaptation": 4,
+    "validation": 2,
+    "test": 0
+  },
+  "prices_cny_per_million": {
+    "input": 2.0,
+    "cached_input": 0.04,
+    "output": 8.0
+  },
+  "limits": {
+    "single_run_max_cost_cny": 99.99444,
+    "max_attempts": 256,
+    "max_prompt_tokens": 10000000,
+    "max_completion_tokens": 524288,
+    "provider_max_output_tokens_per_request": 2048
+  },
+  "thinking": false,
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "transport_json_mode": false,
+  "transport_retries": 0,
+  "transport_retry_backoff_seconds": [],
+  "request_timeout_seconds": 120.0,
+  "stage_output_caps": {
+    "select_team": 2048,
+    "execute_team": 2048,
+    "aggregate": 2048,
+    "global_gradient": 2048,
+    "local_gradient": 2048,
+    "momentum": 2048,
+    "patch": 2048,
+    "format_validate": 2048,
+    "validation_agent": 2048,
+    "repair_json": 2048,
+    "*": 2048
+  },
+  "max_updates": 1,
+  "development_only": true,
+  "adapter_config": {
+    "base_url": "https://ws-6xdmqut5sijr7wlm.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+    "model": "deepseek-v4.1-flash",
+    "timeout_seconds": 120.0,
+    "pricing": {
+      "currency": "CNY",
+      "input_uncached_per_million": 2.0,
+      "input_cached_per_million": 0.04,
+      "output_per_million": 8.0,
+      "tier_threshold_tokens": 0,
+      "input_long_per_million": 0.0,
+      "output_long_per_million": 0.0
+    },
+    "budget": {
+      "max_requests": 256,
+      "max_prompt_tokens": 10000000,
+      "max_completion_tokens": 524288,
+      "max_cost_cny": 99.99444
+    },
+    "max_cost_cny": 99.99444,
+    "thinking_type": "",
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "json_mode": false,
+    "max_output_tokens": 2048,
+    "max_output_tokens_ceiling": 2048,
+    "credential_variable": "LLM_API_KEY_2",
+    "enable_thinking": false,
+    "thinking_budget": null,
+    "min_request_interval_seconds": 1.0,
+    "transport_retries": 0
+  },
+  "journal_protocol": "attempt-v1"
+}

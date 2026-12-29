@@ -1,0 +1,23 @@
+{
+  "mode": "retry-3-transport-once-and-continue-97-pending",
+  "preserved_ok": 24,
+  "preserved_retry_exhausted": 60,
+  "transport_retries": 3,
+  "unattempted": 97,
+  "total_work": 100,
+  "retry_keys": [
+    {
+      "source_subset": "Algorithm-Generated",
+      "question_id": "2a649bb1-795f-4a01-b3be-9a01868dae73"
+    },
+    {
+      "source_subset": "Algorithm-Generated",
+      "question_id": "ad2b4d70-9314-4fe6-bfbe-894a45f6055f"
+    },
+    {
+      "source_subset": "Algorithm-Generated",
+      "question_id": "bfcd99e1-0690-4b53-a85c-0174a8629083"
+    }
+  ],
+  "run_identity_sha256": "65f35c4c3a33095e49b0009326695cde8e284eeff8e572d1936a442c84dc8fac"
+}

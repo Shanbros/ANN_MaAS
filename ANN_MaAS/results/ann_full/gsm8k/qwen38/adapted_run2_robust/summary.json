@@ -1,0 +1,94 @@
+{
+  "status": "ended",
+  "condition": "adapted",
+  "test_total": 50,
+  "test_completed": 48,
+  "test_correct": 47,
+  "accuracy": 0.94,
+  "proposals": 2,
+  "accepted": 0,
+  "initial_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+  "frozen_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+  "test_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+  "usage_by_stage": {
+    "select_team": {
+      "requests": 267,
+      "prompt_tokens": 141767,
+      "completion_tokens": 2290,
+      "estimated_cost_cny": 0.11959659999999998,
+      "statuses": {
+        "ok": 267
+      },
+      "finish_reasons": {
+        "stop": 267
+      }
+    },
+    "execute_team": {
+      "requests": 270,
+      "prompt_tokens": 142998,
+      "completion_tokens": 43193,
+      "estimated_cost_cny": 0.23101949999999996,
+      "statuses": {
+        "ok": 270
+      },
+      "finish_reasons": {
+        "stop": 270
+      }
+    },
+    "aggregate": {
+      "requests": 264,
+      "prompt_tokens": 96500,
+      "completion_tokens": 37957,
+      "estimated_cost_cny": 0.17968389999999998,
+      "statuses": {
+        "ok": 264
+      },
+      "finish_reasons": {
+        "stop": 264
+      }
+    },
+    "repair_json": {
+      "requests": 2,
+      "prompt_tokens": 3180,
+      "completion_tokens": 1024,
+      "estimated_cost_cny": 0.0053088,
+      "statuses": {
+        "incomplete": 2
+      },
+      "finish_reasons": {
+        "length": 2
+      }
+    },
+    "global_gradient": {
+      "requests": 2,
+      "prompt_tokens": 6634,
+      "completion_tokens": 514,
+      "estimated_cost_cny": 0.006695000000000001,
+      "statuses": {
+        "ok": 2
+      },
+      "finish_reasons": {
+        "stop": 2
+      }
+    },
+    "local_gradient": {
+      "requests": 2,
+      "prompt_tokens": 6891,
+      "completion_tokens": 561,
+      "estimated_cost_cny": 0.007027499999999999,
+      "statuses": {
+        "ok": 2
+      },
+      "finish_reasons": {
+        "stop": 2
+      }
+    }
+  },
+  "dataset_record_count": 110,
+  "usage": {
+    "requests": 807,
+    "prompt_tokens": 397970,
+    "completion_tokens": 85539,
+    "estimated_cost_cny": 0.5493312999999995
+  }
+}

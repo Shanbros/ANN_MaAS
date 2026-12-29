@@ -1,0 +1,14 @@
+{
+  "model": "qwen3.8-flash",
+  "status": "response_received",
+  "expected_reply": true,
+  "nonempty": true,
+  "usage": {
+    "requests": 1,
+    "prompt_tokens": 30,
+    "completion_tokens": 1,
+    "estimated_cost_cny": 2.6700000000000002e-05
+  },
+  "configured_endpoint": "https://ws-6xdmqut5sijr7wlm.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+  "credential_variable": "LLM_API_KEY_2"
+}

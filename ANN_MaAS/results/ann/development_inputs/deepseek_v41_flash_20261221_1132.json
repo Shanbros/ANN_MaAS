@@ -1,0 +1,61 @@
+{
+  "dataset": "openai/gsm8k",
+  "config": "main",
+  "seed": 202612211132,
+  "source_files": {
+    "data/raw/gsm8k/main/train-00000-of-00001.parquet": "ea82612ea9582142387730c793eb67d3b12849002bc0b7fa6f8efafa7351419d"
+  },
+  "exclusion_sha256": {
+    "data/processed/gsm8k_maas_heldout_frozen.json": "f36dfe7082a442f0c5e567b0621b653e40782baa4e6cbeb4567dbccb464e19ad",
+    "data/processed/gsm8k_maas_heldout_frozen_v2.json": "8615551083351551cf0ae54cba0c9c9750b1873965296fe68d64f921106522ff",
+    "data/processed/gsm8k_maas_neural_heldout_v1.json": "d9b69b10aa42e8cc2a58adcb62a1e5f970581f0b04ce6ab7b8c5d960433e6b5c",
+    "data/processed/gsm8k_maas_neural_trainval_v1.json": "778345b9dd71b8ca2d7a4163fa2e91df5672de7c2394598db35085b6944b947d",
+    "data/processed/gsm8k_maas_trainval_frozen.json": "6e9ca56f0eff6ad01c5c8cabae4c286d2a65a25879a962a31d0b634a34bdd184",
+    "data/processed/gsm8k_maas_trainval_frozen_v2.json": "6e9ca56f0eff6ad01c5c8cabae4c286d2a65a25879a962a31d0b634a34bdd184",
+    "data/processed/gsm8k_maas_trainval_frozen_v3.json": "819450b93e83cdd078cc9b37925e8598ed1525ef45fcf35a673607863fac2345",
+    "data/processed/gsm8k_main_seed42_manifest.json": "9b484e9375d26cc002de3146a4e03778a6e8134f974f0158df0a343785c1351d",
+    "data/processed/gsm8k_single_baseline_50_blind_20261204.json": "e4bae52feaf4d324e926eac146aaa1222dc024311fcb322a07f821e9b5472544",
+    "data/processed/gsm_hard_profile.json": "43b25aa569bcef449a827b6f9c1c3047c3955d946d2a794d8ec55d0dbb2c803c",
+    "data/processed/gsm_hard_seed42_manifest.json": "d4601aa3c19202d02f335688dac388e244c752f05a977fcabd93dcf477de5e62",
+    "results/maas/neural_pilot_20_10_50_20261202/manifest.json": "0290243ed9ed9e1a1c36971d67993370d39f42e9827d9ad00d3a083ca4ced514",
+    "results/maas/neural_pilot_20_10_50_20261202_retry1/manifest.json": "0f7be6dc04dc87ab72b72e4903114b46e86e602f6f7de846bb6bcab9fb8e5370",
+    "results/maas/neural_pilot_20_10_50_20261202_retry2/manifest.json": "3aa6b144d0c731be0e62edf0746ac4b752e4eaf892d54a1f6a90ba2c21142fdb",
+    "results/maas/neural_pilot_20_10_50_20261202_retry3/manifest.json": "d33adc196649211689b6c2b96d012416676de943aeb004211c10df0f47674f15",
+    "results/maas/neural_pilot_20_10_50_20261202_retry4/manifest.json": "d157b8b170b8ad3660d7a2df396558ed61ebafb47b6b75c1630c4e28f227cf23"
+  },
+  "adaptation": [
+    {
+      "id": "249b4e7d7bd67c9779b753332b0af0e2adf9646aaf986cdc65a07c52237c38c2",
+      "source_row": 6332,
+      "split": "train"
+    },
+    {
+      "id": "9759069da1167a92116958ab30015fdcab8d10af84d83e7f9000bbdb753a50cf",
+      "source_row": 2564,
+      "split": "train"
+    },
+    {
+      "id": "7f2577b7be20511df97251248af60e3a6c92009fef99749f315048743e82d31b",
+      "source_row": 1892,
+      "split": "train"
+    },
+    {
+      "id": "64a179dd6bc94d90ca44ecbe9951c86b4fe184630da2d119b670e30962e5a78e",
+      "source_row": 1206,
+      "split": "train"
+    }
+  ],
+  "validation": [
+    {
+      "id": "22b918b178fed80ad73cedf077d9d14e2c54c98f76234f60aa057fb90745ab67",
+      "source_row": 3310,
+      "split": "train"
+    },
+    {
+      "id": "e3353cc524bc46ecb51128e0fbbf4a3dd1faa6a43e2fc20274eb515e5a9f8638",
+      "source_row": 6040,
+      "split": "train"
+    }
+  ],
+  "test": []
+}

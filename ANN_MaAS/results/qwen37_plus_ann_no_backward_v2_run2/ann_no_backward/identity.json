@@ -1,0 +1,8 @@
+{
+  "condition": "ann_no_backward",
+  "seed": 42,
+  "max_updates": 5,
+  "dataset_sha256": "4247bc1a2f49bb5571bf470e182854306420824b62d2af23ee4cbc9f305e4c45",
+  "initial_state_sha256": "391abd8adc0b7f1715142345d3e7ee8d9d84ee98fd159580ea55f53629ebfca4",
+  "code_sha256": "497070e057d5ca9be5bd72ecab81e5f3ebbd77569bf86b79e22d875e197a9359"
+}

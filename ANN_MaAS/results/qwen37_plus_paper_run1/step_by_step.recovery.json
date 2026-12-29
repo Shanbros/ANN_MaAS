@@ -1,0 +1,26 @@
+{
+  "mode": "only-never-attempted-samples",
+  "method": "step_by_step",
+  "previous_identity_sha256": "3e738cc1548642a5d46139401cad6b3ac86789aef2da12da96a50e2c341c7176",
+  "recovery_script_sha256": "eb3560ee408576472201a41f39ca1530907c44d3cff6badd40c4d4fa3545b7e4",
+  "preserved_terminal_counts": {
+    "ok": 15,
+    "retry_exhausted": 35
+  },
+  "pending_count": 134,
+  "run_identity_checks": {
+    "provider": "qwen_plus",
+    "model": "qwen3.7-plus",
+    "base_url": "https://ws-6xdmqut5sijr7wlm.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+    "strategy": "step_by_step",
+    "prompt_profile": "who_when_appendix_g_v1",
+    "prompt_template_sha256": "5580b543338bea7b28b8763916ddcfa3f5019d6bc27c264ef1290d94c124b7ba",
+    "records_sha256": "ca948aa7586adaafa9d610f743b0f05f3368086377b54c40ead08ea56155a706",
+    "max_corrections": 6,
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_output_tokens": 4096,
+    "max_output_tokens_ceiling": 16384,
+    "ollama_num_ctx": null
+  }
+}

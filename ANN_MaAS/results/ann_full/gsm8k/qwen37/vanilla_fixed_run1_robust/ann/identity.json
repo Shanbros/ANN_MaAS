@@ -1,0 +1,29 @@
+{
+  "condition": "vanilla_fixed",
+  "initial_state_sha256": {
+    "redacted": true,
+    "characters": 64,
+    "sha256": "c18210e3d2db7012a7411ec702bec5d6b7b58338fc0e4c48b9348638e3a840d4"
+  },
+  "dataset_record_count": 110,
+  "max_updates": 5,
+  "block_size": 8,
+  "stage_output_caps": {
+    "select_team": 512,
+    "execute_team": 2048,
+    "aggregate": 1024,
+    "global_gradient": 1024,
+    "local_gradient": 1024,
+    "momentum": 512,
+    "patch": 2048,
+    "format_validate": 512,
+    "validation_agent": 512,
+    "repair_json": 512,
+    "*": 512
+  },
+  "code_sha256": {
+    "redacted": true,
+    "characters": 64,
+    "sha256": "164d808ef65352cf5b9a701a0fd2371603f45d97ab223f3bbba580a720e3e80a"
+  }
+}

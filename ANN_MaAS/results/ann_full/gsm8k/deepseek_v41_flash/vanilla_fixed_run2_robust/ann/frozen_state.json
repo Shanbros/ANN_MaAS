@@ -1,0 +1,604 @@
+{
+  "layers": [
+    {
+      "name": {
+        "redacted": true,
+        "characters": 4,
+        "sha256": {
+          "redacted": true,
+          "characters": 64,
+          "sha256": "63990ddbe2588652ea034e9aa3b80ccb10b5c51aef067a570f6b9222315fa180"
+        }
+      },
+      "task": {
+        "redacted": true,
+        "characters": 50,
+        "sha256": {
+          "redacted": true,
+          "characters": 64,
+          "sha256": "f13f094e570e4ad453432a2faf836467f3dc74fe5cfbcc3fe30b9a6222356d44"
+        }
+      },
+      "nodes": {
+        "plan_a": {
+          "prompt": {
+            "redacted": true,
+            "characters": 51,
+            "sha256": {
+              "redacted": true,
+              "characters": 64,
+              "sha256": "fabdec840a88f7524e07341c633f27abe79d282e2db606ffbc23cb8255430d6a"
+            }
+          }
+        },
+        "plan_b": {
+          "prompt": {
+            "redacted": true,
+            "characters": 54,
+            "sha256": {
+              "redacted": true,
+              "characters": 64,
+              "sha256": "a52be30ec62512f7d2a4222937b0e0bfc60e8d05a7f94b9816b3fa0f673f9d7e"
+            }
+          }
+        },
+        "plan_summary": {
+          "prompt": {
+            "redacted": true,
+            "characters": 43,
+            "sha256": {
+              "redacted": true,
+              "characters": 64,
+              "sha256": "fe6c17e2229b48a44cfcc4da8602b4b62180d7687363484df597e2317db33ab2"
+            }
+          }
+        }
+      },
+      "teams": {
+        "plan_single": {
+          "nodes": [
+            {
+              "redacted": true,
+              "characters": 6,
+              "sha256": {
+                "redacted": true,
+                "characters": 64,
+                "sha256": "fd3f1900076b08b883f24fe610dd13736c1d5d640359f6d2f1fa1fa0290b2977"
+              }
+            }
+          ],
+          "edges": [],
+          "aggregation": {
+            "redacted": true,
+            "characters": 8,
+            "sha256": {
+              "redacted": true,
+              "characters": 64,
+              "sha256": "8adcd90a211a120ac3133c510e4b9af23721d767619bed72541d7b58e8e70279"
+            }
+          },
+          "momentum": {
+            "redacted": true,
+            "characters": 0,
+            "sha256": {
+              "redacted": true,
+              "characters": 64,
+              "sha256": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
+            }
+          }
+        },
+        "plan_review": {
+          "nodes": [
+            {
+              "redacted": true,
+              "characters": 6,
+              "sha256": {
+                "redacted": true,
+                "characters": 64,
+                "sha256": "fd3f1900076b08b883f24fe610dd13736c1d5d640359f6d2f1fa1fa0290b2977"
+              }
+            },
+            {
+              "redacted": true,
+              "characters": 6,
+              "sha256": {
+                "redacted": true,
+                "characters": 64,
+                "sha256": "8d9c420735c5705e8c07add49e5964a3c292cc1a2e4b9673109996e758efb0f5"
+              }
+            },
+            {
+              "redacted": true,
+              "characters": 12,
+              "sha256": {
+                "redacted": true,
+                "characters": 64,
+                "sha256": "f8349ab180a05c0e29dc8fa84bbbc46cee3422f12090b17eab1ba8afbd898eea"
+              }
+            }
+          ],
+          "edges": [
+            [
+              {
+                "redacted": true,
+                "characters": 6,
+                "sha256": {
+                  "redacted": true,
+                  "characters": 64,
+                  "sha256": "fd3f1900076b08b883f24fe610dd13736c1d5d640359f6d2f1fa1fa0290b2977"
+                }
+              },
+              {
+                "redacted": true,
+                "characters": 6,
+                "sha256": {
+                  "redacted": true,
+                  "characters": 64,
+                  "sha256": "8d9c420735c5705e8c07add49e5964a3c292cc1a2e4b9673109996e758efb0f5"
+                }
+              }
+            ],
+            [
+              {
+                "redacted": true,
+                "characters": 6,
+                "sha256": {
+                  "redacted": true,
+                  "characters": 64,
+                  "sha256": "fd3f1900076b08b883f24fe610dd13736c1d5d640359f6d2f1fa1fa0290b2977"
+                }
+              },
+              {
+                "redacted": true,
+                "characters": 12,
+                "sha256": {
+                  "redacted": true,
+                  "characters": 64,
+                  "sha256": "f8349ab180a05c0e29dc8fa84bbbc46cee3422f12090b17eab1ba8afbd898eea"
+                }
+              }
+            ],
+            [
+              {
+                "redacted": true,
+                "characters": 6,
+                "sha256": {
+                  "redacted": true,
+                  "characters": 64,
+                  "sha256": "8d9c420735c5705e8c07add49e5964a3c292cc1a2e4b9673109996e758efb0f5"
+                }
+              },
+              {
+                "redacted": true,
+                "characters": 12,
+                "sha256": {
+                  "redacted": true,
+                  "characters": 64,
+                  "sha256": "f8349ab180a05c0e29dc8fa84bbbc46cee3422f12090b17eab1ba8afbd898eea"
+                }
+              }
+            ]
+          ],
+          "aggregation": {
+            "redacted": true,
+            "characters": 12,
+            "sha256": {
+              "redacted": true,
+              "characters": 64,
+              "sha256": "0c63b9c12324f27ab44580abf3381f96dc27fc22224e7b4449b5594b21ce608f"
+            }
+          },
+          "momentum": {
+            "redacted": true,
+            "characters": 0,
+            "sha256": {
+              "redacted": true,
+              "characters": 64,
+              "sha256": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": {
+        "redacted": true,
+        "characters": 5,
+        "sha256": {
+          "redacted": true,
+          "characters": 64,
+          "sha256": "9ac8aa924b86d1aace0e6f672c0a80f99a902f2f0aab16c7a94635821b4f0244"
+        }
+      },
+      "task": {
+        "redacted": true,
+        "characters": 59,
+        "sha256": {
+          "redacted": true,
+          "characters": 64,
+          "sha256": "27f091448d3f7455a930bfb81b0a14d0cc69b51ab292b83ade9a193090463102"
+        }
+      },
+      "nodes": {
+        "solve_a": {
+          "prompt": {
+            "redacted": true,
+            "characters": 52,
+            "sha256": {
+              "redacted": true,
+              "characters": 64,
+              "sha256": "03a4875df15cc52e29f05a8484945c729467bfe723f1a2daceb961309d45a872"
+            }
+          }
+        },
+        "solve_b": {
+          "prompt": {
+            "redacted": true,
+            "characters": 54,
+            "sha256": {
+              "redacted": true,
+              "characters": 64,
+              "sha256": "a52be30ec62512f7d2a4222937b0e0bfc60e8d05a7f94b9816b3fa0f673f9d7e"
+            }
+          }
+        },
+        "solve_summary": {
+          "prompt": {
+            "redacted": true,
+            "characters": 44,
+            "sha256": {
+              "redacted": true,
+              "characters": 64,
+              "sha256": "22f188c49cdb20154252408a5e21eebc030d4a86410fe1c025e2efb35ccf40f1"
+            }
+          }
+        }
+      },
+      "teams": {
+        "solve_single": {
+          "nodes": [
+            {
+              "redacted": true,
+              "characters": 7,
+              "sha256": {
+                "redacted": true,
+                "characters": 64,
+                "sha256": "ea2728202ea129095a25d46ff66f85f4bcc9b8909487680126ff9b791987312d"
+              }
+            }
+          ],
+          "edges": [],
+          "aggregation": {
+            "redacted": true,
+            "characters": 8,
+            "sha256": {
+              "redacted": true,
+              "characters": 64,
+              "sha256": "8adcd90a211a120ac3133c510e4b9af23721d767619bed72541d7b58e8e70279"
+            }
+          },
+          "momentum": {
+            "redacted": true,
+            "characters": 0,
+            "sha256": {
+              "redacted": true,
+              "characters": 64,
+              "sha256": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
+            }
+          }
+        },
+        "solve_review": {
+          "nodes": [
+            {
+              "redacted": true,
+              "characters": 7,
+              "sha256": {
+                "redacted": true,
+                "characters": 64,
+                "sha256": "ea2728202ea129095a25d46ff66f85f4bcc9b8909487680126ff9b791987312d"
+              }
+            },
+            {
+              "redacted": true,
+              "characters": 7,
+              "sha256": {
+                "redacted": true,
+                "characters": 64,
+                "sha256": "e42b72b2fccf511e7d39101c0c6b47b876e939a0825b23badc8aa411b7e4875e"
+              }
+            },
+            {
+              "redacted": true,
+              "characters": 13,
+              "sha256": {
+                "redacted": true,
+                "characters": 64,
+                "sha256": "373dc8cd9f02120c9267bfd6835aaaab68414bbdf607aafff01dd84e58c1226e"
+              }
+            }
+          ],
+          "edges": [
+            [
+              {
+                "redacted": true,
+                "characters": 7,
+                "sha256": {
+                  "redacted": true,
+                  "characters": 64,
+                  "sha256": "ea2728202ea129095a25d46ff66f85f4bcc9b8909487680126ff9b791987312d"
+                }
+              },
+              {
+                "redacted": true,
+                "characters": 7,
+                "sha256": {
+                  "redacted": true,
+                  "characters": 64,
+                  "sha256": "e42b72b2fccf511e7d39101c0c6b47b876e939a0825b23badc8aa411b7e4875e"
+                }
+              }
+            ],
+            [
+              {
+                "redacted": true,
+                "characters": 7,
+                "sha256": {
+                  "redacted": true,
+                  "characters": 64,
+                  "sha256": "ea2728202ea129095a25d46ff66f85f4bcc9b8909487680126ff9b791987312d"
+                }
+              },
+              {
+                "redacted": true,
+                "characters": 13,
+                "sha256": {
+                  "redacted": true,
+                  "characters": 64,
+                  "sha256": "373dc8cd9f02120c9267bfd6835aaaab68414bbdf607aafff01dd84e58c1226e"
+                }
+              }
+            ],
+            [
+              {
+                "redacted": true,
+                "characters": 7,
+                "sha256": {
+                  "redacted": true,
+                  "characters": 64,
+                  "sha256": "e42b72b2fccf511e7d39101c0c6b47b876e939a0825b23badc8aa411b7e4875e"
+                }
+              },
+              {
+                "redacted": true,
+                "characters": 13,
+                "sha256": {
+                  "redacted": true,
+                  "characters": 64,
+                  "sha256": "373dc8cd9f02120c9267bfd6835aaaab68414bbdf607aafff01dd84e58c1226e"
+                }
+              }
+            ]
+          ],
+          "aggregation": {
+            "redacted": true,
+            "characters": 12,
+            "sha256": {
+              "redacted": true,
+              "characters": 64,
+              "sha256": "0c63b9c12324f27ab44580abf3381f96dc27fc22224e7b4449b5594b21ce608f"
+            }
+          },
+          "momentum": {
+            "redacted": true,
+            "characters": 0,
+            "sha256": {
+              "redacted": true,
+              "characters": 64,
+              "sha256": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": {
+        "redacted": true,
+        "characters": 6,
+        "sha256": {
+          "redacted": true,
+          "characters": 64,
+          "sha256": "8e12f709954ef4bf5dab83a9cc3cdec217a45099d491ad1f3367874321b2e55e"
+        }
+      },
+      "task": {
+        "redacted": true,
+        "characters": 58,
+        "sha256": {
+          "redacted": true,
+          "characters": 64,
+          "sha256": "7b3c338c576c16a816331fc144e753be940623d49c311f4d19667f3202ac4c8d"
+        }
+      },
+      "nodes": {
+        "verify_a": {
+          "prompt": {
+            "redacted": true,
+            "characters": 53,
+            "sha256": {
+              "redacted": true,
+              "characters": 64,
+              "sha256": "c54a2c82b4324c0f877916546419abe32cc9c014a260e3f884020bf21350b913"
+            }
+          }
+        },
+        "verify_b": {
+          "prompt": {
+            "redacted": true,
+            "characters": 54,
+            "sha256": {
+              "redacted": true,
+              "characters": 64,
+              "sha256": "a52be30ec62512f7d2a4222937b0e0bfc60e8d05a7f94b9816b3fa0f673f9d7e"
+            }
+          }
+        },
+        "verify_summary": {
+          "prompt": {
+            "redacted": true,
+            "characters": 45,
+            "sha256": {
+              "redacted": true,
+              "characters": 64,
+              "sha256": "cb43aae69c694362c2bd54957d899af92428fe9b5200df6f04f04e210ac7e163"
+            }
+          }
+        }
+      },
+      "teams": {
+        "verify_single": {
+          "nodes": [
+            {
+              "redacted": true,
+              "characters": 8,
+              "sha256": {
+                "redacted": true,
+                "characters": 64,
+                "sha256": "cdd61d5467f701f1cbc2ea55a3f2b54c0ef2935542005f0154b66ea113404048"
+              }
+            }
+          ],
+          "edges": [],
+          "aggregation": {
+            "redacted": true,
+            "characters": 8,
+            "sha256": {
+              "redacted": true,
+              "characters": 64,
+              "sha256": "8adcd90a211a120ac3133c510e4b9af23721d767619bed72541d7b58e8e70279"
+            }
+          },
+          "momentum": {
+            "redacted": true,
+            "characters": 0,
+            "sha256": {
+              "redacted": true,
+              "characters": 64,
+              "sha256": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
+            }
+          }
+        },
+        "verify_review": {
+          "nodes": [
+            {
+              "redacted": true,
+              "characters": 8,
+              "sha256": {
+                "redacted": true,
+                "characters": 64,
+                "sha256": "cdd61d5467f701f1cbc2ea55a3f2b54c0ef2935542005f0154b66ea113404048"
+              }
+            },
+            {
+              "redacted": true,
+              "characters": 8,
+              "sha256": {
+                "redacted": true,
+                "characters": 64,
+                "sha256": "00ed3887d13592f80982e67ae2d36c0ae3ecc963ed26d60f79951b304efa0e80"
+              }
+            },
+            {
+              "redacted": true,
+              "characters": 14,
+              "sha256": {
+                "redacted": true,
+                "characters": 64,
+                "sha256": "d1b261e71af04daba7862cdcbd57d2d93873c067b601f511bf2efcf21e38a10e"
+              }
+            }
+          ],
+          "edges": [
+            [
+              {
+                "redacted": true,
+                "characters": 8,
+                "sha256": {
+                  "redacted": true,
+                  "characters": 64,
+                  "sha256": "cdd61d5467f701f1cbc2ea55a3f2b54c0ef2935542005f0154b66ea113404048"
+                }
+              },
+              {
+                "redacted": true,
+                "characters": 8,
+                "sha256": {
+                  "redacted": true,
+                  "characters": 64,
+                  "sha256": "00ed3887d13592f80982e67ae2d36c0ae3ecc963ed26d60f79951b304efa0e80"
+                }
+              }
+            ],
+            [
+              {
+                "redacted": true,
+                "characters": 8,
+                "sha256": {
+                  "redacted": true,
+                  "characters": 64,
+                  "sha256": "cdd61d5467f701f1cbc2ea55a3f2b54c0ef2935542005f0154b66ea113404048"
+                }
+              },
+              {
+                "redacted": true,
+                "characters": 14,
+                "sha256": {
+                  "redacted": true,
+                  "characters": 64,
+                  "sha256": "d1b261e71af04daba7862cdcbd57d2d93873c067b601f511bf2efcf21e38a10e"
+                }
+              }
+            ],
+            [
+              {
+                "redacted": true,
+                "characters": 8,
+                "sha256": {
+                  "redacted": true,
+                  "characters": 64,
+                  "sha256": "00ed3887d13592f80982e67ae2d36c0ae3ecc963ed26d60f79951b304efa0e80"
+                }
+              },
+              {
+                "redacted": true,
+                "characters": 14,
+                "sha256": {
+                  "redacted": true,
+                  "characters": 64,
+                  "sha256": "d1b261e71af04daba7862cdcbd57d2d93873c067b601f511bf2efcf21e38a10e"
+                }
+              }
+            ]
+          ],
+          "aggregation": {
+            "redacted": true,
+            "characters": 12,
+            "sha256": {
+              "redacted": true,
+              "characters": 64,
+              "sha256": "0c63b9c12324f27ab44580abf3381f96dc27fc22224e7b4449b5594b21ce608f"
+            }
+          },
+          "momentum": {
+            "redacted": true,
+            "characters": 0,
+            "sha256": {
+              "redacted": true,
+              "characters": 64,
+              "sha256": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

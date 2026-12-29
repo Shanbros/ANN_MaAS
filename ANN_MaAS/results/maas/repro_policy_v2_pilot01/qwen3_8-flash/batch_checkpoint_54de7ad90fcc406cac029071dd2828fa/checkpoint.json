@@ -1,0 +1,70 @@
+{
+  "controller_identity": {
+    "encoder": {
+      "model": "references\\models\\all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "dimension": 384,
+      "local_files_sha256": "ef48a353b473d18ce459dca015db486295f5d544ea504186ac97586bfb7b6b10"
+    },
+    "input_dim": 384,
+    "hidden_dim": 32,
+    "num_layers": 4,
+    "seed": 42,
+    "threshold": 0.3,
+    "policy_score": "ordered_without_replacement_v2"
+  },
+  "optimizer_state": {
+    "0": {},
+    "1": {},
+    "2": {},
+    "3": {},
+    "4": {},
+    "5": {},
+    "6": {},
+    "7": {},
+    "8": {},
+    "9": {},
+    "10": {},
+    "11": {}
+  },
+  "param_groups": [
+    {
+      "lr": 0.01,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0,
+      "amsgrad": false,
+      "maximize": false,
+      "foreach": null,
+      "capturable": false,
+      "differentiable": false,
+      "fused": null,
+      "decoupled_weight_decay": false,
+      "params": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ],
+  "files": {
+    "controller.safetensors": "d26d17a4a606c2f83a59f1573e817186dedf330ab05eaef2656c4b42cccf6f3e",
+    "optimizer.safetensors": "c51bb1307176b5f36bc7634c8f9148ef4dfec1d96d793ff5da88fc7a0ffacf73"
+  }
+}

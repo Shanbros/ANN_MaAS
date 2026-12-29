@@ -1,0 +1,52 @@
+{
+  "model": "deepseek-v4.1-flash",
+  "endpoint": "https://ws-6xdmqut5sijr7wlm.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+  "credential_variable": "LLM_API_KEY_2",
+  "stages": [
+    {
+      "stage": "momentum",
+      "status": "ok",
+      "response_keys": [
+        "momentum"
+      ],
+      "response_shape": {
+        "type": "object",
+        "fields": {
+          "momentum": {
+            "type": "str"
+          }
+        }
+      },
+      "prompt_sha256": "aaa943377183f060812ab2bbbfb208858ea065a658837db581849d4fd99895ee"
+    },
+    {
+      "stage": "format_validate",
+      "status": "schema_invalid",
+      "response_keys": [
+        "reason",
+        "valid"
+      ],
+      "response_shape": {
+        "type": "object",
+        "fields": {
+          "reason": {
+            "type": "str"
+          },
+          "valid": {
+            "type": "bool"
+          }
+        }
+      },
+      "prompt_sha256": "507925e3fe3a6982d04dfbf2faac674522d581ade6506c8b401ec51ce8fe92a3",
+      "reason": "format_rejected"
+    }
+  ],
+  "all_stages_passed": false,
+  "usage": {
+    "requests": 2,
+    "prompt_tokens": 146,
+    "completion_tokens": 43,
+    "estimated_cost_cny": 0.0006360000000000001
+  },
+  "smoke_cap_cny": 0.5
+}

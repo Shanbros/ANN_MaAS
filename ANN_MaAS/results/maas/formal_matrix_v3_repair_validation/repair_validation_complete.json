@@ -1,0 +1,62 @@
+{
+  "status": "repair_validation_complete_only",
+  "conditions": [
+    {
+      "model": "qwen3_7-plus",
+      "condition": "single_model",
+      "controller_updates": 0,
+      "frozen_state_sha256": "afca3faeb754d4d29b1d6fbdb290ccccdabc093da1341bcf316052bf4b2efe9e"
+    },
+    {
+      "model": "qwen3_7-plus",
+      "condition": "vanilla",
+      "controller_updates": 0,
+      "frozen_state_sha256": "afca3faeb754d4d29b1d6fbdb290ccccdabc093da1341bcf316052bf4b2efe9e"
+    },
+    {
+      "model": "qwen3_7-plus",
+      "condition": "maas_frozen_pi",
+      "controller_updates": 0,
+      "frozen_state_sha256": "afca3faeb754d4d29b1d6fbdb290ccccdabc093da1341bcf316052bf4b2efe9e"
+    },
+    {
+      "model": "qwen3_7-plus",
+      "condition": "maas_style",
+      "controller_updates": 10,
+      "frozen_state_sha256": "60898c787df1f794752a764d58fee4d74715ac10eff5ef47f14d2b981ba1ff3d"
+    },
+    {
+      "model": "qwen3_8-flash",
+      "condition": "single_model",
+      "controller_updates": 0,
+      "frozen_state_sha256": "afca3faeb754d4d29b1d6fbdb290ccccdabc093da1341bcf316052bf4b2efe9e"
+    },
+    {
+      "model": "qwen3_8-flash",
+      "condition": "vanilla",
+      "controller_updates": 0,
+      "frozen_state_sha256": "afca3faeb754d4d29b1d6fbdb290ccccdabc093da1341bcf316052bf4b2efe9e"
+    },
+    {
+      "model": "qwen3_8-flash",
+      "condition": "maas_frozen_pi",
+      "controller_updates": 0,
+      "frozen_state_sha256": "afca3faeb754d4d29b1d6fbdb290ccccdabc093da1341bcf316052bf4b2efe9e"
+    },
+    {
+      "model": "qwen3_8-flash",
+      "condition": "maas_style",
+      "controller_updates": 10,
+      "frozen_state_sha256": "88190957941ca24cda1236cdd08d6b57618be9fff1423ced58bd7ff57b15e897"
+    }
+  ],
+  "usage": {
+    "requests": 364,
+    "prompt_tokens": 65917,
+    "completion_tokens": 2502,
+    "estimated_cost_cny": 0.104463
+  },
+  "heldout_targets_loaded": false,
+  "heldout_evaluation_started": false,
+  "purpose": "verify repaired train/validation runner only; not a formal accuracy result"
+}

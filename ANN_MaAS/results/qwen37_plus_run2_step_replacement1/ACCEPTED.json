@@ -1,0 +1,9 @@
+{
+  "status": "full_coverage_replacement",
+  "status_counts": {
+    "retry_exhausted": 138,
+    "ok": 46
+  },
+  "supersedes": "results/qwen37_plus_paper_run2/step_by_step.jsonl",
+  "budget_semantics": "fresh usage journal; historical usage preserved"
+}

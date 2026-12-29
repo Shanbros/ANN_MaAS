@@ -1,0 +1,45 @@
+{
+  "condition": {
+    "redacted": true,
+    "characters": 13,
+    "sha256": {
+      "redacted": true,
+      "characters": 64,
+      "sha256": "ae883943c4208247bcf9e44696b47f1e4764a1c160dff9fa675aa72b0ebe22ff"
+    }
+  },
+  "initial_state_sha256": {
+    "redacted": true,
+    "characters": 64,
+    "sha256": {
+      "redacted": true,
+      "characters": 64,
+      "sha256": "7588647c97d2109f947c07c8b466c30a9a6fcee4b9452322468ca93d7b143f0f"
+    }
+  },
+  "dataset_record_count": 110,
+  "max_updates": 5,
+  "block_size": 8,
+  "stage_output_caps": {
+    "select_team": 512,
+    "execute_team": 2048,
+    "aggregate": 1024,
+    "global_gradient": 1024,
+    "local_gradient": 1024,
+    "momentum": 512,
+    "patch": 2048,
+    "format_validate": 512,
+    "validation_agent": 512,
+    "repair_json": 512,
+    "*": 512
+  },
+  "code_sha256": {
+    "redacted": true,
+    "characters": 64,
+    "sha256": {
+      "redacted": true,
+      "characters": 64,
+      "sha256": "4fc6a1487db5a72f531a689f08347707f6f1d66fafc6c7af9284fdfd654a6460"
+    }
+  }
+}

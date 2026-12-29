@@ -1,0 +1,37 @@
+{
+  "status": "offline_neural_smoke_passed",
+  "api_requests": 0,
+  "dataset_access": false,
+  "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "controller": {
+    "encoder": {
+      "model": "references\\models\\all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "dimension": 384,
+      "local_files_sha256": "ef48a353b473d18ce459dca015db486295f5d544ea504186ac97586bfb7b6b10"
+    },
+    "input_dim": 384,
+    "hidden_dim": 32,
+    "num_layers": 4,
+    "seed": 42,
+    "threshold": 0.3,
+    "first_layer_penalty": -1.5
+  },
+  "training_loss": 11.490504264831543,
+  "validation_completed": 1,
+  "checkpoint_roundtrip": true,
+  "simulated_calls": 8,
+  "reference_commit": "987f3c1bc9a96e844fe090db3791446e3ef0f5c7",
+  "deviations": [
+    "arithmetic-only Programmer, no arbitrary Python execution",
+    "structured JSON operator transport",
+    "gradient detach bug corrected"
+  ],
+  "code_hashes": {
+    "src/maas_neural.py": "0fb043b9082e7f602b8aae888f94faed203770aa9aa799f8ce5c70d56a086911",
+    "src/maas_paper_workflow.py": "c87bf8787a3e22bca22a0403c2329969c7e912653d28d4036b34dc5c1d740f69",
+    "src/maas_arithmetic.py": "c3a007efe8a32e340d54b98d10f6427357a563e27a77522c58f31b7156c8b13b",
+    "src/maas_reference_prompts.py": "c2e03f38ed1d30fc88b9d15cc6c1ae572f5faa4b223ec9a055ae61de61bc4938",
+    "src/maas_neural_checkpoint.py": "4860eee1fa6bb281892d1fb9eecf382a584b3609bcfb353b99f6ca01f9a1613f"
+  }
+}

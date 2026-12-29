@@ -1,0 +1,442 @@
+{
+  "rows": [
+    {
+      "id": "1dce9ee55f6ab975c5787cc7a740a5161d5abc237641ad25fb04527d48886290",
+      "answer": "9810511",
+      "routes": [
+        [
+          "Generate"
+        ]
+      ],
+      "status": "incorrect",
+      "calls": 2
+    },
+    {
+      "id": "dccf016dfe8365f7b2e014ffff2cc6cbc64de4e4bb9ab008844d7d0e1ed16f30",
+      "answer": "228137610",
+      "routes": [
+        [
+          "Generate"
+        ]
+      ],
+      "status": "correct",
+      "calls": 2
+    },
+    {
+      "id": "b5b00a6b9a25bee0a4207f1fa68f2189b327fd8af4883b7bcc1e6cde16f8f7be",
+      "status": "invalid",
+      "error": "OperatorContractError",
+      "calls": 1
+    },
+    {
+      "id": "8aa6b3af359d42bebaf302332987a6d393c9ed901c958e9fc48540c07e76f4da",
+      "answer": "9264234",
+      "routes": [
+        [
+          "Generate"
+        ]
+      ],
+      "status": "correct",
+      "calls": 2
+    },
+    {
+      "id": "5eef63aee8639040452671b119306ca5bf70524481c3a34e4c54b1c3e327fca1",
+      "answer": "24",
+      "routes": [
+        [
+          "Generate"
+        ],
+        [
+          "GenerateCoT",
+          "EarlyStop"
+        ]
+      ],
+      "status": "correct",
+      "calls": 4
+    },
+    {
+      "id": "a0ae612873d38d6e631073084e209b99044741dc06a490f88920237bfc4b8605",
+      "answer": "3000",
+      "routes": [
+        [
+          "Generate",
+          "ScEnsemble"
+        ],
+        [
+          "Programmer",
+          "Generate",
+          "SelfRefine"
+        ],
+        [
+          "SelfRefine",
+          "Generate",
+          "GenerateCoT"
+        ],
+        [
+          "MultiGenerateCoT",
+          "GenerateCoT",
+          "Generate"
+        ]
+      ],
+      "status": "correct",
+      "calls": 6
+    },
+    {
+      "id": "7d1adcddf4102bc357c116a134ef4d901bc99c664aa08a58c7c1dff359b1cd91",
+      "answer": "3055338",
+      "routes": [
+        [
+          "Generate"
+        ]
+      ],
+      "status": "correct",
+      "calls": 2
+    },
+    {
+      "id": "c8d156f7f73a0ff40592ef0a655a7a006c7ef1ce6bff48fa6ba95844d891b024",
+      "answer": "17220228",
+      "routes": [
+        [
+          "MultiGenerateCoT",
+          "Programmer"
+        ],
+        [
+          "GenerateCoT",
+          "Programmer",
+          "EarlyStop"
+        ]
+      ],
+      "status": "correct",
+      "calls": 6
+    },
+    {
+      "id": "4260fb67c1fa89b73584cac9dad0ffc6ba6366e48c635b250c8152f212d8c3d8",
+      "answer": "53",
+      "routes": [
+        [
+          "Generate"
+        ]
+      ],
+      "status": "correct",
+      "calls": 2
+    },
+    {
+      "id": "d458d13913f72049e0a432d2c5b6412639ef6609a5d9ccebe0995be35306e4f9",
+      "status": "invalid",
+      "error": "OperatorContractError",
+      "calls": 1
+    },
+    {
+      "id": "d0368249ca89d75872532d548640cd792c2fc31e1b17281219208bab20d3eed5",
+      "answer": "37457243",
+      "routes": [
+        [
+          "Generate"
+        ]
+      ],
+      "status": "correct",
+      "calls": 2
+    },
+    {
+      "id": "9fab1c56dbe4122bc803bdff2ce5237ca588def8383ff9f6f086f954855343e4",
+      "answer": "145660440",
+      "routes": [
+        [
+          "Generate",
+          "Programmer"
+        ],
+        [
+          "GenerateCoT",
+          "MultiGenerateCoT"
+        ],
+        [
+          "GenerateCoT",
+          "Generate",
+          "MultiGenerateCoT"
+        ],
+        [
+          "Generate",
+          "MultiGenerateCoT",
+          "ScEnsemble"
+        ]
+      ],
+      "status": "correct",
+      "calls": 6
+    },
+    {
+      "id": "f0c2ba0b47d7fffd8e7e508fa90b60ad106a4a0fec056fab1601a08d579eb180",
+      "answer": "448",
+      "routes": [
+        [
+          "Generate",
+          "Programmer"
+        ],
+        [
+          "Generate",
+          "MultiGenerateCoT",
+          "SelfRefine"
+        ],
+        [
+          "MultiGenerateCoT",
+          "GenerateCoT"
+        ],
+        [
+          "Generate",
+          "MultiGenerateCoT",
+          "EarlyStop"
+        ]
+      ],
+      "status": "correct",
+      "calls": 6
+    },
+    {
+      "id": "060edd899f95d83128cf6cce2fa88efef880218af000684c6ba710fff535034e",
+      "answer": "12",
+      "routes": [
+        [
+          "MultiGenerateCoT",
+          "SelfRefine",
+          "GenerateCoT"
+        ],
+        [
+          "MultiGenerateCoT",
+          "GenerateCoT"
+        ],
+        [
+          "Generate",
+          "EarlyStop",
+          "GenerateCoT"
+        ]
+      ],
+      "status": "correct",
+      "calls": 6
+    },
+    {
+      "id": "bd9a6149119d8b91f352e2cc2ef40ed7f3afe1f1306923b8e51f90c41a94845e",
+      "answer": "5742539",
+      "routes": [
+        [
+          "GenerateCoT",
+          "SelfRefine",
+          "ScEnsemble"
+        ],
+        [
+          "MultiGenerateCoT",
+          "GenerateCoT"
+        ],
+        [
+          "Generate",
+          "Programmer",
+          "SelfRefine"
+        ],
+        [
+          "Programmer",
+          "Generate",
+          "ScEnsemble"
+        ]
+      ],
+      "status": "correct",
+      "calls": 5
+    },
+    {
+      "id": "cca196cb4d233bef6fcdeb21730caed8dac87bb11896d13e0a2e9f99d2463823",
+      "answer": "-707083",
+      "routes": [
+        [
+          "Generate"
+        ]
+      ],
+      "status": "correct",
+      "calls": 2
+    },
+    {
+      "id": "6fc1df0c7c5ea194f5691876a26573df8a602e869b11aca58e2160193cb19f3b",
+      "answer": "4064050",
+      "routes": [
+        [
+          "Generate"
+        ]
+      ],
+      "status": "correct",
+      "calls": 2
+    },
+    {
+      "id": "7c21a51741bab2c74a151a29e028fc4945240d0c52977a754092717271b0378d",
+      "answer": "225514250",
+      "routes": [
+        [
+          "Generate"
+        ]
+      ],
+      "status": "correct",
+      "calls": 2
+    },
+    {
+      "id": "abc8b9446ac06c3eb7348624691e59774f0edd4772d4f07971d8972d21ae4908",
+      "answer": "2520362880",
+      "routes": [
+        [
+          "MultiGenerateCoT",
+          "SelfRefine",
+          "Programmer"
+        ],
+        [
+          "SelfRefine",
+          "EarlyStop",
+          "Generate"
+        ]
+      ],
+      "status": "correct",
+      "calls": 6
+    },
+    {
+      "id": "fafdf864c0c3d895b901784200bc1826986c9d092b3af02880aeb4758432d9be",
+      "answer": "19776716",
+      "routes": [
+        [
+          "MultiGenerateCoT",
+          "Programmer",
+          "Generate"
+        ],
+        [
+          "MultiGenerateCoT",
+          "EarlyStop"
+        ]
+      ],
+      "status": "correct",
+      "calls": 6
+    },
+    {
+      "id": "d50f7ea0b54ea1c1bbd604c773349c89536a1abf7743acc88aa3e8c3ff8bd061",
+      "answer": "27284922",
+      "routes": [
+        [
+          "GenerateCoT",
+          "SelfRefine",
+          "ScEnsemble"
+        ],
+        [
+          "ScEnsemble",
+          "Programmer",
+          "EarlyStop"
+        ]
+      ],
+      "status": "correct",
+      "calls": 6
+    },
+    {
+      "id": "056ad2809246064d2b9d9abdd3972cea5e865b87c43dc2ad7803322ba7ef73b7",
+      "answer": "1278902",
+      "routes": [
+        [
+          "Generate"
+        ]
+      ],
+      "status": "correct",
+      "calls": 2
+    },
+    {
+      "id": "488aa286b6b6cddbdb001031732f99ca7f2b6ea5977e3ee2e161ab52382e002b",
+      "answer": "43200",
+      "routes": [
+        [
+          "Generate"
+        ]
+      ],
+      "status": "correct",
+      "calls": 2
+    },
+    {
+      "id": "d362889745c00cc131020ce61c3cc48a6b09d9d48f6750d903ef1409d29d9950",
+      "answer": "36.36363636363637",
+      "routes": [
+        [
+          "GenerateCoT",
+          "Programmer",
+          "ScEnsemble"
+        ],
+        [
+          "Generate",
+          "EarlyStop",
+          "MultiGenerateCoT"
+        ]
+      ],
+      "status": "incorrect",
+      "calls": 5
+    },
+    {
+      "id": "7154948314e37b0771942c03a295ba5f7de9f1f0c18e9c0875614674240c5dd5",
+      "answer": "9305293",
+      "routes": [
+        [
+          "Generate",
+          "SelfRefine",
+          "Programmer"
+        ],
+        [
+          "Programmer",
+          "GenerateCoT"
+        ],
+        [
+          "ScEnsemble",
+          "Programmer",
+          "EarlyStop"
+        ]
+      ],
+      "status": "correct",
+      "calls": 6
+    },
+    {
+      "id": "896c9d2f348ae1b7d832fcc5f58afcfb570e9cbdfb242d793977b3d6c82cda5d",
+      "answer": "4",
+      "routes": [
+        [
+          "Generate"
+        ]
+      ],
+      "status": "correct",
+      "calls": 2
+    },
+    {
+      "id": "9aaa8454d06a1d71caecffdb643af5dcd1f7fe6b349ff928cfe4f4652d22bf2d",
+      "answer": "-5420616",
+      "routes": [
+        [
+          "MultiGenerateCoT",
+          "ScEnsemble",
+          "GenerateCoT"
+        ],
+        [
+          "Generate",
+          "MultiGenerateCoT",
+          "GenerateCoT"
+        ],
+        [
+          "Programmer",
+          "EarlyStop",
+          "Generate"
+        ]
+      ],
+      "status": "correct",
+      "calls": 6
+    },
+    {
+      "id": "db359e68508c3066a1c464a0176c1285ef8c78c107755bc988e79e3c47b634aa",
+      "answer": "65934258",
+      "routes": [
+        [
+          "Generate"
+        ]
+      ],
+      "status": "correct",
+      "calls": 2
+    }
+  ],
+  "usage": {
+    "requests": 102,
+    "prompt_tokens": 107009,
+    "completion_tokens": 41664,
+    "estimated_cost_cny": 0.1047297999999999
+  },
+  "denominator": 50
+}

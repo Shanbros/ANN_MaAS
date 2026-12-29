@@ -1,0 +1,148 @@
+{
+  "layers": [
+    {
+      "name": "plan",
+      "task": "Decompose the question into a short solution plan.",
+      "nodes": {
+        "plan_a": {
+          "prompt": "Plan the task carefully and show concise reasoning."
+        },
+        "plan_b": {
+          "prompt": "Independently review upstream work and correct errors."
+        },
+        "plan_summary": {
+          "prompt": "Synthesize team outputs for the plan layer."
+        }
+      },
+      "teams": {
+        "plan_single": {
+          "nodes": [
+            "plan_a"
+          ],
+          "edges": [],
+          "aggregation": "identity",
+          "momentum": ""
+        },
+        "plan_review": {
+          "nodes": [
+            "plan_a",
+            "plan_b",
+            "plan_summary"
+          ],
+          "edges": [
+            [
+              "plan_a",
+              "plan_b"
+            ],
+            [
+              "plan_a",
+              "plan_summary"
+            ],
+            [
+              "plan_b",
+              "plan_summary"
+            ]
+          ],
+          "aggregation": "summary_node",
+          "momentum": ""
+        }
+      }
+    },
+    {
+      "name": "solve",
+      "task": "Solve the planned subproblem and derive a candidate answer.",
+      "nodes": {
+        "solve_a": {
+          "prompt": "Solve the task carefully and show concise reasoning."
+        },
+        "solve_b": {
+          "prompt": "Independently review upstream work and correct errors."
+        },
+        "solve_summary": {
+          "prompt": "Synthesize team outputs for the solve layer."
+        }
+      },
+      "teams": {
+        "solve_single": {
+          "nodes": [
+            "solve_a"
+          ],
+          "edges": [],
+          "aggregation": "identity",
+          "momentum": ""
+        },
+        "solve_review": {
+          "nodes": [
+            "solve_a",
+            "solve_b",
+            "solve_summary"
+          ],
+          "edges": [
+            [
+              "solve_a",
+              "solve_b"
+            ],
+            [
+              "solve_a",
+              "solve_summary"
+            ],
+            [
+              "solve_b",
+              "solve_summary"
+            ]
+          ],
+          "aggregation": "summary_node",
+          "momentum": ""
+        }
+      }
+    },
+    {
+      "name": "verify",
+      "task": "Check the derivation and provide the final numeric answer.",
+      "nodes": {
+        "verify_a": {
+          "prompt": "Verify the task carefully and show concise reasoning."
+        },
+        "verify_b": {
+          "prompt": "Independently review upstream work and correct errors."
+        },
+        "verify_summary": {
+          "prompt": "Synthesize team outputs for the verify layer."
+        }
+      },
+      "teams": {
+        "verify_single": {
+          "nodes": [
+            "verify_a"
+          ],
+          "edges": [],
+          "aggregation": "identity",
+          "momentum": ""
+        },
+        "verify_review": {
+          "nodes": [
+            "verify_a",
+            "verify_b",
+            "verify_summary"
+          ],
+          "edges": [
+            [
+              "verify_a",
+              "verify_b"
+            ],
+            [
+              "verify_a",
+              "verify_summary"
+            ],
+            [
+              "verify_b",
+              "verify_summary"
+            ]
+          ],
+          "aggregation": "summary_node",
+          "momentum": ""
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "protocol": "hard-flash35-vanilla-misses-v1",
+  "runtime_version": 1,
+  "dataset": "gsm-hard-integer-dev",
+  "split_digest": "cecbc5080cceb5d8d7a5c47200cc4f209361f7b6612830d4eb12e01936379076",
+  "scorer": "exact-integer-v1",
+  "provider": "qwen_plus",
+  "mode": "live",
+  "source_manifest_digest": "6cc2f213dfb3d6a0f7b0cac0661971c8c4460b8dd74e63bbe8b74fa0510051db",
+  "gate": {
+    "complete_coverage": true,
+    "minimum_gain": 1
+  },
+  "max_attempts_per_layer": 3,
+  "pool_capacity": 3,
+  "model": "qwen3.5-flash",
+  "model_configuration_fingerprint": "7ddba975449733b84b91c1a81a646ff668097074d6c0c3d997094d6aff964f0e",
+  "transport": "live",
+  "experiment_arm": "maas",
+  "run_id": "hard_flash35_vanilla_misses01-maas",
+  "seed": 42,
+  "max_requests": 48,
+  "max_cny": 15.0,
+  "ids": [
+    "1dce9ee55f6ab975c5787cc7a740a5161d5abc237641ad25fb04527d48886290",
+    "b5b00a6b9a25bee0a4207f1fa68f2189b327fd8af4883b7bcc1e6cde16f8f7be",
+    "8e0bbe2fe44de9b7f9baa4aa2f84010a6ffd2504071519ca82de4bdbfe6391a3",
+    "f16b2f0f58eb89da301100c636b4b70b478a748f4f6bd232cf62f7cdc798d800",
+    "9275d0f05d3f836c4215fb51f827bac6f4e4598f2e2f9700daf469ffa9ccf572",
+    "d4ca3a23f0862974873ec1055f47d37fc5b61e2154cff053b079351704731899",
+    "f592e2d50986bf56626de5703c8fa1c202fccb41e4d3f2b54692206f583c0085",
+    "bcdc4bc7819168d4d9c5f1d7237233eae7643c8bf7d48d678f61bfaf6c79c631"
+  ],
+  "source_rows": [
+    1149,
+    1315,
+    966,
+    53,
+    1245,
+    1180,
+    1053,
+    861
+  ],
+  "selection": "vanilla_incorrect",
+  "baseline_positions": [
+    1,
+    3,
+    29,
+    34,
+    37,
+    45,
+    46,
+    48
+  ],
+  "workflow_hash": "24c86387aa41a03ded148c655ae2fd3f0614dbe5f7ad18c5a9fdcf6cf6155c93"
+}

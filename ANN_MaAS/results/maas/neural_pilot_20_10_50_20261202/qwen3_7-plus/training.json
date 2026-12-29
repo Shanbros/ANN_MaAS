@@ -1,0 +1,27 @@
+[
+  {
+    "status": "batch_error",
+    "start": 0,
+    "error_type": "JSONDecodeError"
+  },
+  {
+    "status": "batch_error",
+    "start": 4,
+    "error_type": "KeyError"
+  },
+  {
+    "status": "batch_error",
+    "start": 8,
+    "error_type": "ValueError"
+  },
+  {
+    "status": "batch_error",
+    "start": 12,
+    "error_type": "JSONDecodeError"
+  },
+  {
+    "status": "batch_error",
+    "start": 16,
+    "error_type": "JSONDecodeError"
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "scores": {
+    "number_theory": {
+      "correct": 8,
+      "valid": 8,
+      "missing": 0
+    },
+    "counting_and_probability": {
+      "correct": 7,
+      "valid": 7,
+      "missing": 1
+    },
+    "intermediate_algebra": {
+      "correct": 8,
+      "valid": 8,
+      "missing": 0
+    },
+    "geometry": {
+      "correct": 8,
+      "valid": 8,
+      "missing": 0
+    },
+    "precalculus": {
+      "correct": 8,
+      "valid": 8,
+      "missing": 0
+    }
+  },
+  "selected": [],
+  "usage": {
+    "requests": 16,
+    "prompt_tokens": 2224,
+    "completion_tokens": 39827,
+    "estimated_cost_cny": 0.323064
+  }
+}

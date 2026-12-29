@@ -1,0 +1,46 @@
+{
+  "status": "ended",
+  "condition": "vanilla_fixed",
+  "test_total": 50,
+  "test_completed": 50,
+  "test_correct": 48,
+  "accuracy": 0.96,
+  "proposals": 0,
+  "accepted": 0,
+  "initial_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+  "frozen_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+  "test_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+  "usage_by_stage": {
+    "execute_team": {
+      "requests": 150,
+      "prompt_tokens": 74015,
+      "completion_tokens": 22110,
+      "estimated_cost_cny": 0.3249100000000002,
+      "statuses": {
+        "ok": 150
+      },
+      "finish_reasons": {
+        "stop": 150
+      }
+    },
+    "aggregate": {
+      "requests": 150,
+      "prompt_tokens": 52259,
+      "completion_tokens": 20859,
+      "estimated_cost_cny": 0.27138999999999996,
+      "statuses": {
+        "ok": 150
+      },
+      "finish_reasons": {
+        "stop": 150
+      }
+    }
+  },
+  "dataset_record_count": 110,
+  "usage": {
+    "requests": 300,
+    "prompt_tokens": 126274,
+    "completion_tokens": 42969,
+    "estimated_cost_cny": 0.5963
+  }
+}

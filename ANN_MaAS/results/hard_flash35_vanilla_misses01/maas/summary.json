@@ -1,0 +1,32 @@
+{
+  "rows": [
+    {
+      "id": "1dce9ee55f6ab975c5787cc7a740a5161d5abc237641ad25fb04527d48886290",
+      "answer": "9810511",
+      "routes": [
+        [
+          "Generate"
+        ]
+      ],
+      "status": "incorrect",
+      "diagnostics": [
+        {
+          "operator": "Programmer",
+          "reason": "restricted_program_rejected"
+        },
+        {
+          "operator": "Programmer",
+          "reason": "prior_candidate_fallback"
+        }
+      ],
+      "calls": 2
+    }
+  ],
+  "usage": {
+    "requests": 2,
+    "prompt_tokens": 1993,
+    "completion_tokens": 1103,
+    "estimated_cost_cny": 0.0026046000000000003
+  },
+  "denominator": 8
+}

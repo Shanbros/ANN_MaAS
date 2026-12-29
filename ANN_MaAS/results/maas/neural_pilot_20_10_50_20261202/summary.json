@@ -1,0 +1,46 @@
+{
+  "status": "revealed",
+  "manifest_sha256": "0290243ed9ed9e1a1c36971d67993370d39f42e9827d9ad00d3a083ca4ced514",
+  "aggregates": {
+    "qwen3.7-plus": {
+      "total": 50,
+      "completed": 0,
+      "correct": 0,
+      "status_counts": {
+        "error": 50
+      },
+      "tuner": {
+        "status": "error",
+        "error_type": "JSONDecodeError"
+      },
+      "accuracy": 0.0
+    },
+    "qwen3.8-flash": {
+      "total": 50,
+      "completed": 17,
+      "correct": 17,
+      "status_counts": {
+        "ok": 17,
+        "error": 33
+      },
+      "tuner": {
+        "status": "error",
+        "error_type": "JSONDecodeError"
+      },
+      "accuracy": 0.34
+    }
+  },
+  "usage": {
+    "requests": 112,
+    "prompt_tokens": 62541,
+    "completion_tokens": 38903,
+    "estimated_cost_cny": 0.3530981000000002
+  },
+  "limitations": [
+    "single training pass",
+    "one post-training Tuner proposal",
+    "new heldout differs from historical 200",
+    "restricted arithmetic Programmer",
+    "not a paper score replication ratio"
+  ]
+}

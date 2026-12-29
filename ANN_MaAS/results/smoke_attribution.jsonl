@@ -1,0 +1,1 @@
+{"question_id": "4dbedc5e1a0205e14b7ff3ba89bce3060dab15d0ada3b7e1351a6f2aa8287aec", "strategy": "all_at_once", "status": "ok", "prediction": {"agent": "Verification_Expert", "step": 1}, "prompt_tokens_estimate": 1442, "timestamp_utc": "2026-11-11T09:48:30.766197+00:00"}

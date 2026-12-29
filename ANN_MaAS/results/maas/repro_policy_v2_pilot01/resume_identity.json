@@ -1,0 +1,15 @@
+{
+  "manifest_sha256": "d157b8b170b8ad3660d7a2df396558ed61ebafb47b6b75c1630c4e28f227cf23",
+  "code_hashes": {
+    "scripts/run_maas_neural_pilot.py": "e7d2266d384d1aaad85e736344575240f6ed265fed9a0a574ef401572c79d385",
+    "src/maas_paper_workflow.py": "793944232d21d619e3425a72ef37c3946c6e0c6b006ba103dee5587c78bfe378",
+    "src/maas_neural.py": "a9c54bd4b33d50439b122da5cd2369052dfbf5b776c4ec64a9a2cdbb17f5615f",
+    "src/maas_neural_checkpoint.py": "4860eee1fa6bb281892d1fb9eecf382a584b3609bcfb353b99f6ca01f9a1613f",
+    "src/maas_reference_prompts.py": "a41b06ed705dda00e4833a1a28728794fcdc6198cbbe3ca9d6331d526439d22f",
+    "src/maas_arithmetic.py": "c3a007efe8a32e340d54b98d10f6427357a563e27a77522c58f31b7156c8b13b",
+    "src/api_adapter.py": "4c7f68bcd475f8e2cde65a9ecb3434ee8bd524ff32648e05a9d219f4b321e0dd"
+  },
+  "transport_retries": 6,
+  "max_cost_cny": 100,
+  "max_requests": 20000
+}

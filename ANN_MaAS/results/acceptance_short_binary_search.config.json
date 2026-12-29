@@ -1,0 +1,39 @@
+{
+  "strategy": "binary_search",
+  "records_sha256": "3aa2f75f440ca2614bfbfee0daeaf507aae5c3603c42fbc30799393a3c7b2d3c",
+  "code_sha256": "096dba91baca059d83a8c520d0ee9ee97a3f1a7c596de92c290ddac63d317433",
+  "adapter_sha256": "62a803e088d3c52c767b5e5542c1072efae6ad2ee20b36fcb10b869283b2c726",
+  "selected_samples": [
+    {
+      "question_id": "04a04a9b-226c-43fd-b319-d5e89743676f",
+      "subset": "Algorithm-Generated"
+    },
+    {
+      "question_id": "a7feb290-76bb-4cb7-8800-7edaf7954f2f",
+      "subset": "Algorithm-Generated"
+    },
+    {
+      "question_id": "bfcd99e1-0690-4b53-a85c-0174a8629083",
+      "subset": "Algorithm-Generated"
+    },
+    {
+      "question_id": "db4fd70a-2d37-40ea-873f-9433dc5e301f",
+      "subset": "Algorithm-Generated"
+    },
+    {
+      "question_id": "e142056d-56ab-4352-b091-b56054bd1359",
+      "subset": "Algorithm-Generated"
+    }
+  ],
+  "model": "deepseek-flash",
+  "base_url": "https://api.deepseek.com",
+  "thinking_type": "disabled",
+  "pricing": {
+    "currency": "CNY",
+    "input_uncached_per_million": 1.0,
+    "input_cached_per_million": 0.02,
+    "output_per_million": 4.0
+  },
+  "max_output_tokens": 4096,
+  "max_output_tokens_ceiling": 16384
+}

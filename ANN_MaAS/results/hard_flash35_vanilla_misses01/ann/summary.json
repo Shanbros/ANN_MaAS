@@ -1,0 +1,25 @@
+{
+  "rows": [
+    {
+      "id": "1dce9ee55f6ab975c5787cc7a740a5161d5abc237641ad25fb04527d48886290",
+      "status": "execution_error",
+      "answer": null,
+      "error": "invalid_math_node",
+      "calls": 2
+    },
+    {
+      "id": "b5b00a6b9a25bee0a4207f1fa68f2189b327fd8af4883b7bcc1e6cde16f8f7be",
+      "status": "incorrect",
+      "answer": 347008,
+      "error": null,
+      "calls": 11
+    }
+  ],
+  "usage": {
+    "requests": 13,
+    "prompt_tokens": 6899,
+    "completion_tokens": 7658,
+    "estimated_cost_cny": 0.016695799999999997
+  },
+  "denominator": 8
+}

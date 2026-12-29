@@ -1,0 +1,1 @@
+{"request_number": 1, "status": "ok", "finish_reason": "stop", "output_limit": 512, "prompt_sha256": "3170f6781267c069e9b4a3cdc46200700d6c96541c7c16975d0361e0aa434919", "usage_source": "provider", "output_limit_exceeded": false, "prompt_tokens": 113, "completion_tokens": 84, "estimated_cost_cny": 0.0003172, "latency_ms": 1726.7}

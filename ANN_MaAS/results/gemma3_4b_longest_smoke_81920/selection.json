@@ -1,0 +1,11 @@
+{
+  "model": "gemma3:4b",
+  "question_id": "2ddae3b7a208e3c25f14d82d7a1faaaa1832fbf950b4dac345e755c4c361f294",
+  "source_subset": "Hand-Crafted",
+  "turns": 121,
+  "prompt_characters": 308845,
+  "prompt_sha256": "5dea3b2b61bd5ee5a1917b084fecab00d9cf8558e50f98f94b8af0602c787195",
+  "num_ctx": 81920,
+  "input_truncated_by_project": false,
+  "api_requests": 1
+}

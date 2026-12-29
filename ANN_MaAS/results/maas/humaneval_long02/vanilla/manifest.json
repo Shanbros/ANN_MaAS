@@ -1,0 +1,18 @@
+{
+  "model": "qwen3.7-plus",
+  "task_ids": [
+    "HumanEval/129",
+    "HumanEval/109",
+    "HumanEval/68",
+    "HumanEval/153",
+    "HumanEval/115",
+    "HumanEval/81",
+    "HumanEval/159",
+    "HumanEval/78"
+  ],
+  "seed": 42,
+  "arm": "vanilla",
+  "max_requests": 8,
+  "cost_cap": 15.0,
+  "trained": false
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "operator": "Generate",
+    "reason": "call_cap_fallback"
+  },
+  {
+    "operator": "Generate",
+    "reason": "call_cap_fallback"
+  },
+  {
+    "operator": "Programmer",
+    "reason": "restricted_program_rejected"
+  },
+  {
+    "operator": "Programmer",
+    "reason": "restricted_program_rejected"
+  },
+  {
+    "operator": "Programmer",
+    "reason": "restricted_program_rejected"
+  },
+  {
+    "operator": "MultiGenerateCoT",
+    "reason": "call_cap_fallback"
+  },
+  {
+    "operator": "Programmer",
+    "reason": "restricted_program_rejected"
+  },
+  {
+    "operator": "MultiGenerateCoT",
+    "reason": "call_cap_fallback"
+  },
+  {
+    "operator": "Programmer",
+    "reason": "missing_code"
+  },
+  {
+    "operator": "Programmer",
+    "reason": "restricted_program_rejected"
+  },
+  {
+    "operator": "Programmer",
+    "reason": "restricted_program_rejected"
+  },
+  {
+    "operator": "GenerateCoT",
+    "reason": "call_cap_fallback"
+  }
+]

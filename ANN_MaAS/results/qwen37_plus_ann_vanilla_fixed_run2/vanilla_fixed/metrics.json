@@ -1,0 +1,13 @@
+{
+  "condition": "vanilla",
+  "status": "ended",
+  "test_total": 50,
+  "test_correct": 48,
+  "test_completed": 50,
+  "accuracy": 0.96,
+  "proposals": 0,
+  "accepted": 0,
+  "initial_state_sha256": "2daf985b69652b8311dd0838f4c7222e94b3b60e9730d9d04d73ec14f60fcdd7",
+  "frozen_state_sha256": "2daf985b69652b8311dd0838f4c7222e94b3b60e9730d9d04d73ec14f60fcdd7",
+  "test_state_sha256": "2daf985b69652b8311dd0838f4c7222e94b3b60e9730d9d04d73ec14f60fcdd7"
+}

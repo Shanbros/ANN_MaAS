@@ -1,0 +1,8 @@
+{
+  "status": "completed",
+  "accepted": false,
+  "current_correct": 10,
+  "candidate_correct": 10,
+  "total": 10,
+  "judge_decision": "reject"
+}

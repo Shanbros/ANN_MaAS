@@ -1,0 +1,16 @@
+{
+  "model": "qwen3.7-plus",
+  "total": 200,
+  "completed": 200,
+  "correct": 142,
+  "accuracy": 0.71,
+  "status_counts": {
+    "ok": 200
+  },
+  "usage": {
+    "requests": 200,
+    "prompt_tokens": 22248,
+    "completion_tokens": 482,
+    "estimated_cost_cny": 0.04835199999999999
+  }
+}

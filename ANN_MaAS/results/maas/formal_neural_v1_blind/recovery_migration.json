@@ -1,0 +1,559 @@
+{
+  "previous_identity": {
+    "protocol": "neural-formal-matrix-v1",
+    "protocol_sha256": "778345b9dd71b8ca2d7a4163fa2e91df5672de7c2394598db35085b6944b947d",
+    "heldout_sha256": "d9b69b10aa42e8cc2a58adcb62a1e5f970581f0b04ce6ab7b8c5d960433e6b5c",
+    "models": [
+      "qwen3.7-plus",
+      "qwen3.8-flash"
+    ],
+    "conditions": [
+      "single_model",
+      "vanilla",
+      "random_architecture",
+      "heuristic_router",
+      "maas_frozen_pi",
+      "maas_style",
+      "maas_learned_pi_no_tuner"
+    ],
+    "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "condition_mode": {
+      "single_model": "single_model",
+      "vanilla": "vanilla",
+      "random_architecture": "random_architecture",
+      "heuristic_router": "heuristic_router",
+      "maas_frozen_pi": "frozen",
+      "maas_style": "learned",
+      "maas_learned_pi_no_tuner": "learned_no_tuner"
+    },
+    "cost_weight_per_cny": 3.0,
+    "output_tokens": 512,
+    "node_cap": 6,
+    "max_cost_cny": 100.0,
+    "max_requests": 20000,
+    "matrix_heldout_reserve_cny": 63.556416,
+    "code_hashes": {
+      "scripts/run_maas_neural_formal.py": "e7b1022b615416eb5dd36f9d0506be1854de9a680383db67d7b980eb334ab2aa",
+      "src/maas_paper_workflow.py": "9d2059be0b3b57d258bce73726f4379b46eb38e82dbc78b988053bbfb16dce82",
+      "src/maas_neural.py": "0fb043b9082e7f602b8aae888f94faed203770aa9aa799f8ce5c70d56a086911",
+      "src/maas_neural_checkpoint.py": "4860eee1fa6bb281892d1fb9eecf382a584b3609bcfb353b99f6ca01f9a1613f",
+      "src/maas_seal.py": "2eac12fb0e31bb737522a1223a95fc85539ddf071bbda081589fe1538bce7450",
+      "src/maas_data.py": "e6b8f322372bfc3b53b39350e77107c964b392c2c9d44ac4d5afc5257cb2053e"
+    }
+  },
+  "new_identity": {
+    "protocol": "neural-formal-matrix-v1",
+    "protocol_sha256": "778345b9dd71b8ca2d7a4163fa2e91df5672de7c2394598db35085b6944b947d",
+    "heldout_sha256": "d9b69b10aa42e8cc2a58adcb62a1e5f970581f0b04ce6ab7b8c5d960433e6b5c",
+    "models": [
+      "qwen3.7-plus",
+      "qwen3.8-flash"
+    ],
+    "conditions": [
+      "single_model",
+      "vanilla",
+      "random_architecture",
+      "heuristic_router",
+      "maas_frozen_pi",
+      "maas_style",
+      "maas_learned_pi_no_tuner"
+    ],
+    "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "condition_mode": {
+      "single_model": "single_model",
+      "vanilla": "vanilla",
+      "random_architecture": "random_architecture",
+      "heuristic_router": "heuristic_router",
+      "maas_frozen_pi": "frozen",
+      "maas_style": "learned",
+      "maas_learned_pi_no_tuner": "learned_no_tuner"
+    },
+    "cost_weight_per_cny": 3.0,
+    "output_tokens": 512,
+    "node_cap": 6,
+    "max_cost_cny": 100.0,
+    "max_requests": 20000,
+    "matrix_heldout_reserve_cny": 63.556416,
+    "code_hashes": {
+      "scripts/run_maas_neural_formal.py": "33aa07fee40c89251769497a5afb3f5a8ecaa8869777db894fd2028bdcf261a2",
+      "src/maas_paper_workflow.py": "ab37d4e7857963d7270960dca95601a191c0308160b299fd01d160d198bf59a4",
+      "src/maas_neural.py": "0fb043b9082e7f602b8aae888f94faed203770aa9aa799f8ce5c70d56a086911",
+      "src/maas_neural_checkpoint.py": "4860eee1fa6bb281892d1fb9eecf382a584b3609bcfb353b99f6ca01f9a1613f",
+      "src/maas_seal.py": "2eac12fb0e31bb737522a1223a95fc85539ddf071bbda081589fe1538bce7450",
+      "src/maas_data.py": "e6b8f322372bfc3b53b39350e77107c964b392c2c9d44ac4d5afc5257cb2053e",
+      "src/ann_full.py": "79e25cc6beb5df7f7463565cf60fa47696286ef51511320db900f800255cb775"
+    }
+  },
+  "reason": "train/validation output recovery and usage-resume repair; held-out not started",
+  "identity_chain": [
+    {
+      "protocol": "neural-formal-matrix-v1",
+      "protocol_sha256": "778345b9dd71b8ca2d7a4163fa2e91df5672de7c2394598db35085b6944b947d",
+      "heldout_sha256": "d9b69b10aa42e8cc2a58adcb62a1e5f970581f0b04ce6ab7b8c5d960433e6b5c",
+      "models": [
+        "qwen3.7-plus",
+        "qwen3.8-flash"
+      ],
+      "conditions": [
+        "single_model",
+        "vanilla",
+        "random_architecture",
+        "heuristic_router",
+        "maas_frozen_pi",
+        "maas_style",
+        "maas_learned_pi_no_tuner"
+      ],
+      "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "condition_mode": {
+        "single_model": "single_model",
+        "vanilla": "vanilla",
+        "random_architecture": "random_architecture",
+        "heuristic_router": "heuristic_router",
+        "maas_frozen_pi": "frozen",
+        "maas_style": "learned",
+        "maas_learned_pi_no_tuner": "learned_no_tuner"
+      },
+      "cost_weight_per_cny": 3.0,
+      "output_tokens": 512,
+      "node_cap": 6,
+      "max_cost_cny": 100.0,
+      "max_requests": 20000,
+      "matrix_heldout_reserve_cny": 63.556416,
+      "code_hashes": {
+        "scripts/run_maas_neural_formal.py": "e7b1022b615416eb5dd36f9d0506be1854de9a680383db67d7b980eb334ab2aa",
+        "src/maas_paper_workflow.py": "9d2059be0b3b57d258bce73726f4379b46eb38e82dbc78b988053bbfb16dce82",
+        "src/maas_neural.py": "0fb043b9082e7f602b8aae888f94faed203770aa9aa799f8ce5c70d56a086911",
+        "src/maas_neural_checkpoint.py": "4860eee1fa6bb281892d1fb9eecf382a584b3609bcfb353b99f6ca01f9a1613f",
+        "src/maas_seal.py": "2eac12fb0e31bb737522a1223a95fc85539ddf071bbda081589fe1538bce7450",
+        "src/maas_data.py": "e6b8f322372bfc3b53b39350e77107c964b392c2c9d44ac4d5afc5257cb2053e"
+      }
+    },
+    {
+      "protocol": "neural-formal-matrix-v1",
+      "protocol_sha256": "778345b9dd71b8ca2d7a4163fa2e91df5672de7c2394598db35085b6944b947d",
+      "heldout_sha256": "d9b69b10aa42e8cc2a58adcb62a1e5f970581f0b04ce6ab7b8c5d960433e6b5c",
+      "models": [
+        "qwen3.7-plus",
+        "qwen3.8-flash"
+      ],
+      "conditions": [
+        "single_model",
+        "vanilla",
+        "random_architecture",
+        "heuristic_router",
+        "maas_frozen_pi",
+        "maas_style",
+        "maas_learned_pi_no_tuner"
+      ],
+      "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "condition_mode": {
+        "single_model": "single_model",
+        "vanilla": "vanilla",
+        "random_architecture": "random_architecture",
+        "heuristic_router": "heuristic_router",
+        "maas_frozen_pi": "frozen",
+        "maas_style": "learned",
+        "maas_learned_pi_no_tuner": "learned_no_tuner"
+      },
+      "cost_weight_per_cny": 3.0,
+      "output_tokens": 512,
+      "node_cap": 6,
+      "max_cost_cny": 100.0,
+      "max_requests": 20000,
+      "matrix_heldout_reserve_cny": 63.556416,
+      "code_hashes": {
+        "scripts/run_maas_neural_formal.py": "9873d31e6d9dff567847d83e2ea3807af05d53329c2398cd2da40921823e97c3",
+        "src/maas_paper_workflow.py": "9d2059be0b3b57d258bce73726f4379b46eb38e82dbc78b988053bbfb16dce82",
+        "src/maas_neural.py": "0fb043b9082e7f602b8aae888f94faed203770aa9aa799f8ce5c70d56a086911",
+        "src/maas_neural_checkpoint.py": "4860eee1fa6bb281892d1fb9eecf382a584b3609bcfb353b99f6ca01f9a1613f",
+        "src/maas_seal.py": "2eac12fb0e31bb737522a1223a95fc85539ddf071bbda081589fe1538bce7450",
+        "src/maas_data.py": "e6b8f322372bfc3b53b39350e77107c964b392c2c9d44ac4d5afc5257cb2053e"
+      }
+    },
+    {
+      "protocol": "neural-formal-matrix-v1",
+      "protocol_sha256": "778345b9dd71b8ca2d7a4163fa2e91df5672de7c2394598db35085b6944b947d",
+      "heldout_sha256": "d9b69b10aa42e8cc2a58adcb62a1e5f970581f0b04ce6ab7b8c5d960433e6b5c",
+      "models": [
+        "qwen3.7-plus",
+        "qwen3.8-flash"
+      ],
+      "conditions": [
+        "single_model",
+        "vanilla",
+        "random_architecture",
+        "heuristic_router",
+        "maas_frozen_pi",
+        "maas_style",
+        "maas_learned_pi_no_tuner"
+      ],
+      "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "condition_mode": {
+        "single_model": "single_model",
+        "vanilla": "vanilla",
+        "random_architecture": "random_architecture",
+        "heuristic_router": "heuristic_router",
+        "maas_frozen_pi": "frozen",
+        "maas_style": "learned",
+        "maas_learned_pi_no_tuner": "learned_no_tuner"
+      },
+      "cost_weight_per_cny": 3.0,
+      "output_tokens": 512,
+      "node_cap": 6,
+      "max_cost_cny": 100.0,
+      "max_requests": 20000,
+      "matrix_heldout_reserve_cny": 63.556416,
+      "code_hashes": {
+        "scripts/run_maas_neural_formal.py": "7e629bc64d19f0e228552bfd0c8a9ab46d6d108ee6223179dbd96ee9f5ae7452",
+        "src/maas_paper_workflow.py": "9d2059be0b3b57d258bce73726f4379b46eb38e82dbc78b988053bbfb16dce82",
+        "src/maas_neural.py": "0fb043b9082e7f602b8aae888f94faed203770aa9aa799f8ce5c70d56a086911",
+        "src/maas_neural_checkpoint.py": "4860eee1fa6bb281892d1fb9eecf382a584b3609bcfb353b99f6ca01f9a1613f",
+        "src/maas_seal.py": "2eac12fb0e31bb737522a1223a95fc85539ddf071bbda081589fe1538bce7450",
+        "src/maas_data.py": "e6b8f322372bfc3b53b39350e77107c964b392c2c9d44ac4d5afc5257cb2053e"
+      }
+    },
+    {
+      "protocol": "neural-formal-matrix-v1",
+      "protocol_sha256": "778345b9dd71b8ca2d7a4163fa2e91df5672de7c2394598db35085b6944b947d",
+      "heldout_sha256": "d9b69b10aa42e8cc2a58adcb62a1e5f970581f0b04ce6ab7b8c5d960433e6b5c",
+      "models": [
+        "qwen3.7-plus",
+        "qwen3.8-flash"
+      ],
+      "conditions": [
+        "single_model",
+        "vanilla",
+        "random_architecture",
+        "heuristic_router",
+        "maas_frozen_pi",
+        "maas_style",
+        "maas_learned_pi_no_tuner"
+      ],
+      "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "condition_mode": {
+        "single_model": "single_model",
+        "vanilla": "vanilla",
+        "random_architecture": "random_architecture",
+        "heuristic_router": "heuristic_router",
+        "maas_frozen_pi": "frozen",
+        "maas_style": "learned",
+        "maas_learned_pi_no_tuner": "learned_no_tuner"
+      },
+      "cost_weight_per_cny": 3.0,
+      "output_tokens": 512,
+      "node_cap": 6,
+      "max_cost_cny": 100.0,
+      "max_requests": 20000,
+      "matrix_heldout_reserve_cny": 63.556416,
+      "code_hashes": {
+        "scripts/run_maas_neural_formal.py": "137e98538d3704f98fee3cefba10c726f0078fb6dcd0340c2bfd2936ed58e996",
+        "src/maas_paper_workflow.py": "9d2059be0b3b57d258bce73726f4379b46eb38e82dbc78b988053bbfb16dce82",
+        "src/maas_neural.py": "0fb043b9082e7f602b8aae888f94faed203770aa9aa799f8ce5c70d56a086911",
+        "src/maas_neural_checkpoint.py": "4860eee1fa6bb281892d1fb9eecf382a584b3609bcfb353b99f6ca01f9a1613f",
+        "src/maas_seal.py": "2eac12fb0e31bb737522a1223a95fc85539ddf071bbda081589fe1538bce7450",
+        "src/maas_data.py": "e6b8f322372bfc3b53b39350e77107c964b392c2c9d44ac4d5afc5257cb2053e"
+      }
+    },
+    {
+      "protocol": "neural-formal-matrix-v1",
+      "protocol_sha256": "778345b9dd71b8ca2d7a4163fa2e91df5672de7c2394598db35085b6944b947d",
+      "heldout_sha256": "d9b69b10aa42e8cc2a58adcb62a1e5f970581f0b04ce6ab7b8c5d960433e6b5c",
+      "models": [
+        "qwen3.7-plus",
+        "qwen3.8-flash"
+      ],
+      "conditions": [
+        "single_model",
+        "vanilla",
+        "random_architecture",
+        "heuristic_router",
+        "maas_frozen_pi",
+        "maas_style",
+        "maas_learned_pi_no_tuner"
+      ],
+      "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "condition_mode": {
+        "single_model": "single_model",
+        "vanilla": "vanilla",
+        "random_architecture": "random_architecture",
+        "heuristic_router": "heuristic_router",
+        "maas_frozen_pi": "frozen",
+        "maas_style": "learned",
+        "maas_learned_pi_no_tuner": "learned_no_tuner"
+      },
+      "cost_weight_per_cny": 3.0,
+      "output_tokens": 512,
+      "node_cap": 6,
+      "max_cost_cny": 100.0,
+      "max_requests": 20000,
+      "matrix_heldout_reserve_cny": 63.556416,
+      "code_hashes": {
+        "scripts/run_maas_neural_formal.py": "8471c13ef20bc8ec0c7fff5dc70704fc91a67cfc050f3cde2d2597e7655021b6",
+        "src/maas_paper_workflow.py": "384d8663a9eaf3a7aeb2852bcc63865c03618444d93249cfffb558e5a79a5bf9",
+        "src/maas_neural.py": "0fb043b9082e7f602b8aae888f94faed203770aa9aa799f8ce5c70d56a086911",
+        "src/maas_neural_checkpoint.py": "4860eee1fa6bb281892d1fb9eecf382a584b3609bcfb353b99f6ca01f9a1613f",
+        "src/maas_seal.py": "2eac12fb0e31bb737522a1223a95fc85539ddf071bbda081589fe1538bce7450",
+        "src/maas_data.py": "e6b8f322372bfc3b53b39350e77107c964b392c2c9d44ac4d5afc5257cb2053e",
+        "src/ann_full.py": "79e25cc6beb5df7f7463565cf60fa47696286ef51511320db900f800255cb775"
+      }
+    },
+    {
+      "protocol": "neural-formal-matrix-v1",
+      "protocol_sha256": "778345b9dd71b8ca2d7a4163fa2e91df5672de7c2394598db35085b6944b947d",
+      "heldout_sha256": "d9b69b10aa42e8cc2a58adcb62a1e5f970581f0b04ce6ab7b8c5d960433e6b5c",
+      "models": [
+        "qwen3.7-plus",
+        "qwen3.8-flash"
+      ],
+      "conditions": [
+        "single_model",
+        "vanilla",
+        "random_architecture",
+        "heuristic_router",
+        "maas_frozen_pi",
+        "maas_style",
+        "maas_learned_pi_no_tuner"
+      ],
+      "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "condition_mode": {
+        "single_model": "single_model",
+        "vanilla": "vanilla",
+        "random_architecture": "random_architecture",
+        "heuristic_router": "heuristic_router",
+        "maas_frozen_pi": "frozen",
+        "maas_style": "learned",
+        "maas_learned_pi_no_tuner": "learned_no_tuner"
+      },
+      "cost_weight_per_cny": 3.0,
+      "output_tokens": 512,
+      "node_cap": 6,
+      "max_cost_cny": 100.0,
+      "max_requests": 20000,
+      "matrix_heldout_reserve_cny": 63.556416,
+      "code_hashes": {
+        "scripts/run_maas_neural_formal.py": "8471c13ef20bc8ec0c7fff5dc70704fc91a67cfc050f3cde2d2597e7655021b6",
+        "src/maas_paper_workflow.py": "64da980efe34dc9c000fe9063c7907015e84dca68e0ac87f7af1cc5aa3f3970b",
+        "src/maas_neural.py": "0fb043b9082e7f602b8aae888f94faed203770aa9aa799f8ce5c70d56a086911",
+        "src/maas_neural_checkpoint.py": "4860eee1fa6bb281892d1fb9eecf382a584b3609bcfb353b99f6ca01f9a1613f",
+        "src/maas_seal.py": "2eac12fb0e31bb737522a1223a95fc85539ddf071bbda081589fe1538bce7450",
+        "src/maas_data.py": "e6b8f322372bfc3b53b39350e77107c964b392c2c9d44ac4d5afc5257cb2053e",
+        "src/ann_full.py": "79e25cc6beb5df7f7463565cf60fa47696286ef51511320db900f800255cb775"
+      }
+    },
+    {
+      "protocol": "neural-formal-matrix-v1",
+      "protocol_sha256": "778345b9dd71b8ca2d7a4163fa2e91df5672de7c2394598db35085b6944b947d",
+      "heldout_sha256": "d9b69b10aa42e8cc2a58adcb62a1e5f970581f0b04ce6ab7b8c5d960433e6b5c",
+      "models": [
+        "qwen3.7-plus",
+        "qwen3.8-flash"
+      ],
+      "conditions": [
+        "single_model",
+        "vanilla",
+        "random_architecture",
+        "heuristic_router",
+        "maas_frozen_pi",
+        "maas_style",
+        "maas_learned_pi_no_tuner"
+      ],
+      "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "condition_mode": {
+        "single_model": "single_model",
+        "vanilla": "vanilla",
+        "random_architecture": "random_architecture",
+        "heuristic_router": "heuristic_router",
+        "maas_frozen_pi": "frozen",
+        "maas_style": "learned",
+        "maas_learned_pi_no_tuner": "learned_no_tuner"
+      },
+      "cost_weight_per_cny": 3.0,
+      "output_tokens": 512,
+      "node_cap": 6,
+      "max_cost_cny": 100.0,
+      "max_requests": 20000,
+      "matrix_heldout_reserve_cny": 63.556416,
+      "code_hashes": {
+        "scripts/run_maas_neural_formal.py": "8471c13ef20bc8ec0c7fff5dc70704fc91a67cfc050f3cde2d2597e7655021b6",
+        "src/maas_paper_workflow.py": "dc3a3701ae830762f279264a3f1be94a57c61fb04a614176698c8fc6ffa22c0d",
+        "src/maas_neural.py": "0fb043b9082e7f602b8aae888f94faed203770aa9aa799f8ce5c70d56a086911",
+        "src/maas_neural_checkpoint.py": "4860eee1fa6bb281892d1fb9eecf382a584b3609bcfb353b99f6ca01f9a1613f",
+        "src/maas_seal.py": "2eac12fb0e31bb737522a1223a95fc85539ddf071bbda081589fe1538bce7450",
+        "src/maas_data.py": "e6b8f322372bfc3b53b39350e77107c964b392c2c9d44ac4d5afc5257cb2053e",
+        "src/ann_full.py": "79e25cc6beb5df7f7463565cf60fa47696286ef51511320db900f800255cb775"
+      }
+    },
+    {
+      "protocol": "neural-formal-matrix-v1",
+      "protocol_sha256": "778345b9dd71b8ca2d7a4163fa2e91df5672de7c2394598db35085b6944b947d",
+      "heldout_sha256": "d9b69b10aa42e8cc2a58adcb62a1e5f970581f0b04ce6ab7b8c5d960433e6b5c",
+      "models": [
+        "qwen3.7-plus",
+        "qwen3.8-flash"
+      ],
+      "conditions": [
+        "single_model",
+        "vanilla",
+        "random_architecture",
+        "heuristic_router",
+        "maas_frozen_pi",
+        "maas_style",
+        "maas_learned_pi_no_tuner"
+      ],
+      "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "condition_mode": {
+        "single_model": "single_model",
+        "vanilla": "vanilla",
+        "random_architecture": "random_architecture",
+        "heuristic_router": "heuristic_router",
+        "maas_frozen_pi": "frozen",
+        "maas_style": "learned",
+        "maas_learned_pi_no_tuner": "learned_no_tuner"
+      },
+      "cost_weight_per_cny": 3.0,
+      "output_tokens": 512,
+      "node_cap": 6,
+      "max_cost_cny": 100.0,
+      "max_requests": 20000,
+      "matrix_heldout_reserve_cny": 63.556416,
+      "code_hashes": {
+        "scripts/run_maas_neural_formal.py": "8471c13ef20bc8ec0c7fff5dc70704fc91a67cfc050f3cde2d2597e7655021b6",
+        "src/maas_paper_workflow.py": "1fd71de718eeb56d49ad0bb156fff291fbc8dd4b37694556d5bad04c7a54c339",
+        "src/maas_neural.py": "0fb043b9082e7f602b8aae888f94faed203770aa9aa799f8ce5c70d56a086911",
+        "src/maas_neural_checkpoint.py": "4860eee1fa6bb281892d1fb9eecf382a584b3609bcfb353b99f6ca01f9a1613f",
+        "src/maas_seal.py": "2eac12fb0e31bb737522a1223a95fc85539ddf071bbda081589fe1538bce7450",
+        "src/maas_data.py": "e6b8f322372bfc3b53b39350e77107c964b392c2c9d44ac4d5afc5257cb2053e",
+        "src/ann_full.py": "79e25cc6beb5df7f7463565cf60fa47696286ef51511320db900f800255cb775"
+      }
+    },
+    {
+      "protocol": "neural-formal-matrix-v1",
+      "protocol_sha256": "778345b9dd71b8ca2d7a4163fa2e91df5672de7c2394598db35085b6944b947d",
+      "heldout_sha256": "d9b69b10aa42e8cc2a58adcb62a1e5f970581f0b04ce6ab7b8c5d960433e6b5c",
+      "models": [
+        "qwen3.7-plus",
+        "qwen3.8-flash"
+      ],
+      "conditions": [
+        "single_model",
+        "vanilla",
+        "random_architecture",
+        "heuristic_router",
+        "maas_frozen_pi",
+        "maas_style",
+        "maas_learned_pi_no_tuner"
+      ],
+      "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "condition_mode": {
+        "single_model": "single_model",
+        "vanilla": "vanilla",
+        "random_architecture": "random_architecture",
+        "heuristic_router": "heuristic_router",
+        "maas_frozen_pi": "frozen",
+        "maas_style": "learned",
+        "maas_learned_pi_no_tuner": "learned_no_tuner"
+      },
+      "cost_weight_per_cny": 3.0,
+      "output_tokens": 512,
+      "node_cap": 6,
+      "max_cost_cny": 100.0,
+      "max_requests": 20000,
+      "matrix_heldout_reserve_cny": 63.556416,
+      "code_hashes": {
+        "scripts/run_maas_neural_formal.py": "8471c13ef20bc8ec0c7fff5dc70704fc91a67cfc050f3cde2d2597e7655021b6",
+        "src/maas_paper_workflow.py": "0e73324bcc79d5ac4a8842b12ddd89179439697d7b461ad99ca07d8d45af6898",
+        "src/maas_neural.py": "0fb043b9082e7f602b8aae888f94faed203770aa9aa799f8ce5c70d56a086911",
+        "src/maas_neural_checkpoint.py": "4860eee1fa6bb281892d1fb9eecf382a584b3609bcfb353b99f6ca01f9a1613f",
+        "src/maas_seal.py": "2eac12fb0e31bb737522a1223a95fc85539ddf071bbda081589fe1538bce7450",
+        "src/maas_data.py": "e6b8f322372bfc3b53b39350e77107c964b392c2c9d44ac4d5afc5257cb2053e",
+        "src/ann_full.py": "79e25cc6beb5df7f7463565cf60fa47696286ef51511320db900f800255cb775"
+      }
+    },
+    {
+      "protocol": "neural-formal-matrix-v1",
+      "protocol_sha256": "778345b9dd71b8ca2d7a4163fa2e91df5672de7c2394598db35085b6944b947d",
+      "heldout_sha256": "d9b69b10aa42e8cc2a58adcb62a1e5f970581f0b04ce6ab7b8c5d960433e6b5c",
+      "models": [
+        "qwen3.7-plus",
+        "qwen3.8-flash"
+      ],
+      "conditions": [
+        "single_model",
+        "vanilla",
+        "random_architecture",
+        "heuristic_router",
+        "maas_frozen_pi",
+        "maas_style",
+        "maas_learned_pi_no_tuner"
+      ],
+      "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "condition_mode": {
+        "single_model": "single_model",
+        "vanilla": "vanilla",
+        "random_architecture": "random_architecture",
+        "heuristic_router": "heuristic_router",
+        "maas_frozen_pi": "frozen",
+        "maas_style": "learned",
+        "maas_learned_pi_no_tuner": "learned_no_tuner"
+      },
+      "cost_weight_per_cny": 3.0,
+      "output_tokens": 512,
+      "node_cap": 6,
+      "max_cost_cny": 100.0,
+      "max_requests": 20000,
+      "matrix_heldout_reserve_cny": 63.556416,
+      "code_hashes": {
+        "scripts/run_maas_neural_formal.py": "a7e0d64421327740d11880558d01af615f4e05c627c41fe798e8374d30f0cc05",
+        "src/maas_paper_workflow.py": "ab37d4e7857963d7270960dca95601a191c0308160b299fd01d160d198bf59a4",
+        "src/maas_neural.py": "0fb043b9082e7f602b8aae888f94faed203770aa9aa799f8ce5c70d56a086911",
+        "src/maas_neural_checkpoint.py": "4860eee1fa6bb281892d1fb9eecf382a584b3609bcfb353b99f6ca01f9a1613f",
+        "src/maas_seal.py": "2eac12fb0e31bb737522a1223a95fc85539ddf071bbda081589fe1538bce7450",
+        "src/maas_data.py": "e6b8f322372bfc3b53b39350e77107c964b392c2c9d44ac4d5afc5257cb2053e",
+        "src/ann_full.py": "79e25cc6beb5df7f7463565cf60fa47696286ef51511320db900f800255cb775"
+      }
+    },
+    {
+      "protocol": "neural-formal-matrix-v1",
+      "protocol_sha256": "778345b9dd71b8ca2d7a4163fa2e91df5672de7c2394598db35085b6944b947d",
+      "heldout_sha256": "d9b69b10aa42e8cc2a58adcb62a1e5f970581f0b04ce6ab7b8c5d960433e6b5c",
+      "models": [
+        "qwen3.7-plus",
+        "qwen3.8-flash"
+      ],
+      "conditions": [
+        "single_model",
+        "vanilla",
+        "random_architecture",
+        "heuristic_router",
+        "maas_frozen_pi",
+        "maas_style",
+        "maas_learned_pi_no_tuner"
+      ],
+      "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "condition_mode": {
+        "single_model": "single_model",
+        "vanilla": "vanilla",
+        "random_architecture": "random_architecture",
+        "heuristic_router": "heuristic_router",
+        "maas_frozen_pi": "frozen",
+        "maas_style": "learned",
+        "maas_learned_pi_no_tuner": "learned_no_tuner"
+      },
+      "cost_weight_per_cny": 3.0,
+      "output_tokens": 512,
+      "node_cap": 6,
+      "max_cost_cny": 100.0,
+      "max_requests": 20000,
+      "matrix_heldout_reserve_cny": 63.556416,
+      "code_hashes": {
+        "scripts/run_maas_neural_formal.py": "33aa07fee40c89251769497a5afb3f5a8ecaa8869777db894fd2028bdcf261a2",
+        "src/maas_paper_workflow.py": "ab37d4e7857963d7270960dca95601a191c0308160b299fd01d160d198bf59a4",
+        "src/maas_neural.py": "0fb043b9082e7f602b8aae888f94faed203770aa9aa799f8ce5c70d56a086911",
+        "src/maas_neural_checkpoint.py": "4860eee1fa6bb281892d1fb9eecf382a584b3609bcfb353b99f6ca01f9a1613f",
+        "src/maas_seal.py": "2eac12fb0e31bb737522a1223a95fc85539ddf071bbda081589fe1538bce7450",
+        "src/maas_data.py": "e6b8f322372bfc3b53b39350e77107c964b392c2c9d44ac4d5afc5257cb2053e",
+        "src/ann_full.py": "79e25cc6beb5df7f7463565cf60fa47696286ef51511320db900f800255cb775"
+      }
+    }
+  ]
+}

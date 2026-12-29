@@ -1,0 +1,309 @@
+{"stage": "forward", "input_sha256": "e59738fd97dc125e2458eaf9cbba6abd52a34b1f44b66421b6c9459914fb0461", "output": {"answer": "5"}}
+{"stage": "forward", "input_sha256": "5b00795d9a342b41559def69f391d456c8c674e41893f70c31942d605122d42f", "output": {"answer": "5"}}
+{"stage": "forward", "input_sha256": "447b755e186b9b4cab9350a05defa51956c571b8dd7b7367701b3b2442f5bb1a", "output": {"answer": "5"}}
+{"stage": "forward", "input_sha256": "ac765237412e1fa6a776a4f0a6f12c5df8bf0af3ed8f1d3c92cc21cd5ce973f4", "output": {"answer": "5"}}
+{"stage": "forward", "input_sha256": "6ca3d9865b034ae58622599c38887549a5c09178894ce0fb49dec0a343d64723", "output": {"answer": "5"}}
+{"stage": "forward", "input_sha256": "e6ca9472ff23538fe4fa35a53a3328a86b1436b02b11ef7ec14d04dc48832060", "output": {"answer": "5"}}
+{"stage": "adaptation", "rows": [{"id": "b082321f6c5e2b4b65b4016b604662209df5ca53088b12a2dd5465f2689a701d", "status": "ok", "correct": true, "answer": "5", "trace": [{"agent": "plan_a", "answer": "5"}, {"agent": "plan_b", "answer": "5"}, {"agent": "solve_a", "answer": "5"}, {"agent": "solve_b", "answer": "5"}, {"agent": "verify_a", "answer": "5"}, {"agent": "verify_b", "answer": "5"}], "controller_actions": [1, 1, 1]}]}
+{"stage": "forward", "input_sha256": "705c30c364852db30de8c04ea81ffe92b3af445764adf7cfaf936c99b6400314", "output": {"answer": "3000"}}
+{"stage": "forward", "input_sha256": "4765243b79d180a2927deeb800beed884026cf393470c820deaf016795c144c6", "output": {"answer": "3000"}}
+{"stage": "forward", "input_sha256": "1d3d786559470fa47babf49be1f6372d920e1a573a4c2721037714839d303ed1", "output": {"answer": "3000"}}
+{"stage": "adaptation", "rows": [{"id": "3abe12b6740011425c827b89c78f96697e3366558133d7040bdb3275f7b36f6a", "status": "ok", "correct": true, "answer": "3000", "trace": [{"agent": "plan_a", "answer": "3000"}, {"agent": "solve_a", "answer": "3000"}, {"agent": "verify_a", "answer": "3000"}], "controller_actions": [0, 0, 0]}]}
+{"stage": "forward", "input_sha256": "cba538b6f6925862f7d4d0eabbf4095755f0f097df6a6b8d42e41150de522468", "output": {"answer": "46"}}
+{"stage": "forward", "input_sha256": "d206ce3f7f6fe47f6b015b2b276e9108b1ece559b142de2c6e5463d27c021277", "output": {"answer": "46"}}
+{"stage": "forward", "input_sha256": "404559e403f0720e3ac5a79a2e517db8892b70bf8426339ecd76ecb820f5c3d8", "output": {"answer": "44"}}
+{"stage": "forward", "input_sha256": "3eb7def9ef9cfdb9b5049e53fa92a2492818f3b23c41e774af045074395e2a5c", "output": {"answer": "46"}}
+{"stage": "adaptation", "rows": [{"id": "13c5660711be6e670a2c9907888fe5ffe68df0ee3071cfbfdba3fd375910418a", "status": "ok", "correct": false, "answer": "46", "trace": [{"agent": "plan_a", "answer": "46"}, {"agent": "solve_a", "answer": "46"}, {"agent": "solve_b", "answer": "44"}, {"agent": "verify_a", "answer": "46"}], "controller_actions": [0, 1, 0]}]}
+{"stage": "forward", "input_sha256": "0d07b4c8145daff8a86d1c8dd99c8439971db130792e658b3432bb5507243a94", "output": {"answer": "39"}}
+{"stage": "forward", "input_sha256": "139d7a5653cffacc10575e8a35ea95ce181479a376d646338e3443e83d77ba40", "output": {"answer": "39"}}
+{"stage": "forward", "input_sha256": "a3d36d41ce83fcb68494c36e4af1b4756d68607b3d1501fbc77af60cb2880d2d", "output": {"answer": "39"}}
+{"stage": "forward", "input_sha256": "9029b112e83012841216e1f6192175736d2fb7e068d3b107bc837eba2df9d40a", "output": {"answer": "39"}}
+{"stage": "adaptation", "rows": [{"id": "fc5f1d15207a54d580957eb6894e5f64780ca0aef4fb3bfecbd165bb766f0e74", "status": "ok", "correct": false, "answer": "39", "trace": [{"agent": "plan_a", "answer": "39"}, {"agent": "plan_b", "answer": "39"}, {"agent": "solve_a", "answer": "39"}, {"agent": "verify_a", "answer": "39"}], "controller_actions": [1, 0, 0]}]}
+{"stage": "forward", "input_sha256": "5b78e064ca76f134aa7341e343641661f8f1932352148ba92b2bcef4987ff8b2", "output": {"answer": "2950"}}
+{"stage": "forward", "input_sha256": "f0c182ea3ef4988ac85544b96b142f33f56ba61eaead32e92ee8a67d3479b188", "output": {"answer": "2950"}}
+{"stage": "forward", "input_sha256": "3056c8d93418eed327e6c17de6f88c21759d34f2376fd47727948d23e69a239d", "output": {"answer": "2950"}}
+{"stage": "forward", "input_sha256": "534a667ef2d03764e012d4c79c3e05f33a3d5fcb58a680028768a3c1a105aefd", "output": {"answer": "2950"}}
+{"stage": "adaptation", "rows": [{"id": "1b44d99e04cf184e41467715e5e136c1327e29ab9b12cfccb3f06fb63785f759", "status": "ok", "correct": false, "answer": "2950", "trace": [{"agent": "plan_a", "answer": "2950"}, {"agent": "plan_b", "answer": "2950"}, {"agent": "solve_a", "answer": "2950"}, {"agent": "verify_a", "answer": "2950"}], "controller_actions": [1, 0, 0]}]}
+{"stage": "forward", "input_sha256": "a58502811067364bea612993e2edd1eafc2e693452d5272c7a29543022515e6f", "output": {"answer": "42"}}
+{"stage": "forward", "input_sha256": "88d03247af527432dea8923ca4e98ef9031f2db65be24a3cd81b6e3aea63fe29", "output": {"answer": "42"}}
+{"stage": "forward", "input_sha256": "765325d28c3bb670d99cb3aab10ab6bcdfb76171ac32b13bfdb8e77a7b6b1c27", "output": {"answer": "42"}}
+{"stage": "forward", "input_sha256": "617ba13a403ed8d4493f4271fc62eda2c2379e9174627c96050038fb58606934", "output": {"answer": "42"}}
+{"stage": "adaptation", "rows": [{"id": "08786c501a337d6220bdeaf9f79d7f78c2b433a61b9b58772844e71687cbfaac", "status": "ok", "correct": true, "answer": "42", "trace": [{"agent": "plan_a", "answer": "42"}, {"agent": "solve_a", "answer": "42"}, {"agent": "verify_a", "answer": "42"}, {"agent": "verify_b", "answer": "42"}], "controller_actions": [0, 0, 1]}]}
+{"stage": "forward", "input_sha256": "b3568fbc7a8aeb09838c0a3621eae72329280da774fafa5af72ae7bb6fbb370c", "output": {"answer": "3200"}}
+{"stage": "forward", "input_sha256": "2c28b3f8b23df684df4605c316b103256785d5ff04e3b762110abac7b1151866", "output": {"answer": "3200"}}
+{"stage": "forward", "input_sha256": "dde52162ddfa4b7cb996bc7e37b6fe5327bc8ca070e930e7db939c1a32e3a2ca", "output": {"answer": "3200"}}
+{"stage": "forward", "input_sha256": "6b60a667dc0159008cdf426ed076a1b6e82978c8b1ef20a9a57a9b6db80fd7f1", "output": {"answer": "3200"}}
+{"stage": "adaptation", "rows": [{"id": "2457fec63745be024bff75f8d542cf49c94473849dfd825c38369cad4d5ace0b", "status": "ok", "correct": false, "answer": "3200", "trace": [{"agent": "plan_a", "answer": "3200"}, {"agent": "solve_a", "answer": "3200"}, {"agent": "verify_a", "answer": "3200"}, {"agent": "verify_b", "answer": "3200"}], "controller_actions": [0, 0, 1]}]}
+{"stage": "forward", "input_sha256": "b1ff46567565931b1fb79ccd0ca92d475d42ae8c3c2b63103702a1b6bd4d89ef", "output": {"answer": "36"}}
+{"stage": "forward", "input_sha256": "6fccba409696a6a800f7d17415a1b9bb303ff4fdb6e762a447feab7ff359bfa6", "output": {"answer": "36"}}
+{"stage": "forward", "input_sha256": "7d6eaf743442ade13c03512051a305b490043fe377432266211b283aebf3f1be", "output": {"answer": "36"}}
+{"stage": "forward", "input_sha256": "e18426f81ac794f46bb365b95c61ef1fcd7b96743250a27c161b939757d2d657", "output": {"answer": "36"}}
+{"stage": "forward", "input_sha256": "d191771485b1980e4cac41c5023e33190d88e59ed30663d0e0c2c4f3f69fc94a", "output": {"answer": "36"}}
+{"stage": "forward", "input_sha256": "af35ebb0d4bc93e084323744c1e0559ad1fa6304812ea9e17d30253f2859c7e8", "output": {"answer": "36"}}
+{"stage": "adaptation", "rows": [{"id": "722311bfd5159a798c10e42f9897575fb3896020b94c61ce5155570d5f9ec4f5", "status": "ok", "correct": true, "answer": "36", "trace": [{"agent": "plan_a", "answer": "36"}, {"agent": "plan_b", "answer": "36"}, {"agent": "solve_a", "answer": "36"}, {"agent": "solve_b", "answer": "36"}, {"agent": "verify_a", "answer": "36"}, {"agent": "verify_b", "answer": "36"}], "controller_actions": [1, 1, 1]}]}
+{"stage": "forward", "input_sha256": "e605e14ea30f0a0a905c0a1831409299516c1b6968a8e3fd98b4fa83039b867c", "output": {"answer": "50"}}
+{"stage": "forward", "input_sha256": "f939cbbb58b210f20b373be66ca5567eb98caed432fe7e23b514029808b4ee1c", "output": {"answer": "50"}}
+{"stage": "forward", "input_sha256": "e6f7f71b896e62ee145ae94712516c3f5645b1e1b285311fb10eb2f00a1fea73", "output": {"answer": "50"}}
+{"stage": "forward", "input_sha256": "de37e0db1d06a4754c4b787c46cc2bfbf9a98a6f6543468ba78269da6007498d", "output": {"answer": "50"}}
+{"stage": "adaptation", "rows": [{"id": "63f3419282c6391177f8093ed714e068b2a9954dddf41f38dd57fefa843a5754", "status": "ok", "correct": true, "answer": "50", "trace": [{"agent": "plan_a", "answer": "50"}, {"agent": "solve_a", "answer": "50"}, {"agent": "solve_b", "answer": "50"}, {"agent": "verify_a", "answer": "50"}], "controller_actions": [0, 1, 0]}]}
+{"stage": "forward", "input_sha256": "80ef0e5d8f23f090c3668f09d3292d4fac9ccd3ab6f4e0eaa4493ec199f88cac", "output": {"answer": "80"}}
+{"stage": "forward", "input_sha256": "73675d4fceaf8c08143f5304d962829e135e2206bb462727ef31bf66194dec8b", "output": {"answer": "80"}}
+{"stage": "forward", "input_sha256": "0a23122341ce8bf2c57498a0f1faff0297e62fae3b394d0f690b48583fde65cd", "output": {"answer": "80"}}
+{"stage": "forward", "input_sha256": "59517e373f9a8d114f08b447382eec741f0995c1c31670791bcdf9f6f2d18a21", "output": {"answer": "80"}}
+{"stage": "forward", "input_sha256": "43e635b6b91c8c698bcd52930171656a59d0efc67f632baf837364d742b5af52", "output": {"answer": "80"}}
+{"stage": "forward", "input_sha256": "24563dd32582041f951c94aef7f791070c9dd0c073190ed66e8722634ffa45e4", "output": {"answer": "80"}}
+{"stage": "adaptation", "rows": [{"id": "f85633f2817efa3f71739479c2e78c554368740fee878f037f32a448d35e39c5", "status": "ok", "correct": true, "answer": "80", "trace": [{"agent": "plan_a", "answer": "80"}, {"agent": "plan_b", "answer": "80"}, {"agent": "solve_a", "answer": "80"}, {"agent": "solve_b", "answer": "80"}, {"agent": "verify_a", "answer": "80"}, {"agent": "verify_b", "answer": "80"}], "controller_actions": [1, 1, 1]}]}
+{"stage": "forward", "input_sha256": "411905666252594f46dac6849086432b76f57b34e8553948dfbb916f33d80e94", "output": {"answer": "56000"}}
+{"stage": "forward", "input_sha256": "3d49d09dcaca4d42d580e940fd80cc27327f256c3dba4e49d4498b86d7d5fcd7", "output": {"answer": "56000"}}
+{"stage": "forward", "input_sha256": "4ed6e030dffd9c5182137df410730881f0556d4f5f64643093b6c35aa04ae2d3", "output": {"answer": "56000"}}
+{"stage": "forward", "input_sha256": "5a16c6a8ce7afda42bb86261f8793e02b6bdab8da1961fbf218ba31d87c4dcb9", "output": {"answer": "56000"}}
+{"stage": "adaptation", "rows": [{"id": "c2ef8a2a1be9fbf220700ee5bcf5bf19e7e6289e8f393c894c154b9de5b95f6d", "status": "ok", "correct": true, "answer": "56000", "trace": [{"agent": "plan_a", "answer": "56000"}, {"agent": "solve_a", "answer": "56000"}, {"agent": "solve_b", "answer": "56000"}, {"agent": "verify_a", "answer": "56000"}], "controller_actions": [0, 1, 0]}]}
+{"stage": "forward", "input_sha256": "e3f9fcf962ca490fbd06ac3f01031b0c5960e32a4633908837c07f981dbdf2df", "output": {"answer": "25"}}
+{"stage": "forward", "input_sha256": "2b2e1b99746b681f6de9dc08a786b3e20dd6d355c1ef48f0d4ecfc69cac1a89b", "output": {"answer": "25"}}
+{"stage": "forward", "input_sha256": "93b95e73a405ad77c818f52bb97e63180cdc2d0f35fa25b0cfa3a0ab350e7532", "output": {"answer": "25"}}
+{"stage": "forward", "input_sha256": "28432a1d51f6bcc7821c3c6310b23bbd3e8d2fb082bee6bcd306fb0a8a69075d", "output": {"answer": "25"}}
+{"stage": "adaptation", "rows": [{"id": "ed13e6ed3934618224e0b26104edb08c010d5eb852e00c94469ed920914ee6c7", "status": "ok", "correct": false, "answer": "25", "trace": [{"agent": "plan_a", "answer": "25"}, {"agent": "plan_b", "answer": "25"}, {"agent": "solve_a", "answer": "25"}, {"agent": "verify_a", "answer": "25"}], "controller_actions": [1, 0, 0]}]}
+{"stage": "forward", "input_sha256": "9860b970f0d2b14e92fb05880e8a2e7838094f3f400bb7c69e4ffc981c20dd31", "output": {"answer": "126"}}
+{"stage": "forward", "input_sha256": "4f1b176f96017f452ed535d6927d6da30136e7c27e90e4e3f1606f44456e71e7", "output": {"answer": "126"}}
+{"stage": "forward", "input_sha256": "ae542582fee826c1d40a00a54093fd6e7669157dc5cd4304a96da9d5ed93f0c5", "output": {"answer": "126"}}
+{"stage": "forward", "input_sha256": "0741f1858fc85ee0c4ed4a7c8fdfc7946d4e497b66f5f8a11e634cd323facb6b", "output": {"answer": "126"}}
+{"stage": "adaptation", "rows": [{"id": "6baa92e12c878ffebcc5440e616685a9a1b9b8f5999fb6c91bbec939a9adac2d", "status": "ok", "correct": true, "answer": "126", "trace": [{"agent": "plan_a", "answer": "126"}, {"agent": "solve_a", "answer": "126"}, {"agent": "solve_b", "answer": "126"}, {"agent": "verify_a", "answer": "126"}], "controller_actions": [0, 1, 0]}]}
+{"stage": "forward", "input_sha256": "68bd23ea70986770921dcf87cbce0ce20889ad4a5d4ac6493034d733385ed54e", "output": {"answer": "1"}}
+{"stage": "forward", "input_sha256": "de7550653f3a5475ff9dca65b18d3108db6dbf18201c8fc02991b0de33359e42", "output": {"answer": "1"}}
+{"stage": "forward", "input_sha256": "30a667d5592c946a7c902c885a1446c823a8e24eab88e6bf7656aad4d9ff4548", "output": {"answer": "1"}}
+{"stage": "forward", "input_sha256": "43f4dce6c1ca446a5a7d77418365867b8dffd59c77e5bc2047ee7d490afcf74d", "output": {"answer": "1"}}
+{"stage": "forward", "input_sha256": "662af5e09fcbe2876f1b5229a114af4936a2d6ac288f19ce462749206e5122d0", "output": {"answer": "1"}}
+{"stage": "adaptation", "rows": [{"id": "e6f607bf8bf4d5068996544137a754fbfc5257b533253b1f6fcd4a59db5fa990", "status": "ok", "correct": true, "answer": "1", "trace": [{"agent": "plan_a", "answer": "1"}, {"agent": "plan_b", "answer": "1"}, {"agent": "solve_a", "answer": "1"}, {"agent": "verify_a", "answer": "1"}, {"agent": "verify_b", "answer": "1"}], "controller_actions": [1, 0, 1]}]}
+{"stage": "forward", "input_sha256": "b4e95c8bf01e09b88e04c5dacda6c3ae7945b3c19242f65d268149653707ff8a", "output": {"answer": "33"}}
+{"stage": "forward", "input_sha256": "39812f0e141c128ebe944f75a07e0110ce098faeece0d5971aaa573bd8e90f4b", "output": {"answer": "33"}}
+{"stage": "forward", "input_sha256": "2408e48b66d922d7bb434f68a04647ea8b7752c62016139aba02fc5413aa6731", "output": {"answer": "33"}}
+{"stage": "adaptation", "rows": [{"id": "3b3648b5ef47ef616112b564b25c895642adf0c5777add9e9bb90dcdadb95a42", "status": "ok", "correct": true, "answer": "33", "trace": [{"agent": "plan_a", "answer": "33"}, {"agent": "solve_a", "answer": "33"}, {"agent": "verify_a", "answer": "33"}], "controller_actions": [0, 0, 0]}]}
+{"stage": "forward", "input_sha256": "629018f82ba1c67c1f64d6a43de16083e998adaea55618bcff6e03dd029e29e0", "output": {"answer": "50"}}
+{"stage": "forward", "input_sha256": "75e428602e40cfc93d1308d37db631bd3aefcc03f58967f66d7f1371f4f6c67c", "output": {"answer": "50"}}
+{"stage": "forward", "input_sha256": "591e487e65394936e89112461345a22a957138ab27a8b62798c1c3351d3d8f86", "output": {"answer": "50"}}
+{"stage": "forward", "input_sha256": "fd8cfc849ec8bf563ad6c45c6c375660517723c150c39494591445e9d8f4175f", "output": {"answer": "50"}}
+{"stage": "forward", "input_sha256": "53d214f96485d273bd47d4ab5b3d4d01c91090877085d6bf2182507a4a1debf5", "output": {"answer": "50"}}
+{"stage": "adaptation", "rows": [{"id": "eb5f6fb5467d0db43285ca67c7953aee71da3931c3b2c3c5b64f434e06553b0e", "status": "ok", "correct": false, "answer": "50", "trace": [{"agent": "plan_a", "answer": "50"}, {"agent": "plan_b", "answer": "50"}, {"agent": "solve_a", "answer": "50"}, {"agent": "verify_a", "answer": "50"}, {"agent": "verify_b", "answer": "50"}], "controller_actions": [1, 0, 1]}]}
+{"stage": "forward", "input_sha256": "f84c6fcdc4b48a1682e06ddc008c5908bb1803ca2c0a49c6504697fd8b746533", "output": {"answer": "10823"}}
+{"stage": "forward", "input_sha256": "7bdccac7198547fa81906c3e4e888d1d9d6efa7b0dc7487fb77f68636e2d7d4d", "output": {"answer": "10823"}}
+{"stage": "forward", "input_sha256": "480c3c1633358e348f360d20331f240e6f66c2961b5704bb868e6f656fc8655e", "output": {"answer": "10823"}}
+{"stage": "adaptation", "rows": [{"id": "1ebcd5206d3976d1f9b2c229546a87c3a5baeb073d7ef568d93f7e420a21b1de", "status": "ok", "correct": false, "answer": "10823", "trace": [{"agent": "plan_a", "answer": "10823"}, {"agent": "solve_a", "answer": "10823"}, {"agent": "verify_a", "answer": "10823"}], "controller_actions": [0, 0, 0]}]}
+{"stage": "forward", "input_sha256": "16d4c0cccf215421a3eab73c596bcb23664eca83ff6706a94abee55a937c3bd8", "output": {"answer": "1220"}}
+{"stage": "forward", "input_sha256": "309a1e65f5a3bc1530f389753118a65899961ba83ca1a196628781a0f88747ae", "output": {"answer": "1220"}}
+{"stage": "forward", "input_sha256": "42b9190e70b3eef84f854665f27262ba6ec26e2c1c9a470ba6d5deec03b9b0bc", "output": {"answer": "1220"}}
+{"stage": "forward", "input_sha256": "e86727c4307aee0e7b5b3f27169be95420bf998be1bccabd2b0c5135fcda8a9d", "output": {"answer": "1220"}}
+{"stage": "forward", "input_sha256": "51c26c1333cc71873ce3f470bb99811275560d8e6de51b030c1782aacaa22e5b", "output": {"answer": "1220"}}
+{"stage": "adaptation", "rows": [{"id": "08a0b02e9d0d7e49940b7b1bc6913c2205326457fd26c8766db5243cb88655f1", "status": "ok", "correct": true, "answer": "1220", "trace": [{"agent": "plan_a", "answer": "1220"}, {"agent": "plan_b", "answer": "1220"}, {"agent": "solve_a", "answer": "1220"}, {"agent": "verify_a", "answer": "1220"}, {"agent": "verify_b", "answer": "1220"}], "controller_actions": [1, 0, 1]}]}
+{"stage": "forward", "input_sha256": "d3df0784192f863ab26ad9c66806822d42be42d2783e800aa7ba076f0080ef04", "output": {"answer": "1300"}}
+{"stage": "forward", "input_sha256": "1b0cbfcd5525746ed596afd318a118214906ba9698e2eb7820b0fb3b19419f85", "output": {"answer": "1300"}}
+{"stage": "forward", "input_sha256": "689d6e1502073dda86756d9525a0fcc6895683019378b97d9c01ee4e653469d6", "output": {"answer": "1300"}}
+{"stage": "forward", "input_sha256": "faeadfc77ce3577ab89f3f346f5988d24718a0381837df1bb941a384eef85923", "output": {"answer": "1300"}}
+{"stage": "adaptation", "rows": [{"id": "5eca3800af81d0556d1ab582dead561ac95879e4d83e8d6cfcfc5b5ed42df7c4", "status": "ok", "correct": false, "answer": "1300", "trace": [{"agent": "plan_a", "answer": "1300"}, {"agent": "solve_a", "answer": "1300"}, {"agent": "verify_a", "answer": "1300"}, {"agent": "verify_b", "answer": "1300"}], "controller_actions": [0, 0, 1]}]}
+{"stage": "forward", "input_sha256": "d2156dc87fa3a45dd55feb39a78a7d5ef4503c6b2cce0bb62fbcaaaef75b50d8", "output": {"answer": "70"}}
+{"stage": "forward", "input_sha256": "f895c8e391837f62164537b344b8a5635aaa9ed46e980728f1416c1195e183eb", "output": {"answer": "70"}}
+{"stage": "forward", "input_sha256": "03dc8bb1413def3d6b288235c468adea1714fde292f39f891f43dfd2097336f4", "output": {"answer": "70"}}
+{"stage": "adaptation", "rows": [{"id": "c6c3b9bb208ab3aeedd1692b62abc4c6fb47f6abd0c653cc397bf4302166030b", "status": "ok", "correct": false, "answer": "70", "trace": [{"agent": "plan_a", "answer": "70"}, {"agent": "solve_a", "answer": "70"}, {"agent": "verify_a", "answer": "70"}], "controller_actions": [0, 0, 0]}]}
+{"stage": "forward", "input_sha256": "49e4c22a0a26ed2e8f102f09f45986406faffa77eb0e91b2557a0a1384e5c914", "output": {"answer": "20"}}
+{"stage": "forward", "input_sha256": "f9d40a6d4fb299c14c43b9435e534df29d5412b6661d014d15f95d7b21dbcd5a", "output": {"answer": "20"}}
+{"stage": "forward", "input_sha256": "2f3dbdc1e807509d519f83791b0e00605852fc08efdefa349efb3ce0af372de1", "output": {"answer": "20"}}
+{"stage": "forward", "input_sha256": "36a14db9366b201f520f0f92b934e6ff79b3327702d573651cd79afe4ed934ba", "output": {"answer": "20"}}
+{"stage": "forward", "input_sha256": "1ca3c0d006e25e2cf5f76c35eef55eac4ca653eb841370c5c3955dd72bb41725", "output": {"answer": "20"}}
+{"stage": "forward", "input_sha256": "6fbe980423dc6c91b923d822f768f89523a70e0134cd7f030363d69a743b3c75", "output": {"answer": "20"}}
+{"stage": "adaptation", "rows": [{"id": "6b986e006a75300e956153ae278facfff4b68f85369f6f7dd6dd9a2a14ecd6a9", "status": "ok", "correct": true, "answer": "20", "trace": [{"agent": "plan_a", "answer": "20"}, {"agent": "plan_b", "answer": "20"}, {"agent": "solve_a", "answer": "20"}, {"agent": "solve_b", "answer": "20"}, {"agent": "verify_a", "answer": "20"}, {"agent": "verify_b", "answer": "20"}], "controller_actions": [1, 1, 1]}]}
+{"stage": "forward", "input_sha256": "a74e628d67c58192b265e853881ba34d8a68593936b3d34be7ab2684c414b824", "output": {"answer": "120"}}
+{"stage": "forward", "input_sha256": "3fdceac06bf834eac92d8f9382fe4fc538be41a9ac1517fdc829bac3b0992202", "output": {"answer": "120"}}
+{"stage": "forward", "input_sha256": "befaf2ae04bdd81c260d7380084c17a7743ef95cec13cb43325ada491e574792", "output": {"answer": "120"}}
+{"stage": "forward", "input_sha256": "d6067fd36589620e91d3ee9d32043b4d4f4b6fedc51f1e2f8f6344f006d8a023", "output": {"answer": "120"}}
+{"stage": "adaptation", "rows": [{"id": "7567c3cea327eb9df530b21a0759e58b428e540c19747a83dff9a4d8c5b6652b", "status": "ok", "correct": true, "answer": "120", "trace": [{"agent": "plan_a", "answer": "120"}, {"agent": "plan_b", "answer": "120"}, {"agent": "solve_a", "answer": "120"}, {"agent": "verify_a", "answer": "120"}], "controller_actions": [1, 0, 0]}]}
+{"stage": "forward", "input_sha256": "9b7d82397060be977eff6c12d64e797c7b8475b6636522e5890c471851123ac3", "output": {"answer": "250"}}
+{"stage": "forward", "input_sha256": "62fd2f4423a09d04249d229d6923ab01ba2427a5a422072cda05259bd3951077", "output": {"answer": "250"}}
+{"stage": "forward", "input_sha256": "35de5b065692963511cca868b0702fd5e2da0ead33019ade36921689016123f3", "output": {"answer": "250"}}
+{"stage": "forward", "input_sha256": "dd36a859653330c9cdde7f174e43755130cccde18b22e194c3e758ecc9a21f76", "output": {"answer": "250"}}
+{"stage": "forward", "input_sha256": "5fb678dfeed17c0adc6962467bbe158adef5c0809c0b778e3eb7a67e184b54d4", "output": {"answer": "250"}}
+{"stage": "adaptation", "rows": [{"id": "fa63b0a28af93eadc5de69da60eece6942bedc4e53f854c2f0acf340ff4580d9", "status": "ok", "correct": true, "answer": "250", "trace": [{"agent": "plan_a", "answer": "250"}, {"agent": "plan_b", "answer": "250"}, {"agent": "solve_a", "answer": "250"}, {"agent": "solve_b", "answer": "250"}, {"agent": "verify_a", "answer": "250"}], "controller_actions": [1, 1, 0]}]}
+{"stage": "forward", "input_sha256": "49750ef43871fd0cccbb223e678c2b8871b7ee12a9a81bb16fa50bff8b77beef", "output": {"answer": "200"}}
+{"stage": "forward", "input_sha256": "7240684488da19abeb084d9b62718e6b374393b5921dbe7add35b2f26bb80c95", "output": {"answer": "200"}}
+{"stage": "forward", "input_sha256": "4b20fb79e0c782254a52973485b94ea3bb8be10d362a47661ba0f69ba29390ed", "output": {"answer": "200"}}
+{"stage": "forward", "input_sha256": "9ef201850e83dc0892a29513b3ca8b32601475353f998e313be974a0a88c142c", "output": {"answer": "200"}}
+{"stage": "forward", "input_sha256": "28854730e9d6bfec9a845044d2e40626ac151ffb61fd2a7a0a2927af2b52b8bd", "output": {"answer": "200"}}
+{"stage": "forward", "input_sha256": "3bfbd8f048f02d886d56182074af3681e53dd1ce9a8c574d518150d036777368", "output": {"answer": "200"}}
+{"stage": "adaptation", "rows": [{"id": "7bddf51c215d1ed57662c44307eeeaddb65992b5c7e9017d0766f772d7a0f9db", "status": "ok", "correct": true, "answer": "200", "trace": [{"agent": "plan_a", "answer": "200"}, {"agent": "plan_b", "answer": "200"}, {"agent": "solve_a", "answer": "200"}, {"agent": "solve_b", "answer": "200"}, {"agent": "verify_a", "answer": "200"}, {"agent": "verify_b", "answer": "200"}], "controller_actions": [1, 1, 1]}]}
+{"stage": "forward", "input_sha256": "a4a0790bcfbaa28830327a0075332a89ee082ef493f8dbd5c467d5d76168ee29", "output": {"answer": "13.0"}}
+{"stage": "forward", "input_sha256": "475a5e9c54d7f8ef81e7905a576d39ab79342e7f7e768a7abc72579e45255819", "output": {"answer": "13.0"}}
+{"stage": "forward", "input_sha256": "be89b1834926dab5b2d8bbc4e528f6df47bc6e9f3e97785cb90d08b1691b33ec", "output": {"answer": "13.0"}}
+{"stage": "forward", "input_sha256": "77d0a48823a18a84eecf2a27afc2c87cf90af0dba331026b54111a2d8fcfe759", "output": {"answer": "13.0"}}
+{"stage": "forward", "input_sha256": "49e446f8b10e45861e1096461aa2dc08cb039dbc1bca50a210ccc1f3466fb468", "output": {"answer": "13.0"}}
+{"stage": "adaptation", "rows": [{"id": "7e8c5b6e72e58aa3549d95edca96eb2a0f817b3f3244f4197a801e62376d0da2", "status": "ok", "correct": false, "answer": "13.0", "trace": [{"agent": "plan_a", "answer": "13.0"}, {"agent": "solve_a", "answer": "13.0"}, {"agent": "solve_b", "answer": "13.0"}, {"agent": "verify_a", "answer": "13.0"}, {"agent": "verify_b", "answer": "13.0"}], "controller_actions": [0, 1, 1]}]}
+{"stage": "forward", "input_sha256": "1f7614b62712c2ec8c4a5533f7caf55fc8acaec8f82131b98e92e658d45e2a51", "output": {"answer": "6000"}}
+{"stage": "forward", "input_sha256": "62c2a595dfd80e1737fda35c76ec1ee38cdd59dd72edf65a75dbeb99591d8e8f", "output": {"answer": "6000"}}
+{"stage": "forward", "input_sha256": "72b53f1f5c14d71b0c91c644f66b23465c6fc46a1c6069fbd66813841afff997", "output": {"answer": "6000"}}
+{"stage": "forward", "input_sha256": "27627b64c52bd59f36bebc9ae6c9ffef54410fb131b85a38ff48ee484dd9260f", "output": {"answer": "6000"}}
+{"stage": "forward", "input_sha256": "ec1bf7e0c30dfaa52e30358123657397d5b999b989fce55f28315243680c392f", "output": {"answer": "6000"}}
+{"stage": "adaptation", "rows": [{"id": "b321fe7574e3692fb59cdb5c0261aeadbf6a5617e7805e609c96ba04c074d31c", "status": "ok", "correct": true, "answer": "6000", "trace": [{"agent": "plan_a", "answer": "6000"}, {"agent": "solve_a", "answer": "6000"}, {"agent": "solve_b", "answer": "6000"}, {"agent": "verify_a", "answer": "6000"}, {"agent": "verify_b", "answer": "6000"}], "controller_actions": [0, 1, 1]}]}
+{"stage": "forward", "input_sha256": "c581bbb9c16ef04098f52a7b38224898bcabbb84421a84a7259428f5ab1ed2ae", "output": {"answer": "13"}}
+{"stage": "forward", "input_sha256": "5f767b444aac0abdc10989ec0506c4d942a244ebebeef966bdda0483dce39bd5", "output": {"answer": "13"}}
+{"stage": "forward", "input_sha256": "c1979b8671c68b5592bb3bf715534172bfde5124e9a84e015913c313bf149106", "output": {"answer": "13"}}
+{"stage": "forward", "input_sha256": "aec3daf090c5b8d64d100e367c4c10b54bfd7a13d929babe13b0155675c2a937", "output": {"answer": "13"}}
+{"stage": "forward", "input_sha256": "135cb560e5c5246be4810842b13987928e175c9879bb9e7c2be0679f333187fc", "output": {"answer": "13"}}
+{"stage": "adaptation", "rows": [{"id": "678f954b9a2859ff8f4a57b2bd752a2d287c7d851bcf8b519c797138813187e2", "status": "ok", "correct": false, "answer": "13", "trace": [{"agent": "plan_a", "answer": "13"}, {"agent": "plan_b", "answer": "13"}, {"agent": "solve_a", "answer": "13"}, {"agent": "solve_b", "answer": "13"}, {"agent": "verify_a", "answer": "13"}], "controller_actions": [1, 1, 0]}]}
+{"stage": "forward", "input_sha256": "0c687e44e766b403b45efd4f98ee08b435b5aa4f979edb762a8904ef12987bfd", "output": {"answer": "40"}}
+{"stage": "forward", "input_sha256": "3c995fe907e2cb8ca3124b47b1c373af58fdf42212c0eee5a8b67b1958c9ea8e", "output": {"answer": "45"}}
+{"stage": "forward", "input_sha256": "79cb1c486221f6f056bb32f67c4f76ceed66f8d005015162c9470bd10123ba5c", "output": {"answer": "50"}}
+{"stage": "forward", "input_sha256": "843ae60702520ea726d52a3d1bff0d2a871a42612f079d0a6f3fc3b59f722870", "output": {"answer": "50"}}
+{"stage": "forward", "input_sha256": "facd5ac61ee1174efc7051b81f773c5c856408ec616998aa970d22b3bb9825bf", "output": {"answer": "50"}}
+{"stage": "forward", "input_sha256": "71540921c8ff6c46d8006a953e640e3ff8c0c6a9e8c22d1494cd2ad3364c20e9", "output": {"answer": "50"}}
+{"stage": "adaptation", "rows": [{"id": "466cf59739397f9ddcdfc91599daca69a31e56cdf41ea061332538b6eb9ffb13", "status": "ok", "correct": true, "answer": "50", "trace": [{"agent": "plan_a", "answer": "40"}, {"agent": "plan_b", "answer": "45"}, {"agent": "solve_a", "answer": "50"}, {"agent": "solve_b", "answer": "50"}, {"agent": "verify_a", "answer": "50"}, {"agent": "verify_b", "answer": "50"}], "controller_actions": [1, 1, 1]}]}
+{"stage": "forward", "input_sha256": "153113ce8de7fb21416a552dbe17028908ad51463536541a2ed7f07b31031eb2", "output": {"answer": "320"}}
+{"stage": "forward", "input_sha256": "17982791b8bb554f88c38a1006de41566c2c2d0e68932e94ba9b69606889ae98", "output": {"answer": "560"}}
+{"stage": "forward", "input_sha256": "16e917aa72e3040ef6ce057b66b1acc7727671823b5c3514b7948628e8520e88", "output": {"answer": "560"}}
+{"stage": "forward", "input_sha256": "17de98c16acfb8a6884068dd9a44ab339b93de782d1d88d3fcd2493a63422ef2", "output": {"answer": "560"}}
+{"stage": "forward", "input_sha256": "95fcc51844ff33d782604ca9cee0ad7c6c1352032cd812905de26e7ab20159f2", "output": {"answer": "560"}}
+{"stage": "adaptation", "rows": [{"id": "2d9577a29e050ca537476dd18b4e42f0fe1d8cd10fa1c1e0386d021e4fef03f4", "status": "ok", "correct": false, "answer": "560", "trace": [{"agent": "plan_a", "answer": "320"}, {"agent": "plan_b", "answer": "560"}, {"agent": "solve_a", "answer": "560"}, {"agent": "solve_b", "answer": "560"}, {"agent": "verify_a", "answer": "560"}], "controller_actions": [1, 1, 0]}]}
+{"stage": "forward", "input_sha256": "85febfd300338b6aee995457872e4219356816975724fcdd0ffd4abb7f3d352e", "output": {"answer": "131"}}
+{"stage": "forward", "input_sha256": "a6483e6f85c6961ab4c9e40deaad0cb5e4e629ec0aaaff9db0ffdbd19cbda751", "output": {"answer": "131"}}
+{"stage": "forward", "input_sha256": "1ee1db9a7e473409e69692c0a102f897e8f510c85db32b816081bca34e38d985", "output": {"answer": "131"}}
+{"stage": "forward", "input_sha256": "5b141fa1b2f5600759cf8b738b1808388740c45d7a6a0b9f3c6de3ca3de43b88", "output": {"answer": "131"}}
+{"stage": "forward", "input_sha256": "105cb4cc87aa577f53aae510331b22a7e39a3d80699a623859da630fa8795146", "output": {"answer": "131"}}
+{"stage": "adaptation", "rows": [{"id": "f75a220f8930b98da5876ff021a566d85df00ec4c018f24067ab22e573034c38", "status": "ok", "correct": true, "answer": "131", "trace": [{"agent": "plan_a", "answer": "131"}, {"agent": "plan_b", "answer": "131"}, {"agent": "solve_a", "answer": "131"}, {"agent": "verify_a", "answer": "131"}, {"agent": "verify_b", "answer": "131"}], "controller_actions": [1, 0, 1]}]}
+{"stage": "forward", "input_sha256": "483dd44328e99165e08b902bc6ef039581fbce0e2100bfa1845c2da5a95c2ced", "output": {"answer": "224"}}
+{"stage": "forward", "input_sha256": "453b2a4bd7a0bc749621eb3ec2ab035f8dd8832b227738fc9ae4163020333421", "output": {"answer": "224"}}
+{"stage": "forward", "input_sha256": "830e16f1514bc9ae4bd19e5f2785aeb637f4598324dbf7056c90e4b7f232b20b", "output": {"answer": "224"}}
+{"stage": "forward", "input_sha256": "184d4224ec9e0ab1d87cdbbac584ee7ccce9a6bfe63b006723e5cc7d5072a882", "output": {"answer": "224"}}
+{"stage": "forward", "input_sha256": "a8fcdb77f889576d8c785d4dc714d178c190f18de6594ec9238bba5695d5b6c8", "output": {"answer": "224"}}
+{"stage": "forward", "input_sha256": "401592ffa0c62c98dc58abeb0772be58864471b875f32c3e46a6fb055a0527c9", "output": {"answer": "224"}}
+{"stage": "adaptation", "rows": [{"id": "2451d4a36ff741c23772563daf753ea8a531582fee6ac19b72c50f730ef91ddc", "status": "ok", "correct": true, "answer": "224", "trace": [{"agent": "plan_a", "answer": "224"}, {"agent": "plan_b", "answer": "224"}, {"agent": "solve_a", "answer": "224"}, {"agent": "solve_b", "answer": "224"}, {"agent": "verify_a", "answer": "224"}, {"agent": "verify_b", "answer": "224"}], "controller_actions": [1, 1, 1]}]}
+{"stage": "forward", "input_sha256": "008e21cd42d96bd8e60ada0fa3ff7c3f529d9956e1e87a0a2bd78d999b77c23c", "output": {"answer": "15"}}
+{"stage": "forward", "input_sha256": "a074d0a92d53fe7b8a70e08d574cb985b828d392a337d1a86deace32f27149e6", "output": {"answer": "15"}}
+{"stage": "forward", "input_sha256": "143969553cb76fce0cc25213cb7542bc9f12f5b35a6818da4fd13d45f6ddd70b", "output": {"answer": "15"}}
+{"stage": "forward", "input_sha256": "85c8bc3c852ca837c4e823749bcf97ec495d913c0e9921f1bc6e9908e38260a7", "output": {"answer": "15"}}
+{"stage": "adaptation", "rows": [{"id": "82f23cae79b8ba57cfc4cda312f33ec271b3dcf5b910b4d6ec9b551543265ce3", "status": "ok", "correct": true, "answer": "15", "trace": [{"agent": "plan_a", "answer": "15"}, {"agent": "solve_a", "answer": "15"}, {"agent": "solve_b", "answer": "15"}, {"agent": "verify_a", "answer": "15"}], "controller_actions": [0, 1, 0]}]}
+{"stage": "forward", "input_sha256": "3a12d9b6ea2d167b480e442e2df25ed53118e3f41936a3eb1a759a09c145d8d5", "output": {"answer": "125"}}
+{"stage": "forward", "input_sha256": "4c169428b656dcc686ca1dac879c6d0206a9d4e13233170f06649d1b8df00308", "output": {"answer": "125"}}
+{"stage": "forward", "input_sha256": "766c5e590e1008ed815cdbcf87513e49fc1d04a1aba3d12473b4ab200da0413b", "output": {"answer": "125"}}
+{"stage": "adaptation", "rows": [{"id": "69b7983b90a2464f809a6f8fc1af1389e28575b5f61fc0752ffb419a158a1e55", "status": "ok", "correct": false, "answer": "125", "trace": [{"agent": "plan_a", "answer": "125"}, {"agent": "solve_a", "answer": "125"}, {"agent": "verify_a", "answer": "125"}], "controller_actions": [0, 0, 0]}]}
+{"stage": "forward", "input_sha256": "192c4c87da9fee4d7291b92451894384964f559e79720447b57d0b68e5e0405e", "output": {"answer": "11"}}
+{"stage": "forward", "input_sha256": "4082b2dfd4904501a5288b9f1699beefff1e9a0c5fd0580a989889d90b85e51a", "output": {"answer": "11"}}
+{"stage": "forward", "input_sha256": "10c5ca6b651fb3b835e7b821bc57d11d5a177dcf55bead903304af69a5ad4bb5", "output": {"answer": "11"}}
+{"stage": "adaptation", "rows": [{"id": "a5483a6012f255e767bd6424ee70ba34e012efa7675393db167c6471fa8889f9", "status": "ok", "correct": false, "answer": "11", "trace": [{"agent": "plan_a", "answer": "11"}, {"agent": "solve_a", "answer": "11"}, {"agent": "verify_a", "answer": "11"}], "controller_actions": [0, 0, 0]}]}
+{"stage": "forward", "input_sha256": "df2adcfae56ab4104973631fcda44b4d90991b7e9bf849c6c498be44987799fb", "output": {"answer": "9"}}
+{"stage": "forward", "input_sha256": "974f0eb3c36b7a4bfb93a421a55ccc84f8f79c3e908614e9a3287354bc38a205", "output": {"answer": "9"}}
+{"stage": "forward", "input_sha256": "8d73912879447768b680bd2d597f3f73ea0e535f435fa27fe91ada28abd5feae", "output": {"answer": "9"}}
+{"stage": "forward", "input_sha256": "272e31e1c1f2bfe4cbdb623909528c4f6d4a41225d659d6d91d728bcd1e6c5ce", "output": {"answer": "9"}}
+{"stage": "adaptation", "rows": [{"id": "214baa7daa4fb892ef9c13cb91ba014f591f306ef1e9c2983e918f46c919e4f4", "status": "ok", "correct": true, "answer": "9", "trace": [{"agent": "plan_a", "answer": "9"}, {"agent": "plan_b", "answer": "9"}, {"agent": "solve_a", "answer": "9"}, {"agent": "verify_a", "answer": "9"}], "controller_actions": [1, 0, 0]}]}
+{"stage": "forward", "input_sha256": "16690fab43b178b6034e844fbf5ab5ee17bd270eb486535c01299fbf372a89b0", "output": {"answer": "15"}}
+{"stage": "forward", "input_sha256": "9a016774a50b5447c1ba5845a09eedaa8bc869d130aff504d4514abe349ef248", "output": {"answer": "15"}}
+{"stage": "forward", "input_sha256": "9975ee4881fc499b67c3fc99271edc5ef3cf4e78d1d89ebecc0f74299c05f9ad", "output": {"answer": "15"}}
+{"stage": "forward", "input_sha256": "81007e4eddc5eda678bc5f104bda4ceb24b0356a2ae6ef9d3896150caf3147a9", "output": {"answer": "15"}}
+{"stage": "adaptation", "rows": [{"id": "5a8b9c825896f525e7cdb736df838006ea24d34153cd1d91a7cdbd58c2fda84b", "status": "ok", "correct": true, "answer": "15", "trace": [{"agent": "plan_a", "answer": "15"}, {"agent": "solve_a", "answer": "15"}, {"agent": "solve_b", "answer": "15"}, {"agent": "verify_a", "answer": "15"}], "controller_actions": [0, 1, 0]}]}
+{"stage": "forward", "input_sha256": "2e3372bfa7b2760e52cd6fd62908761eee6a87aef3c962224a696248d6725cf4", "output": {"answer": "27"}}
+{"stage": "forward", "input_sha256": "18154223dfc8d2c89f2f6cdb9ae640e99980dd6a090e2242914949c33789ff84", "output": {"answer": "27"}}
+{"stage": "forward", "input_sha256": "319191e0774ee5105eefe496a74156839572345709b2dfb1764e706a2d012acf", "output": {"answer": "27"}}
+{"stage": "forward", "input_sha256": "15c87a30495a57dabb12547d0057c40338a99209fa8219b6cc68b06966dea18d", "output": {"answer": "27"}}
+{"stage": "forward", "input_sha256": "ff0f9d35b772092816ab8aff0cbb29860b046c4b33940e9a7f60327869720ba6", "output": {"answer": "27"}}
+{"stage": "adaptation", "rows": [{"id": "55a8ada554df8711f8497e5d11a0cb128b561f99b644c51947fabd0962c56499", "status": "ok", "correct": true, "answer": "27", "trace": [{"agent": "plan_a", "answer": "27"}, {"agent": "plan_b", "answer": "27"}, {"agent": "solve_a", "answer": "27"}, {"agent": "verify_a", "answer": "27"}, {"agent": "verify_b", "answer": "27"}], "controller_actions": [1, 0, 1]}]}
+{"stage": "forward", "input_sha256": "ab2ad0db6d8540fa82a0f80df266cbbcdc0935f4ed1bdf06a5945f46b14a2b9c", "output": {"answer": "14"}}
+{"stage": "forward", "input_sha256": "75ee23634d9a98dd52d2ae4a2540fed73bf2d3c7ac471f99def6a7c7ba67ca84", "output": {"answer": "14"}}
+{"stage": "forward", "input_sha256": "6e41b9401490bb409551a5483ee41d2ea44af476807d381e0bd5e19f3a3c297e", "output": {"answer": "14"}}
+{"stage": "forward", "input_sha256": "3302e9a602fcd399c90acc25c8a72e2e13a0f58c053bab9c6c829aa8e86892fb", "output": {"answer": "14"}}
+{"stage": "forward", "input_sha256": "2330243763e815088838b05a3e4353d407eb1fbb3680d60bf06e8f5130929fcc", "output": {"answer": "14"}}
+{"stage": "adaptation", "rows": [{"id": "0f59b16ea18981f59ec9ca936da4577609d9682f632496a2e0ff425bf91f71c1", "status": "ok", "correct": true, "answer": "14", "trace": [{"agent": "plan_a", "answer": "14"}, {"agent": "plan_b", "answer": "14"}, {"agent": "solve_a", "answer": "14"}, {"agent": "solve_b", "answer": "14"}, {"agent": "verify_a", "answer": "14"}], "controller_actions": [1, 1, 0]}]}
+{"stage": "forward", "input_sha256": "6b82ee4bd53314c9bd637c7cc39430ecc1bd13aee335a233c8a477cfbef3ea75", "output": {"answer": "36"}}
+{"stage": "forward", "input_sha256": "25988b096201d12eda1d8a5380291aa904a0e5440c878a5e143b3ab3e94fed8c", "output": {"answer": "36"}}
+{"stage": "forward", "input_sha256": "2525d5208b128f303341b260ee1897bcf4fc1dacc228b9b0d9d33cd8281aa689", "output": {"answer": "36"}}
+{"stage": "forward", "input_sha256": "3212bf5acd249dbdb3a7835fb7243be35e854de8a4e2164040f81f6aa4ac8e3a", "output": {"answer": "36"}}
+{"stage": "forward", "input_sha256": "ed1b692130fbc9245d52806c12d46afae5afabf8c13aec1a106bceb6614ad83d", "output": {"answer": "36"}}
+{"stage": "adaptation", "rows": [{"id": "c64d8b566725fd6109102965693ce3bf71b243e965d4dfea895d8d7339b67011", "status": "ok", "correct": false, "answer": "36", "trace": [{"agent": "plan_a", "answer": "36"}, {"agent": "plan_b", "answer": "36"}, {"agent": "solve_a", "answer": "36"}, {"agent": "solve_b", "answer": "36"}, {"agent": "verify_a", "answer": "36"}], "controller_actions": [1, 1, 0]}]}
+{"stage": "forward", "input_sha256": "7f0877819caba208a895a6277b5bd55df39f50b2d172ca22f57f78177a7e6a4a", "output": {"answer": "65"}}
+{"stage": "forward", "input_sha256": "e479b53b9d3e3aa9172bb109ecb82cc9404b78487482e221b852141e103cd012", "output": {"answer": "65"}}
+{"stage": "forward", "input_sha256": "5c9d62ff38ca2c34088c6f331263fb1356e2c58f231f7aa91ee10240362574fb", "output": {"answer": "65"}}
+{"stage": "adaptation", "rows": [{"id": "838f18b02fb1014b5f008d51a323180e2f16ddd7f16247fbaf62d1f615547a4c", "status": "ok", "correct": false, "answer": "65", "trace": [{"agent": "plan_a", "answer": "65"}, {"agent": "solve_a", "answer": "65"}, {"agent": "verify_a", "answer": "65"}], "controller_actions": [0, 0, 0]}]}
+{"stage": "forward", "input_sha256": "964187c9fbdc770656e0a6195998a85eec5646d14a173dd42d1f69e94b09312b", "output": {"answer": "336"}}
+{"stage": "forward", "input_sha256": "e4043975fbcf7556a45b7e93d568b460d035e018f071d1cc738d6a852a96b409", "output": {"answer": "336"}}
+{"stage": "forward", "input_sha256": "9c195338735f0c56b80e9205c1e2070f807618621bc653932280e44289c3041a", "output": {"answer": "336"}}
+{"stage": "forward", "input_sha256": "38269a4575c7bea56e3e7da5e4c409189b44420dd331c0121c2ece39a4164547", "output": {"answer": "336"}}
+{"stage": "forward", "input_sha256": "9bcb8f07210693006825da7579b8dbed26627a6ec593aa315a6b3ac85e5e2d11", "output": {"answer": "336"}}
+{"stage": "forward", "input_sha256": "d196bec554aedf4b510d4e965c784d215df3d82712abd2d2fd54a5681ee7ca22", "output": {"answer": "97"}}
+{"stage": "forward", "input_sha256": "0c1d40c2b5218333a190f1f78d00c451521cfddb6f7fdfb341037cb60ff1316e", "output": {"answer": "97"}}
+{"stage": "forward", "input_sha256": "d1830a983935740ad95b6b63bdc9e8364da7fb50e10d4470b9cc0330bc2cdffa", "output": {"answer": "97"}}
+{"stage": "forward", "input_sha256": "815a49472c44fad9a29187f347ab1da0596c6ba0a78608f984661e305509c7f1", "output": {"answer": "97"}}
+{"stage": "forward", "input_sha256": "7a5eb7439263e54fb9386e137b76a0cf03a9c003967edc038d6dceb0e8e1b3e0", "output": {"answer": "4"}}
+{"stage": "forward", "input_sha256": "170639fe267affe50cbba2076143cbc397e8eaa70fbe904c5237f6f60c8c4cc1", "output": {"answer": "4"}}
+{"stage": "forward", "input_sha256": "02120c3f2e504afc0126e59255b0a06709289e6601327c67b95573e2ac1c32d1", "output": {"answer": "4"}}
+{"stage": "forward", "input_sha256": "b3db74aa0576a1d673078703ecda1175ac5cfe6232f46c39f29b4ffc21e816d7", "output": {"answer": "4"}}
+{"stage": "forward", "input_sha256": "a4e4d1d93708f7e728a034c78eb85b5a14aee1a900b5271d0ea17d1ab730f9d2", "output": {"answer": "4"}}
+{"stage": "forward", "input_sha256": "3fe5c039e6b5f9211e6a0d313df9643f230db64e483a46b2cb762e77e318e831", "output": {"answer": "6"}}
+{"stage": "forward", "input_sha256": "1d539dc6399d6c3b8fc68a848c36dcd10598613710865587ecfa2b5c0e829136", "output": {"answer": "6"}}
+{"stage": "forward", "input_sha256": "955833c4e6651fd71a7d02ef4f24cb2b809a9bb61de07b7ed50caf635237444b", "output": {"answer": "6"}}
+{"stage": "forward", "input_sha256": "8b6f4bfb1583dd780dc9c9f62851db44babc8eeab736c6468e476a9e92491930", "output": {"answer": "6"}}
+{"stage": "forward", "input_sha256": "e88c2b754116fd460ade953e88070b16f5d586a521b2dcee84e07dd2f49463fa", "output": {"answer": "6"}}
+{"stage": "forward", "input_sha256": "9e22f344a86b0a26f848e66d984fd9ad9a0520abfdc714f0fab0d4ce27edf293", "output": {"answer": "310"}}
+{"stage": "forward", "input_sha256": "d4d6d47c8e7dbe499540bb7dc41b08d3859818d8bbbaab48f544958a4e1f3745", "output": {"answer": "310"}}
+{"stage": "forward", "input_sha256": "6b1125e03f61dc3224e1ffc4dcd1fbc1d93dbaaa04c02fa102bfb08038bca1b6", "output": {"answer": "310"}}
+{"stage": "forward", "input_sha256": "671f85ca66594f586042c8ff2a2dac8495b576b35327e79d589ead682016b2ff", "output": {"answer": "310"}}
+{"stage": "forward", "input_sha256": "47d9c452385d9e57aabc1c8c67cccf6e3479b35bb225db43a1ad2cdd6c4d87ec", "output": {"answer": "310"}}
+{"stage": "forward", "input_sha256": "c6b9a9fad0dc1dac223ae56d1f37b5f54d7efed5a8f9dbd600535a1a0ec47202", "output": {"answer": "55"}}
+{"stage": "forward", "input_sha256": "2f8ec8f0fdc17a92042ac4ca1c360cb5273cebf4249e59dea03fbdbd478a11aa", "output": {"answer": "55"}}
+{"stage": "forward", "input_sha256": "88b8647a37e12cbefb2bdd5e0298f030d9a63a77e3091da020c489d930783079", "output": {"answer": "55"}}
+{"stage": "forward", "input_sha256": "3e65bb54a69a5cabfa2839856f5b483046c9b6a9ce2a93a5e419cf04ca436fbe", "output": {"answer": "55"}}
+{"stage": "forward", "input_sha256": "50029433f8b74d5026ea02550d2822d9c423788c791e96bff329dba6782b0c8a", "output": {"answer": "55"}}
+{"stage": "forward", "input_sha256": "9904b751ad6d5329781f74062669e7a7dc0ed2e2cbb5c1e524877001bc568322", "output": {"answer": "55"}}
+{"stage": "forward", "input_sha256": "41794040294d76049b85ee558ec98e8ccc05f6aca2a062f531e919b5c10722d5", "output": {"answer": "16"}}
+{"stage": "forward", "input_sha256": "7e1208bb2e4b418593fbdc1c3f506bd4cb4a9d1eb14879b7c710ab657f65e7e1", "output": {"answer": "16"}}
+{"stage": "forward", "input_sha256": "0f8d4e954a72cf7f2a14d3a521ef4ee0c70d871df36e2393ac84c7d8ff3b18e5", "output": {"answer": "16"}}
+{"stage": "forward", "input_sha256": "db5caaf9188bffd1e85606b9b64fa7477bcff690ec9a3bc2c6c3c88434f6aa5f", "output": {"answer": "16"}}
+{"stage": "forward", "input_sha256": "fe8181d310d10ca5ca96b1dbe6123406450c94fd4a1e5d04a2202931363a4120", "output": {"answer": "29"}}
+{"stage": "forward", "input_sha256": "4653347abd6c6873b7cc4f3b378c124154029343fca61fc863dc1d19ea367476", "output": {"answer": "29"}}
+{"stage": "forward", "input_sha256": "c474c1711f0e9474caeadd66b1649ddd7aec65765851f72c6947ea5ed45ce205", "output": {"answer": "39"}}
+{"stage": "forward", "input_sha256": "c587f628855c118c08b0e4392d4f2e77cbb9ac8747a7cb5f01359a0de526a957", "output": {"answer": "3"}}
+{"stage": "forward", "input_sha256": "c538771db4aedb0cf7b243ce82f915dd06f8eb7ed6e3b028287147fc84f00857", "output": {"answer": "3"}}
+{"stage": "forward", "input_sha256": "06ecd0e0d1df1819e51a35cac07a8537715c89949bfcb14ed6950acf6a47b839", "output": {"answer": "3"}}
+{"stage": "forward", "input_sha256": "10658b34093ccdbd1f763101197d555aca877c26b44b1c647a55177a779066e6", "output": {"answer": "3"}}
+{"stage": "forward", "input_sha256": "e08828d798bb987dc8733813c147032f85328ad9b2e044f27c32aaf308bc0891", "output": {"answer": "3"}}
+{"stage": "forward", "input_sha256": "17c4263005ae6e05be5ab69424a0c59db796e27bfae3867a3301246313413093", "output": {"answer": "1800"}}
+{"stage": "forward", "input_sha256": "0f26ac08485d28f377e4ce13a582807130f7295c00de19551d2b76bf45eb74a2", "output": {"answer": "1800"}}
+{"stage": "forward", "input_sha256": "5934a14a517ae390b07adb59df1e8096859353a0f1b7513f3fbe6c816a35212e", "output": {"answer": "1800"}}
+{"stage": "forward", "input_sha256": "3ee2d389100915a94068f63b619f774b27c5a6456498fd78e9a6313e95593421", "output": {"answer": "825"}}
+{"stage": "forward", "input_sha256": "ddbfdfc63a6c47cbf971b6c072782317cca8edef69e42f1ecfbadfeb7b620350", "output": {"answer": "825"}}
+{"stage": "forward", "input_sha256": "e18b6efc8cf0d99ed37a548a4158e792cbb44f5b734dc39e32e0e59894f72ff7", "output": {"answer": "825"}}
+{"stage": "forward", "input_sha256": "38dee099b6aa73f0ea95c25484d9d1c3c71394afcbf1c0f9fad607290814b124", "output": {"answer": "825"}}
+{"stage": "forward", "input_sha256": "f1730f1c3c1f31137bcadacc85021613304620dacd3b4d9f3879470dc27cd8e2", "output": {"answer": "245"}}
+{"stage": "forward", "input_sha256": "dd541c24c130d0c942ab10f0f0511f1c28d4472b6f4b36dd6ea5b7399d3007c3", "output": {"answer": "245"}}
+{"stage": "forward", "input_sha256": "f47fe734dd105d8956db1401469fca69588b1aa48e86a6324211849a314cce24", "output": {"answer": "245"}}
+{"stage": "forward", "input_sha256": "fd49d69763d1b1b91f6aaa8d6f54fc863a8a8b351d711739f8b2b55c01c6a540", "output": {"answer": "245"}}
+{"stage": "forward", "input_sha256": "f1055196435739e30947d8ea4ced4ab3e037cd1162ae32c20747273dbaf7780d", "output": {"answer": "245"}}
+{"stage": "forward", "input_sha256": "2bc9df8d4eefa1735d82e3dff804177da2eb7d429dc2102dc5da331dfd0cba98", "output": {"answer": "15"}}
+{"stage": "forward", "input_sha256": "be6adf262473cf88b822937ccf92304d0d3569c152d4f466039b5a8725869b26", "output": {"answer": "15"}}
+{"stage": "forward", "input_sha256": "0697eb58a61bf8f388e4c5c50a2c33f29bdd0a2a6671fba93aa9baac5d0fad32", "output": {"answer": "15"}}
+{"stage": "forward", "input_sha256": "69b38a67473dd872cf157cef104ac6a438b2e6917a80aa48cc2c13f6f6897434", "output": {"answer": "15"}}
+{"stage": "forward", "input_sha256": "cc8a0e95800bfde86ae3a202ba9c448802b199de6adef0b7240af219c97eda3b", "output": {"answer": "15"}}
+{"stage": "forward", "input_sha256": "ef2265eeadac665362cf1d1f7905d9c0af742b25b9bb345ef9c65aeb91608401", "output": {"answer": "15"}}
+{"stage": "forward", "input_sha256": "648e35c938b09cc656918a665bf8436d728a76f51e61f4cdbc0fc9f6cf66bf07", "output": {"answer": "210"}}
+{"stage": "forward", "input_sha256": "ee9ad96e7aed187ef95e68b91f04bfa63e0cbd596e2f448b76e797cc6e32052e", "output": {"answer": "210"}}
+{"stage": "forward", "input_sha256": "f1d454ea14c1d806be9d0c5e260f5ed2b5714dd9b47779d6eb9c37b6e3af8409", "output": {"answer": "210"}}
+{"stage": "forward", "input_sha256": "6962b775e9f90b38cbb287c1642681f812051d2be0e227d6e29a8eb7d981f380", "output": {"answer": "210"}}
+{"stage": "forward", "input_sha256": "e8f654506dff35e3a3f3543b6ab01f16d68488d46379a6ee1735d56f73be713c", "output": {"answer": "210"}}
+{"stage": "forward", "input_sha256": "ff770860c510a4c5e56db58eeb5ce957481a8d5576f346e06cfbe956eb3adbb6", "output": {"answer": "50"}}
+{"stage": "forward", "input_sha256": "7c93e69425098208da1245072dbf028596140768e5fd7608da169b975e4a3892", "output": {"answer": "50"}}
+{"stage": "forward", "input_sha256": "50b0a2d9b9aa4fd080dce7bde59453f0fb993f3b102fa48a656d2e43bf181bc5", "output": {"answer": "50"}}
+{"stage": "forward", "input_sha256": "ad372984d68d7f247f831ed82fdd59ceddddfed86c9d250f22f2a617463c2c0a", "output": {"answer": "760"}}
+{"stage": "forward", "input_sha256": "199e5833324e0356ee78700e2ac05c59524721f930d86d11a3ca545c4c8b1716", "output": {"answer": "3760"}}
+{"stage": "forward", "input_sha256": "b849e0cc68290b327a6be4d6d7e8d8c885907452d6c1e953c0e2d729102a541a", "output": {"answer": "3760"}}
+{"stage": "forward", "input_sha256": "561e3466627a1e450f0b651a11b1a60c50be3f36949ff32b71e7a44c94e95be9", "output": {"answer": "3760"}}
+{"stage": "forward", "input_sha256": "61575317105bb1e522b40da642ab53c42d799e2139d0e57e79ed62629f024fbd", "output": {"answer": "71"}}
+{"stage": "forward", "input_sha256": "b61b4cb3c4c92c0894167dc966713023a0bf390ee73e2f59fe06032f264124f7", "output": {"answer": "71"}}
+{"stage": "forward", "input_sha256": "a15d7cd945adf49a861bc3051b46e4b496b6b886003abb6c3687821d2c9643b2", "output": {"answer": "71"}}
+{"stage": "forward", "input_sha256": "e30e2ecc9504b92ea8e99aef156fd905ba5e9954d587a7ed943187e1a75543f9", "output": {"answer": "71"}}
+{"stage": "forward", "input_sha256": "e3e5ff743405cd1d4459b626f1a608367f153c86157a70296d6b626365e13d9e", "output": {"answer": "22"}}
+{"stage": "forward", "input_sha256": "4a73f50ecf66e2c20180a257201d25df60f52044dc08212560efd0dc19bbf17e", "output": {"answer": "22"}}
+{"stage": "forward", "input_sha256": "3b8884ad7ffe21349db1f9134178e337720a3e147e6bb070ca47d45f2851b82e", "output": {"answer": "22"}}
+{"stage": "forward", "input_sha256": "030b2c31135ae55c06c96c4a8f7c7a08f984e5b7f885c28e5010e5b695442d15", "output": {"answer": "22"}}
+{"stage": "forward", "input_sha256": "4bb198e8c5730f7087cc6699ed06261293f982484dd1a78855f0347b55411916", "output": {"answer": "12"}}
+{"stage": "forward", "input_sha256": "c33934df2b930e02009921c7e5298bce4cacdf4a6e5591998463f1e891e1f407", "output": {"answer": "12"}}
+{"stage": "forward", "input_sha256": "3a20c2d4f7647b6203d8f48fad79950f7ee4d8b578b7d0ed63f74e6ae4c65d83", "output": {"answer": "12"}}
+{"stage": "forward", "input_sha256": "af7f476d025be04aa75beda9f7f7ea310d58b59895dfa69fce186926ce241c66", "output": {"answer": "12"}}
+{"stage": "forward", "input_sha256": "780ca00da1862a2955e049e0cf11f9f554403c7622e49a8729c05075b5501a55", "output": {"answer": "12"}}
+{"stage": "forward", "input_sha256": "fa1a017d98561d87e3c1411e5d27bacd0dc74d1d7364c9ef84ac173a164defd8", "output": {"answer": "204"}}
+{"stage": "forward", "input_sha256": "01ac0c246b2d96b0b246c3bb917ee77b71f1fa84ca65fe9530455133e61bb66b", "output": {"answer": "204"}}
+{"stage": "forward", "input_sha256": "d8e3fa1a07d3a103e2dbcd5e5ab5811ad9d4874ebf9dcac8242eda0523bdf09a", "output": {"answer": "204"}}
+{"stage": "forward", "input_sha256": "c10b9ebc8fe698b168c1ab40955bc1bb49530d18d5959cbaa2e1fa7c9db9d9e1", "output": {"answer": "204"}}
+{"stage": "validation_frozen", "rows": [{"id": "c46927d820c30e7a36a49fab5805e9628aa9b481d3acbbccc9504297cb3c13a4", "status": "ok", "correct": false, "answer": "336", "trace": [{"agent": "plan_a", "answer": "336"}, {"agent": "plan_b", "answer": "336"}, {"agent": "solve_a", "answer": "336"}, {"agent": "solve_b", "answer": "336"}, {"agent": "verify_a", "answer": "336"}], "controller_actions": [1, 1, 0]}, {"id": "fcf5d0d1ddce892dd8f6811682516b8cc677c55ec6fadfe77ee25858f6930482", "status": "ok", "correct": true, "answer": "97", "trace": [{"agent": "plan_a", "answer": "97"}, {"agent": "plan_b", "answer": "97"}, {"agent": "solve_a", "answer": "97"}, {"agent": "verify_a", "answer": "97"}], "controller_actions": [1, 0, 0]}, {"id": "0ca1c051fe328bcbdcd466a3ea97b967009cc9aa3bf1f31f0343b89265def73b", "status": "ok", "correct": true, "answer": "4", "trace": [{"agent": "plan_a", "answer": "4"}, {"agent": "plan_b", "answer": "4"}, {"agent": "solve_a", "answer": "4"}, {"agent": "verify_a", "answer": "4"}, {"agent": "verify_b", "answer": "4"}], "controller_actions": [1, 0, 1]}, {"id": "b9e8108e2e25465119d36f603573ad9cd8835845f53424efb50178277800d285", "status": "ok", "correct": true, "answer": "6", "trace": [{"agent": "plan_a", "answer": "6"}, {"agent": "plan_b", "answer": "6"}, {"agent": "solve_a", "answer": "6"}, {"agent": "solve_b", "answer": "6"}, {"agent": "verify_a", "answer": "6"}], "controller_actions": [1, 1, 0]}, {"id": "0b698bdad67456bd1515f4b6e37c089794024960cf7fc95ae6c9f832cc60c88e", "status": "ok", "correct": true, "answer": "310", "trace": [{"agent": "plan_a", "answer": "310"}, {"agent": "solve_a", "answer": "310"}, {"agent": "solve_b", "answer": "310"}, {"agent": "verify_a", "answer": "310"}, {"agent": "verify_b", "answer": "310"}], "controller_actions": [0, 1, 1]}, {"id": "ca0990aa00782f83c08fb42c320d1c0c15db8170620d9a7e8cfbe7038e982fe8", "status": "ok", "correct": true, "answer": "55", "trace": [{"agent": "plan_a", "answer": "55"}, {"agent": "plan_b", "answer": "55"}, {"agent": "solve_a", "answer": "55"}, {"agent": "solve_b", "answer": "55"}, {"agent": "verify_a", "answer": "55"}, {"agent": "verify_b", "answer": "55"}], "controller_actions": [1, 1, 1]}, {"id": "a16c73ca6afcea8c2e14725a586852b42119aeef41dd43a3a931e79e096be6b6", "status": "ok", "correct": true, "answer": "16", "trace": [{"agent": "plan_a", "answer": "16"}, {"agent": "solve_a", "answer": "16"}, {"agent": "solve_b", "answer": "16"}, {"agent": "verify_a", "answer": "16"}], "controller_actions": [0, 1, 0]}, {"id": "c0f8207863f8231c21ff2f7dc26e8cdc49bcb85ef6d2b749840e9cba681b06ed", "status": "ok", "correct": false, "answer": "39", "trace": [{"agent": "plan_a", "answer": "29"}, {"agent": "solve_a", "answer": "29"}, {"agent": "verify_a", "answer": "39"}], "controller_actions": [0, 0, 0]}, {"id": "cd2a14b5ed40024e29756f51bcb54fb19ab9cc47e3328adaeda2c0ec69b4e5c9", "status": "ok", "correct": true, "answer": "3", "trace": [{"agent": "plan_a", "answer": "3"}, {"agent": "plan_b", "answer": "3"}, {"agent": "solve_a", "answer": "3"}, {"agent": "verify_a", "answer": "3"}, {"agent": "verify_b", "answer": "3"}], "controller_actions": [1, 0, 1]}, {"id": "17cec27963c0efec534488056c8797a171417c105022995a61075ee32d63fd41", "status": "ok", "correct": true, "answer": "1800", "trace": [{"agent": "plan_a", "answer": "1800"}, {"agent": "solve_a", "answer": "1800"}, {"agent": "verify_a", "answer": "1800"}], "controller_actions": [0, 0, 0]}, {"id": "5fd31fb735b79d967d5560e0d9a998daf2df171cc0450ad8c07c158dbc034626", "status": "ok", "correct": true, "answer": "825", "trace": [{"agent": "plan_a", "answer": "825"}, {"agent": "solve_a", "answer": "825"}, {"agent": "verify_a", "answer": "825"}, {"agent": "verify_b", "answer": "825"}], "controller_actions": [0, 0, 1]}, {"id": "735fbedd842b59ff1722ca7276b05c10f70b28d4780331b278e98093fcbb6a43", "status": "ok", "correct": true, "answer": "245", "trace": [{"agent": "plan_a", "answer": "245"}, {"agent": "plan_b", "answer": "245"}, {"agent": "solve_a", "answer": "245"}, {"agent": "solve_b", "answer": "245"}, {"agent": "verify_a", "answer": "245"}], "controller_actions": [1, 1, 0]}, {"id": "c99929d7dbfcbae8f6442fbeb0e6b23c9b483e297a47d21f11134ac6c369735d", "status": "ok", "correct": true, "answer": "15", "trace": [{"agent": "plan_a", "answer": "15"}, {"agent": "plan_b", "answer": "15"}, {"agent": "solve_a", "answer": "15"}, {"agent": "solve_b", "answer": "15"}, {"agent": "verify_a", "answer": "15"}, {"agent": "verify_b", "answer": "15"}], "controller_actions": [1, 1, 1]}, {"id": "0dce2a8b68e40411af366f018d962093cd358ba9227350eeb8d21f6603cb72f1", "status": "ok", "correct": true, "answer": "210", "trace": [{"agent": "plan_a", "answer": "210"}, {"agent": "plan_b", "answer": "210"}, {"agent": "solve_a", "answer": "210"}, {"agent": "verify_a", "answer": "210"}, {"agent": "verify_b", "answer": "210"}], "controller_actions": [1, 0, 1]}, {"id": "d221646f3648649d2ffd12cfbaea1fcaed06c6d16d8d6052150e75af1a871890", "status": "ok", "correct": false, "answer": "50", "trace": [{"agent": "plan_a", "answer": "50"}, {"agent": "solve_a", "answer": "50"}, {"agent": "verify_a", "answer": "50"}], "controller_actions": [0, 0, 0]}, {"id": "ed900a48d718d6e6ffa87241d1e35feb2fb7d7981d15194e29b7c8f3cd7c91eb", "status": "ok", "correct": false, "answer": "3760", "trace": [{"agent": "plan_a", "answer": "760"}, {"agent": "plan_b", "answer": "3760"}, {"agent": "solve_a", "answer": "3760"}, {"agent": "verify_a", "answer": "3760"}], "controller_actions": [1, 0, 0]}, {"id": "78b57dccdedd37f0aeeba2c8c589416fa8ffee6cb048b0ba9b06a72b06a22d0f", "status": "ok", "correct": true, "answer": "71", "trace": [{"agent": "plan_a", "answer": "71"}, {"agent": "plan_b", "answer": "71"}, {"agent": "solve_a", "answer": "71"}, {"agent": "verify_a", "answer": "71"}], "controller_actions": [1, 0, 0]}, {"id": "d099c301010b777d1dd721c92ed904f837a36ad3cf581d4d4fdf5aff2f8016e8", "status": "ok", "correct": true, "answer": "22", "trace": [{"agent": "plan_a", "answer": "22"}, {"agent": "solve_a", "answer": "22"}, {"agent": "solve_b", "answer": "22"}, {"agent": "verify_a", "answer": "22"}], "controller_actions": [0, 1, 0]}, {"id": "6d44b86fea6df39775af68f9d310a4d62c5cda32d46c9aae2b75775333a3580d", "status": "ok", "correct": true, "answer": "12", "trace": [{"agent": "plan_a", "answer": "12"}, {"agent": "plan_b", "answer": "12"}, {"agent": "solve_a", "answer": "12"}, {"agent": "solve_b", "answer": "12"}, {"agent": "verify_a", "answer": "12"}], "controller_actions": [1, 1, 0]}, {"id": "0287408848da527d975b2abb4bab6cbe40317677aa145ae0e38ba1a28d778f9e", "status": "ok", "correct": true, "answer": "204", "trace": [{"agent": "plan_a", "answer": "204"}, {"agent": "plan_b", "answer": "204"}, {"agent": "solve_a", "answer": "204"}, {"agent": "verify_a", "answer": "204"}], "controller_actions": [1, 0, 0]}]}

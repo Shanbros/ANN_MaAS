@@ -1,0 +1,14 @@
+{
+  "purpose": "single transport-error diagnosis",
+  "max_requests": 1,
+  "max_output_tokens": 32,
+  "thinking_enabled": false,
+  "status": "request_failed",
+  "safe_error": "API request failed: HTTP 400 (invalid_parameter_error).",
+  "usage_delta": {
+    "requests": 481,
+    "prompt_tokens": 352641,
+    "completion_tokens": 577341,
+    "estimated_cost_cny": 14.115894000000003
+  }
+}

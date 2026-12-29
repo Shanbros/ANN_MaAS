@@ -1,0 +1,38 @@
+{
+  "condition": "adapted",
+  "initial_state_sha256": "ecc5ed331601a3e3806f32a00585349db50d51da6b3ed07d1811355422f35745",
+  "split_hashes": {
+    "adaptation": "09be8a575b0d5dfea45a5f67748510acab9fa6eef12d200f0378893fc909b31a",
+    "validation": "c0e5a928d5b791f8495bc76c77e2e4108730b185235673531635384d3ab9517d",
+    "test": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "dataset_record_count": 6,
+  "max_updates": 1,
+  "validation_sample_ids": [
+    "22b918b178fed80ad73cedf077d9d14e2c54c98f76234f60aa057fb90745ab67",
+    "e3353cc524bc46ecb51128e0fbbf4a3dd1faa6a43e2fc20274eb515e5a9f8638"
+  ],
+  "adaptation_sample_ids": [
+    "249b4e7d7bd67c9779b753332b0af0e2adf9646aaf986cdc65a07c52237c38c2",
+    "9759069da1167a92116958ab30015fdcab8d10af84d83e7f9000bbdb753a50cf",
+    "7f2577b7be20511df97251248af60e3a6c92009fef99749f315048743e82d31b",
+    "64a179dd6bc94d90ca44ecbe9951c86b4fe184630da2d119b670e30962e5a78e"
+  ],
+  "test_sample_ids": [],
+  "development_only": true,
+  "block_size": 8,
+  "stage_output_caps": {
+    "select_team": 2048,
+    "execute_team": 2048,
+    "aggregate": 2048,
+    "global_gradient": 2048,
+    "local_gradient": 2048,
+    "momentum": 2048,
+    "patch": 2048,
+    "format_validate": 2048,
+    "validation_agent": 2048,
+    "repair_json": 2048,
+    "*": 2048
+  },
+  "code_sha256": "5514c47aee8e84e5bcb45f07a5280a67bd51ebd47934a7a1bcc02465301994b9"
+}

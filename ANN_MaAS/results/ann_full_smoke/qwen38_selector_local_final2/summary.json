@@ -1,0 +1,61 @@
+{
+  "model": "qwen3.8-flash",
+  "endpoint": "https://ws-6xdmqut5sijr7wlm.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+  "credential_variable": "LLM_API_KEY_2",
+  "stages": [
+    {
+      "stage": "select_team",
+      "status": "ok",
+      "response_keys": [
+        "team_id"
+      ],
+      "response_shape": {
+        "type": "object",
+        "fields": {
+          "team_id": {
+            "type": "str"
+          }
+        }
+      },
+      "prompt_sha256": "68fd56b4e620f85e8b5642c9b5ec88ead74d4a63ef646f2ad76aada6418c5e59"
+    },
+    {
+      "stage": "local_gradient",
+      "status": "ok",
+      "response_keys": [
+        "gradient"
+      ],
+      "response_shape": {
+        "type": "object",
+        "fields": {
+          "gradient": {
+            "type": "object",
+            "fields": {
+              "instruction": {
+                "type": "str"
+              },
+              "layer": {
+                "type": "str"
+              },
+              "status": {
+                "type": "str"
+              },
+              "type": {
+                "type": "str"
+              }
+            }
+          }
+        }
+      },
+      "prompt_sha256": "6317b092de8d65ab5c4da9372022d1773082c2b9b5a33f27eb174fff89e2377d"
+    }
+  ],
+  "all_stages_passed": true,
+  "usage": {
+    "requests": 2,
+    "prompt_tokens": 181,
+    "completion_tokens": 53,
+    "estimated_cost_cny": 0.0002879
+  },
+  "smoke_cap_cny": 0.5
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "operator": "Programmer",
+    "reason": "restricted_program_rejected"
+  },
+  {
+    "operator": "ScEnsemble",
+    "reason": "invalid_ensemble_index"
+  },
+  {
+    "operator": "ScEnsemble",
+    "reason": "invalid_ensemble_index"
+  }
+]

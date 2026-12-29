@@ -1,0 +1,8 @@
+{
+  "condition": "vanilla",
+  "seed": 42,
+  "max_updates": 5,
+  "dataset_sha256": "4247bc1a2f49bb5571bf470e182854306420824b62d2af23ee4cbc9f305e4c45",
+  "initial_state_sha256": "2daf985b69652b8311dd0838f4c7222e94b3b60e9730d9d04d73ec14f60fcdd7",
+  "code_sha256": "3f916a01a97b1cdbbc6630924f0345ceae3c49744589826431d27c1c1866a79f"
+}

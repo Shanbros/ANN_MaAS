@@ -1,0 +1,172 @@
+[
+  {
+    "id": "3e3bc6c467b470986951a45f96b7b23130dd119077d20382599c5a71368691a8",
+    "status": "ok",
+    "answer": "270",
+    "routes": [
+      [
+        "Generate"
+      ]
+    ]
+  },
+  {
+    "id": "80f1e0aae06fdf4e9124b301587be2c38a4b40ff1fed8573a857e1e9b5b67313",
+    "status": "ok",
+    "answer": "4",
+    "routes": [
+      [
+        "MultiGenerateCoT",
+        "Programmer",
+        "SelfRefine"
+      ],
+      [
+        "ScEnsemble",
+        "Generate"
+      ],
+      [
+        "EarlyStop",
+        "ScEnsemble"
+      ]
+    ]
+  },
+  {
+    "id": "abfca91b536b4ef3cba0266392588382dab85a8c062db992446b314441267cc5",
+    "status": "ok",
+    "answer": "80.0",
+    "routes": [
+      [
+        "Generate"
+      ]
+    ]
+  },
+  {
+    "id": "091a17dbbe3c753ab583d88bc8f2a337a77db3899beb71c35eebf51d49f93322",
+    "status": "ok",
+    "answer": "4",
+    "routes": [
+      [
+        "Generate",
+        "SelfRefine",
+        "Programmer"
+      ],
+      [
+        "SelfRefine",
+        "GenerateCoT",
+        "MultiGenerateCoT"
+      ],
+      [
+        "ScEnsemble",
+        "MultiGenerateCoT"
+      ],
+      [
+        "GenerateCoT",
+        "EarlyStop"
+      ]
+    ]
+  },
+  {
+    "id": "3bf74ff6a85ef5253c6d1c85f735c77b0608673648cc140e8298a535f8278f3d",
+    "status": "ok",
+    "answer": "80",
+    "routes": [
+      [
+        "Generate"
+      ]
+    ]
+  },
+  {
+    "id": "86a09393ad8e9038b187f2141fc17097552782dfb61f94bc3b129baea1eca66f",
+    "status": "ok",
+    "answer": "5",
+    "routes": [
+      [
+        "Generate"
+      ]
+    ]
+  },
+  {
+    "id": "f9a8996145dbc0644cf1accabb6d63ba0a8929077883adb859a4ff7a8527dcb5",
+    "status": "ok",
+    "answer": "201",
+    "routes": [
+      [
+        "MultiGenerateCoT",
+        "ScEnsemble"
+      ],
+      [
+        "GenerateCoT",
+        "ScEnsemble",
+        "MultiGenerateCoT"
+      ],
+      [
+        "Generate",
+        "EarlyStop"
+      ]
+    ]
+  },
+  {
+    "id": "92c9c6bd3a999c00826ee02295de9d81557d418a5a3815dd924460a230806f7f",
+    "status": "ok",
+    "answer": "4",
+    "routes": [
+      [
+        "MultiGenerateCoT",
+        "Programmer"
+      ],
+      [
+        "EarlyStop",
+        "Generate"
+      ]
+    ]
+  },
+  {
+    "id": "64ad6cd99c304e8f053d6e1d03a63a611cc84c8f70f4b4cccfca2bcd4ef25e8f",
+    "status": "ok",
+    "answer": "70",
+    "routes": [
+      [
+        "MultiGenerateCoT",
+        "ScEnsemble"
+      ],
+      [
+        "Programmer",
+        "ScEnsemble"
+      ],
+      [
+        "GenerateCoT",
+        "Generate",
+        "SelfRefine"
+      ],
+      [
+        "Generate",
+        "GenerateCoT",
+        "Programmer"
+      ]
+    ]
+  },
+  {
+    "id": "5258a2d732627a76eb084d8102b340654dd748a5a7c0df656c15f0855917d633",
+    "status": "ok",
+    "answer": "5.0",
+    "routes": [
+      [
+        "Generate",
+        "ScEnsemble"
+      ],
+      [
+        "Generate",
+        "ScEnsemble"
+      ],
+      [
+        "SelfRefine",
+        "Generate",
+        "MultiGenerateCoT"
+      ],
+      [
+        "Programmer",
+        "ScEnsemble",
+        "Generate"
+      ]
+    ]
+  }
+]

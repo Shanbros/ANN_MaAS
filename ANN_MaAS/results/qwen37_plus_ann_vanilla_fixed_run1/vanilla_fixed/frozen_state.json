@@ -1,0 +1,53 @@
+{
+  "agents": {
+    "plan_a": {
+      "prompt": "Plan the math problem carefully. Produce an independent analysis.",
+      "contract": "Return JSON with reasoning (string) and answer (numeric string). No executable tools."
+    },
+    "plan_b": {
+      "prompt": "Plan the math problem carefully. Review earlier work and correct mistakes.",
+      "contract": "Return JSON with reasoning (string) and answer (numeric string). No executable tools."
+    },
+    "solve_a": {
+      "prompt": "Solve the math problem carefully. Produce an independent analysis.",
+      "contract": "Return JSON with reasoning (string) and answer (numeric string). No executable tools."
+    },
+    "solve_b": {
+      "prompt": "Solve the math problem carefully. Review earlier work and correct mistakes.",
+      "contract": "Return JSON with reasoning (string) and answer (numeric string). No executable tools."
+    },
+    "verify_a": {
+      "prompt": "Verify the math problem carefully. Produce an independent analysis.",
+      "contract": "Return JSON with reasoning (string) and answer (numeric string). No executable tools."
+    },
+    "verify_b": {
+      "prompt": "Verify the math problem carefully. Review earlier work and correct mistakes.",
+      "contract": "Return JSON with reasoning (string) and answer (numeric string). No executable tools."
+    }
+  },
+  "topology": [
+    [
+      "plan_a"
+    ],
+    [
+      "solve_a"
+    ],
+    [
+      "verify_a"
+    ]
+  ],
+  "pi": [
+    [
+      0.5,
+      0.5
+    ],
+    [
+      0.5,
+      0.5
+    ],
+    [
+      0.5,
+      0.5
+    ]
+  ]
+}

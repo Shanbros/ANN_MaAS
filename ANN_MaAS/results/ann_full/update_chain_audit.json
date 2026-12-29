@@ -1,0 +1,10 @@
+{
+  "status": "offline_ann_update_audit",
+  "root": "results\\ann_full",
+  "reports": [],
+  "totals": {},
+  "missing_artifacts": [
+    "No ANN metrics/summary with adaptation_audit found under root."
+  ],
+  "api_accessed": false
+}
